@@ -1,0 +1,12 @@
+{
+  "num_queries": 3153,
+  "average_scores": {
+    "Original": 0.7034916887715703,
+    "High_Precision": 0.771963829753229,
+    "Balanced": 0.6616175940793606,
+    "High_Recall": 0.4690663184562802,
+    "Dynamic": 0.7758527942713885
+  },
+  "improvement_pct": 10.285992948427637,
+  "win_rate": 82.4928639391056
+}

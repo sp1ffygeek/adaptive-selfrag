@@ -1,0 +1,77 @@
+site_name: Adaptive Self-RAG
+site_description: Dynamic weight prediction and critique-guided multi-pass retrieval for Self-RAG
+site_author: Pramod Yadav
+
+# Repository
+repo_name: adaptive-selfrag
+repo_url: https://github.com/yourusername/adaptive-selfrag
+
+# Copyright
+copyright: Copyright &copy; 2024 Pramod Yadav
+
+# Configuration
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+# Navigation
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Contributions:
+      - Dynamic Weight Prediction: dynamic-weight.md
+      - Critique-Guided Retrieval: critique-guided.md
+  - Reference:
+      - API Reference: api-reference.md
+      - Architecture: architecture.md
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - tables
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+# Plugins
+plugins:
+  - search
+
+# Extra CSS
+extra_css:
+  - stylesheets/extra.css

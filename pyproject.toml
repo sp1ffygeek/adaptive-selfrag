@@ -1,0 +1,165 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-selfrag"
+version = "0.2.0"
+description = "Adaptive Self-RAG with dynamic weight prediction and critique-guided multi-pass retrieval"
+authors = [
+    { name = "Pramod Yadav", email = "pramod.yadav@sjsu.edu" },
+]
+license = { file = "LICENSE" }
+readme = "docs/README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.13",
+]
+requires-python = ">=3.9,<3.14"
+
+dependencies = [
+    # Core ML dependencies
+    "torch>=2.0.0",
+    "transformers>=4.36.2",
+    "sentence-transformers>=2.2.0",
+
+    # Self-RAG specific
+    "accelerate>=0.25.0",
+    "peft>=0.7.1",
+    "sentencepiece",
+    "protobuf>=3.20.0",
+    "tokenizers>=0.15.0",
+    "einops>=0.7.0",
+
+    # LLM tools
+    "anthropic",
+    "openai>=0.28.1",
+    "tiktoken>=0.5.2",
+    "llm>=0.2.6",
+
+    # Data processing
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "datasets>=2.15.0",
+    "jsonlines",
+    "filelock",
+
+    # NLP tools
+    "nltk",
+    "spacy",
+
+    # Evaluation metrics
+    "sacrebleu>=2.4.0",
+    "rouge-score>=0.1.2",
+    "evaluate>=0.4.1",
+
+    # Visualization
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "tensorboard>=2.14.0",
+
+    # Utilities
+    "tqdm",
+    "pyyaml>=6.0",
+    "loguru",
+    "python-dotenv",
+    "typer",
+]
+
+[project.optional-dependencies]
+# Development tools
+dev = [
+    "pytest>=7.3.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.3.0",
+    "mypy>=1.3.0",
+    "ruff",
+    "ipython",
+    "jupyterlab",
+    "notebook",
+]
+
+# For HPC/CUDA systems only (Linux with NVIDIA GPUs)
+cuda = [
+    "flash-attn==2.3.6",
+    "bitsandbytes>=0.41.1,<0.43",
+    "deepspeed>=0.12.6",
+]
+
+# Experiment tracking
+wandb = [
+    "wandb>=0.15.0",
+]
+
+# Documentation
+docs = [
+    "mkdocs",
+    "mkdocs-material",
+]
+
+# Self-RAG inference optimization (optional)
+selfrag = [
+    "vllm>=0.2.0",
+]
+
+# All optional dependencies
+all = [
+    "adaptive-selfrag[dev,wandb,docs,selfrag]",
+]
+
+[project.scripts]
+adaptive-selfrag = "adaptive_selfrag.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+adaptive_selfrag = ["*.yaml", "*.json"]
+
+[tool.ruff]
+line-length = 100
+src = ["src/adaptive_selfrag"]
+include = ["pyproject.toml", "src/adaptive_selfrag/**/*.py"]
+exclude = ["build", "dist", ".venv", "venv"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Import sorting
+ignore = ["E501"]  # Line too long (handled by formatter)
+
+[tool.ruff.lint.isort]
+known-first-party = ["adaptive_selfrag"]
+force-sort-within-sections = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = [
+    "-v",
+    "--cov=src/adaptive_selfrag",
+    "--cov-report=html",
+    "--cov-report=term-missing",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311", "py313"]
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.venv
+  | venv
+  | build
+  | dist
+)/
+'''
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true

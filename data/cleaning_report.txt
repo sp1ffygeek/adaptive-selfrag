@@ -1,0 +1,6444 @@
+CSV Cleaning Report
+==================================================
+
+Total rows processed: 5310
+Duplicate header rows removed: 20
+Empty questions removed: 0
+Duplicate questions removed: 2137
+Unique questions retained: 3153
+
+Duplicate Questions Found:
+--------------------------------------------------
+ID: Q0136, Domain: Physics
+Query: What is the uncertainty principle in quantum mechanics?
+
+ID: Q0304, Domain: Astronomy
+Query: What is the Chandrasekhar Limit?
+
+ID: Q0306, Domain: Physics
+Query: What is the photoelectric effect?
+
+ID: Q0375, Domain: Earth Science
+Query: What is the term for the process of ice turning directly into water vapor?
+
+ID: Q0404, Domain: Astronomy
+Query: What is the Oort Cloud?
+
+ID: Q0409, Domain: Astronomy
+Query: What is the Andromeda Galaxy?
+
+ID: Q0418, Domain: Biology
+Query: What is the primary function of the large intestine?
+
+ID: Q0444, Domain: Astronomy
+Query: What is the main sequence?
+
+ID: Q0453, Domain: Biology
+Query: What is the role of the pituitary gland?
+
+ID: Q0464, Domain: Astronomy
+Query: What is the Local Group?
+
+ID: Q0473, Domain: Biology
+Query: What is the function of the spleen?
+
+ID: Q0502, Domain: Chemistry
+Query: What is the definition of molarity?
+
+ID: Q0511, Domain: Physics
+Query: What is the photoelectric effect?
+
+ID: Q0603, Domain: Biology
+Query: What is the function of the nervous system?
+
+ID: Q0629, Domain: Astronomy
+Query: What is the celestial sphere?
+
+ID: Q0654, Domain: Astronomy
+Query: What is the ecliptic?
+
+ID: Q0685, Domain: Earth Science
+Query: What is the definition of tsunami?
+
+ID: Q0731, Domain: Physics
+Query: What is the Doppler effect?
+
+ID: Q0736, Domain: Physics
+Query: What is the redshift?
+
+ID: Q0746, Domain: Physics
+Query: What is the cosmological principle?
+
+ID: Q0751, Domain: Physics
+Query: What is the Big Bang theory?
+
+ID: Q0810, Domain: Earth Science
+Query: What is the definition of ocean current?
+
+ID: Q0812, Domain: Chemistry
+Query: What is the definition of sublimation?
+
+ID: Q0820, Domain: Earth Science
+Query: What is the definition of upwelling?
+
+ID: Q0830, Domain: Earth Science
+Query: What is the definition of thermocline?
+
+ID: Q0851, Domain: Physics
+Query: What is the quantum field theory?
+
+ID: Q0856, Domain: Physics
+Query: What is the Standard Model?
+
+ID: Q0861, Domain: Physics
+Query: What is the quantum chromodynamics?
+
+ID: Q0864, Domain: Astronomy
+Query: What is the Lagrange point?
+
+ID: Q0866, Domain: Physics
+Query: What is the quantum electrodynamics?
+
+ID: Q0867, Domain: Chemistry
+Query: What is the definition of inhibitor?
+
+ID: Q0871, Domain: Physics
+Query: What is the Higgs boson?
+
+ID: Q0876, Domain: Physics
+Query: What is the Large Hadron Collider?
+
+ID: Q0881, Domain: Physics
+Query: What is the CERN?
+
+ID: Q0885, Domain: Earth Science
+Query: What is the definition of seafloor spreading?
+
+ID: Q0886, Domain: Physics
+Query: What is the cosmic microwave background?
+
+ID: Q0891, Domain: Physics
+Query: What is the dark matter?
+
+ID: Q0892, Domain: Chemistry
+Query: What is the definition of activation energy?
+
+ID: Q0896, Domain: Physics
+Query: What is the dark energy?
+
+ID: Q0901, Domain: Physics
+Query: What is the gravitational waves?
+
+ID: Q0906, Domain: Physics
+Query: What is the black hole?
+
+ID: Q0911, Domain: Physics
+Query: What is the wormhole?
+
+ID: Q0916, Domain: Physics
+Query: What is the supernova?
+
+ID: Q0921, Domain: Physics
+Query: What is the neutron star?
+
+ID: Q0926, Domain: Physics
+Query: What is the pulsar?
+
+ID: Q0931, Domain: Physics
+Query: What is the quasar?
+
+ID: Q0936, Domain: Physics
+Query: What is the blazar?
+
+ID: Q0941, Domain: Physics
+Query: What is the Hubble constant?
+
+ID: Q0946, Domain: Physics
+Query: What is the Doppler effect?
+
+ID: Q0947, Domain: Chemistry
+Query: What is the definition of catalyst?
+
+ID: Q0951, Domain: Physics
+Query: What is the redshift?
+
+ID: Q0954, Domain: Astronomy
+Query: What is the escape velocity?
+
+ID: Q0956, Domain: Physics
+Query: What is the blueshift?
+
+ID: Q0959, Domain: Astronomy
+Query: What is the Schwarzschild radius?
+
+ID: Q0961, Domain: Physics
+Query: What is the cosmological principle?
+
+ID: Q0962, Domain: Chemistry
+Query: What is the definition of enzyme?
+
+ID: Q0964, Domain: Astronomy
+Query: What is the event horizon?
+
+ID: Q0966, Domain: Physics
+Query: What is the Big Bang theory?
+
+ID: Q0971, Domain: Physics
+Query: What is the inflationary epoch?
+
+ID: Q0973, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q0976, Domain: Physics
+Query: What is the recombination epoch?
+
+ID: Q0978, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q0981, Domain: Physics
+Query: What is the dark ages (cosmology)?
+
+ID: Q983, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q0986, Domain: Physics
+Query: What is the reionization epoch?
+
+ID: Q0988, Domain: Biology
+Query: What is the function of pioneer species?
+
+ID: Q0991, Domain: Physics
+Query: What is the formation of structure?
+
+ID: Q0993, Domain: Biology
+Query: What is the function of climax community?
+
+ID: Q0996, Domain: Physics
+Query: What is the accelerating universe?
+
+ID: Q0998, Domain: Biology
+Query: What is the function of succession?
+
+ID: Q1000, Domain: Earth Science
+Query: What is the definition of hydrolysis?
+
+ID: Q1151, Domain: Physics
+Query: What is the blazar?
+
+ID: Q1153, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1154, Domain: Astronomy
+Query: What is the low Earth orbit ($\text{LEO}$)?
+
+ID: Q1156, Domain: Physics
+Query: What is the Hubble constant?
+
+ID: Q1158, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1159, Domain: Astronomy
+Query: What is the medium Earth orbit ($\text{MEO}$)?
+
+ID: Q1161, Domain: Physics
+Query: What is the Doppler effect?
+
+ID: Q1162, Domain: Chemistry
+Query: What is the definition of green chemistry?
+
+ID: Q1163, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1164, Domain: Astronomy
+Query: What is the high Earth orbit ($\text{HEO}$)?
+
+ID: Q1166, Domain: Physics
+Query: What is the redshift?
+
+ID: Q1168, Domain: Biology
+Query: What is the function of pioneer species?
+
+ID: Q1169, Domain: Astronomy
+Query: What is the elliptical orbit?
+
+ID: Q1171, Domain: Physics
+Query: What is the blueshift?
+
+ID: Q1172, Domain: Chemistry
+Query: What is the definition of analytical chemistry?
+
+ID: Q1173, Domain: Biology
+Query: What is the function of climax community?
+
+ID: Q1174, Domain: Astronomy
+Query: What is the parabolic orbit?
+
+ID: Q1176, Domain: Physics
+Query: What is the cosmological principle?
+
+ID: Q1177, Domain: Chemistry
+Query: What is the definition of polymer chemistry?
+
+ID: Q1178, Domain: Biology
+Query: What is the function of succession?
+
+ID: Q1179, Domain: Astronomy
+Query: What is the hyperbolic orbit?
+
+ID: Q1181, Domain: Physics
+Query: What is the Big Bang theory?
+
+ID: Q1182, Domain: Chemistry
+Query: What is the definition of nanochemistry?
+
+ID: Q1183, Domain: Biology
+Query: What is the function of biodiversity?
+
+ID: Q1184, Domain: Astronomy
+Query: What is the retrograde motion?
+
+ID: Q1186, Domain: Physics
+Query: What is the inflationary epoch?
+
+ID: Q1187, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1188, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1189, Domain: Astronomy
+Query: What is the precession?
+
+ID: Q1191, Domain: Physics
+Query: What is the recombination epoch?
+
+ID: Q1192, Domain: Chemistry
+Query: What is the definition of plasma chemistry?
+
+ID: Q1193, Domain: Biology
+Query: What is the function of endangered species?
+
+ID: Q1194, Domain: Astronomy
+Query: What is the nutation?
+
+ID: Q1196, Domain: Physics
+Query: What is the dark ages (cosmology)?
+
+ID: Q1197, Domain: Chemistry
+Query: What is the definition of surface chemistry?
+
+ID: Q1198, Domain: Biology
+Query: What is the function of extinct species?
+
+ID: Q1199, Domain: Astronomy
+Query: What is the proper motion?
+
+ID: Q1201, Domain: Physics
+Query: What is the reionization epoch?
+
+ID: Q1202, Domain: Chemistry
+Query: What is the definition of colloid chemistry?
+
+ID: Q1203, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1204, Domain: Astronomy
+Query: What is the radial velocity?
+
+ID: Q1206, Domain: Physics
+Query: What is the formation of structure?
+
+ID: Q1207, Domain: Chemistry
+Query: What is the definition of crystallography?
+
+ID: Q1208, Domain: Biology
+Query: What is the function of exotic species?
+
+ID: Q1209, Domain: Astronomy
+Query: What is the tangential velocity?
+
+ID: Q1211, Domain: Physics
+Query: What is the accelerating universe?
+
+ID: Q1213, Domain: Biology
+Query: What is the function of indicator species?
+
+ID: Q1214, Domain: Astronomy
+Query: What is the escape velocity?
+
+ID: Q1216, Domain: Physics
+Query: What is the fate of the universe?
+
+ID: Q1218, Domain: Biology
+Query: What is the function of flagship species?
+
+ID: Q1219, Domain: Astronomy
+Query: What is the Schwarzschild radius?
+
+ID: Q1221, Domain: Physics
+Query: What is the heat death of the universe?
+
+ID: Q1223, Domain: Biology
+Query: What is the function of umbrella species?
+
+ID: Q1224, Domain: Astronomy
+Query: What is the event horizon?
+
+ID: Q1226, Domain: Physics
+Query: What is the Big Rip?
+
+ID: Q1228, Domain: Biology
+Query: What is the function of native species?
+
+ID: Q1229, Domain: Astronomy
+Query: What is the singularity?
+
+ID: Q1231, Domain: Physics
+Query: What is the Big Crunch?
+
+ID: Q1233, Domain: Biology
+Query: What is the function of non-native species?
+
+ID: Q1234, Domain: Astronomy
+Query: What is the accretion disc?
+
+ID: Q1236, Domain: Physics
+Query: What is the Big Bounce?
+
+ID: Q1238, Domain: Biology
+Query: What is the function of alien species?
+
+ID: Q1239, Domain: Astronomy
+Query: What is the jet (astronomy)?
+
+ID: Q1241, Domain: Physics
+Query: What is the cyclic model?
+
+ID: Q1242, Domain: Chemistry
+Query: What is the definition of quantum chemistry?
+
+ID: Q1243, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1244, Domain: Astronomy
+Query: What is the gamma-ray burst ($\text{GRB}$)?
+
+ID: Q1246, Domain: Physics
+Query: What is the multiverse?
+
+ID: Q1247, Domain: Chemistry
+Query: What is the definition of computational chemistry?
+
+ID: Q1248, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1249, Domain: Astronomy
+Query: What is the X-ray binary?
+
+ID: Q1251, Domain: Physics
+Query: What is the many-worlds interpretation?
+
+ID: Q1252, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1253, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1254, Domain: Astronomy
+Query: What is the cataclysmic variable?
+
+ID: Q1256, Domain: Physics
+Query: What is the de Broglie hypothesis?
+
+ID: Q1257, Domain: Chemistry
+Query: What is the definition of green chemistry?
+
+ID: Q1258, Domain: Biology
+Query: What is the function of exotic species?
+
+ID: Q1259, Domain: Astronomy
+Query: What is the gravitational lensing?
+
+ID: Q1260, Domain: Earth Science
+Query: What is the definition of delta?
+
+ID: Q1261, Domain: Physics
+Query: What is the Schrödinger equation?
+
+ID: Q1262, Domain: Chemistry
+Query: What is the definition of analytical chemistry?
+
+ID: Q1263, Domain: Biology
+Query: What is the function of indicator species?
+
+ID: Q1266, Domain: Physics
+Query: What is the Heisenberg uncertainty principle?
+
+ID: Q1267, Domain: Chemistry
+Query: What is the definition of polymer chemistry?
+
+ID: Q1268, Domain: Biology
+Query: What is the function of flagship species?
+
+ID: Q1271, Domain: Physics
+Query: What is the wave function collapse?
+
+ID: Q1272, Domain: Chemistry
+Query: What is the definition of nanochemistry?
+
+ID: Q1273, Domain: Biology
+Query: What is the function of umbrella species?
+
+ID: Q1276, Domain: Physics
+Query: What is the Copenhagen interpretation?
+
+ID: Q1277, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1278, Domain: Biology
+Query: What is the function of native species?
+
+ID: Q1281, Domain: Physics
+Query: What is the quantum field theory?
+
+ID: Q1282, Domain: Chemistry
+Query: What is the definition of plasma chemistry?
+
+ID: Q1283, Domain: Biology
+Query: What is the function of non-native species?
+
+ID: Q1286, Domain: Physics
+Query: What is the Standard Model?
+
+ID: Q1287, Domain: Chemistry
+Query: What is the definition of surface chemistry?
+
+ID: Q1288, Domain: Biology
+Query: What is the function of alien species?
+
+ID: Q1291, Domain: Physics
+Query: What is the quantum chromodynamics?
+
+ID: Q1292, Domain: Chemistry
+Query: What is the definition of colloid chemistry?
+
+ID: Q1293, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1296, Domain: Physics
+Query: What is the quantum electrodynamics?
+
+ID: Q1297, Domain: Chemistry
+Query: What is the definition of crystallography?
+
+ID: Q1298, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1301, Domain: Physics
+Query: What is the Higgs boson?
+
+ID: Q1302, Domain: Chemistry
+Query: What is the definition of molecular gastronomy?
+
+ID: Q1303, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1306, Domain: Physics
+Query: What is the Large Hadron Collider?
+
+ID: Q1307, Domain: Chemistry
+Query: What is the definition of geochemistry?
+
+ID: Q1308, Domain: Biology
+Query: What is the function of exotic species?
+
+ID: Q1311, Domain: Physics
+Query: What is the CERN?
+
+ID: Q1312, Domain: Chemistry
+Query: What is the definition of astrochemistry?
+
+ID: Q1313, Domain: Biology
+Query: What is the function of indicator species?
+
+ID: Q1316, Domain: Physics
+Query: What is the cosmic microwave background?
+
+ID: Q1317, Domain: Chemistry
+Query: What is the definition of photochemistry?
+
+ID: Q1318, Domain: Biology
+Query: What is the function of flagship species?
+
+ID: Q1321, Domain: Physics
+Query: What is the dark matter?
+
+ID: Q1322, Domain: Chemistry
+Query: What is the definition of sonochemistry?
+
+ID: Q1323, Domain: Biology
+Query: What is the function of umbrella species?
+
+ID: Q1324, Domain: Astronomy
+Query: What is the Fermi paradox?
+
+ID: Q1326, Domain: Physics
+Query: What is the dark energy?
+
+ID: Q1327, Domain: Chemistry
+Query: What is the definition of radiochemistry?
+
+ID: Q1328, Domain: Biology
+Query: What is the function of native species?
+
+ID: Q1329, Domain: Astronomy
+Query: What is the Great Filter?
+
+ID: Q1331, Domain: Physics
+Query: What is the gravitational waves?
+
+ID: Q1332, Domain: Chemistry
+Query: What is the definition of quantum chemistry?
+
+ID: Q1333, Domain: Biology
+Query: What is the function of non-native species?
+
+ID: Q1334, Domain: Astronomy
+Query: What is the Dyson sphere?
+
+ID: Q1336, Domain: Physics
+Query: What is the black hole?
+
+ID: Q1337, Domain: Chemistry
+Query: What is the definition of computational chemistry?
+
+ID: Q1338, Domain: Biology
+Query: What is the function of alien species?
+
+ID: Q1339, Domain: Astronomy
+Query: What is the Von Neumann probe?
+
+ID: Q1341, Domain: Physics
+Query: What is the wormhole?
+
+ID: Q1342, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1343, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1344, Domain: Astronomy
+Query: What is the Kardashev scale?
+
+ID: Q1346, Domain: Physics
+Query: What is the supernova?
+
+ID: Q1347, Domain: Chemistry
+Query: What is the definition of green chemistry?
+
+ID: Q1348, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1349, Domain: Astronomy
+Query: What is the search for extraterrestrial intelligence ($\text{SETI}$)?
+
+ID: Q1351, Domain: Physics
+Query: What is the neutron star?
+
+ID: Q1352, Domain: Chemistry
+Query: What is the definition of analytical chemistry?
+
+ID: Q1353, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1354, Domain: Astronomy
+Query: What is the ring system?
+
+ID: Q1356, Domain: Physics
+Query: What is the pulsar?
+
+ID: Q1357, Domain: Chemistry
+Query: What is the definition of polymer chemistry?
+
+ID: Q1358, Domain: Biology
+Query: What is the function of exotic species?
+
+ID: Q1359, Domain: Astronomy
+Query: What is the planetary ring?
+
+ID: Q1361, Domain: Physics
+Query: What is the quasar?
+
+ID: Q1362, Domain: Chemistry
+Query: What is the definition of nanochemistry?
+
+ID: Q1363, Domain: Biology
+Query: What is the function of indicator species?
+
+ID: Q1364, Domain: Astronomy
+Query: What is the shepherd moon?
+
+ID: Q1366, Domain: Physics
+Query: What is the blazar?
+
+ID: Q1367, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1368, Domain: Biology
+Query: What is the function of flagship species?
+
+ID: Q1369, Domain: Astronomy
+Query: What is the tidal force?
+
+ID: Q1371, Domain: Physics
+Query: What is the Hubble constant?
+
+ID: Q1372, Domain: Chemistry
+Query: What is the definition of plasma chemistry?
+
+ID: Q1373, Domain: Biology
+Query: What is the function of umbrella species?
+
+ID: Q1374, Domain: Astronomy
+Query: What is the Roche limit?
+
+ID: Q1376, Domain: Physics
+Query: What is the Doppler effect?
+
+ID: Q1377, Domain: Chemistry
+Query: What is the definition of surface chemistry?
+
+ID: Q1378, Domain: Biology
+Query: What is the function of native species?
+
+ID: Q1379, Domain: Astronomy
+Query: What is the Hill sphere?
+
+ID: Q1381, Domain: Physics
+Query: What is the redshift?
+
+ID: Q1382, Domain: Chemistry
+Query: What is the definition of colloid chemistry?
+
+ID: Q1383, Domain: Biology
+Query: What is the function of non-native species?
+
+ID: Q1384, Domain: Astronomy
+Query: What is the Lagrange point?
+
+ID: Q1386, Domain: Physics
+Query: What is the blueshift?
+
+ID: Q1387, Domain: Chemistry
+Query: What is the definition of crystallography?
+
+ID: Q1388, Domain: Biology
+Query: What is the function of alien species?
+
+ID: Q1389, Domain: Astronomy
+Query: What is the escape velocity?
+
+ID: Q1391, Domain: Physics
+Query: What is the cosmological principle?
+
+ID: Q1392, Domain: Chemistry
+Query: What is the definition of molecular gastronomy?
+
+ID: Q1393, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1394, Domain: Astronomy
+Query: What is the orbital mechanics?
+
+ID: Q1396, Domain: Physics
+Query: What is the Big Bang theory?
+
+ID: Q1397, Domain: Chemistry
+Query: What is the definition of geochemistry?
+
+ID: Q1398, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1399, Domain: Astronomy
+Query: What is the Hohmann transfer orbit?
+
+ID: Q1401, Domain: Physics
+Query: What is the inflationary epoch?
+
+ID: Q1402, Domain: Chemistry
+Query: What is the definition of astrochemistry?
+
+ID: Q1403, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1404, Domain: Astronomy
+Query: What is the geosynchronous orbit?
+
+ID: Q1406, Domain: Physics
+Query: What is the recombination epoch?
+
+ID: Q1407, Domain: Chemistry
+Query: What is the definition of photochemistry?
+
+ID: Q1408, Domain: Biology
+Query: What is the function of exotic species?
+
+ID: Q1409, Domain: Astronomy
+Query: What is the geostationary orbit?
+
+ID: Q1411, Domain: Physics
+Query: What is the dark ages (cosmology)?
+
+ID: Q1412, Domain: Chemistry
+Query: What is the definition of sonochemistry?
+
+ID: Q1413, Domain: Biology
+Query: What is the function of indicator species?
+
+ID: Q1414, Domain: Astronomy
+Query: What is the low Earth orbit ($\text{LEO}$)?
+
+ID: Q1416, Domain: Physics
+Query: What is the reionization epoch?
+
+ID: Q1417, Domain: Chemistry
+Query: What is the definition of radiochemistry?
+
+ID: Q1418, Domain: Biology
+Query: What is the function of flagship species?
+
+ID: Q1419, Domain: Astronomy
+Query: What is the medium Earth orbit ($\text{MEO}$)?
+
+ID: Q1421, Domain: Physics
+Query: What is the formation of structure?
+
+ID: Q1422, Domain: Chemistry
+Query: What is the definition of quantum chemistry?
+
+ID: Q1423, Domain: Biology
+Query: What is the function of umbrella species?
+
+ID: Q1424, Domain: Astronomy
+Query: What is the high Earth orbit ($\text{HEO}$)?
+
+ID: Q1426, Domain: Physics
+Query: What is the accelerating universe?
+
+ID: Q1427, Domain: Chemistry
+Query: What is the definition of computational chemistry?
+
+ID: Q1428, Domain: Biology
+Query: What is the function of native species?
+
+ID: Q1429, Domain: Astronomy
+Query: What is the elliptical orbit?
+
+ID: Q1431, Domain: Physics
+Query: What is the fate of the universe?
+
+ID: Q1432, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1433, Domain: Biology
+Query: What is the function of non-native species?
+
+ID: Q1434, Domain: Astronomy
+Query: What is the parabolic orbit?
+
+ID: Q1436, Domain: Physics
+Query: What is the heat death of the universe?
+
+ID: Q1437, Domain: Chemistry
+Query: What is the definition of green chemistry?
+
+ID: Q1438, Domain: Biology
+Query: What is the function of alien species?
+
+ID: Q1439, Domain: Astronomy
+Query: What is the hyperbolic orbit?
+
+ID: Q1441, Domain: Physics
+Query: What is the Big Rip?
+
+ID: Q1442, Domain: Chemistry
+Query: What is the definition of analytical chemistry?
+
+ID: Q1443, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1444, Domain: Astronomy
+Query: What is the retrograde motion?
+
+ID: Q1446, Domain: Physics
+Query: What is the Big Crunch?
+
+ID: Q1447, Domain: Chemistry
+Query: What is the definition of polymer chemistry?
+
+ID: Q1448, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1449, Domain: Astronomy
+Query: What is the precession?
+
+ID: Q1451, Domain: Physics
+Query: What is the Big Bounce?
+
+ID: Q1452, Domain: Chemistry
+Query: What is the definition of nanochemistry?
+
+ID: Q1453, Domain: Biology
+Query: What is the function of endemic species?
+
+ID: Q1454, Domain: Astronomy
+Query: What is the nutation?
+
+ID: Q1456, Domain: Physics
+Query: What is the cyclic model?
+
+ID: Q1457, Domain: Chemistry
+Query: What is the definition of supramolecular chemistry?
+
+ID: Q1458, Domain: Biology
+Query: What is the function of exotic species?
+
+ID: Q1459, Domain: Astronomy
+Query: What is the proper motion?
+
+ID: Q1461, Domain: Physics
+Query: What is the multiverse?
+
+ID: Q1462, Domain: Chemistry
+Query: What is the definition of plasma chemistry?
+
+ID: Q1463, Domain: Biology
+Query: What is the function of indicator species?
+
+ID: Q1464, Domain: Astronomy
+Query: What is the radial velocity?
+
+ID: Q1466, Domain: Physics
+Query: What is the many-worlds interpretation?
+
+ID: Q1467, Domain: Chemistry
+Query: What is the definition of surface chemistry?
+
+ID: Q1468, Domain: Biology
+Query: What is the function of flagship species?
+
+ID: Q1469, Domain: Astronomy
+Query: What is the tangential velocity?
+
+ID: Q1471, Domain: Physics
+Query: What is the de Broglie hypothesis?
+
+ID: Q1472, Domain: Chemistry
+Query: What is the definition of colloid chemistry?
+
+ID: Q1473, Domain: Biology
+Query: What is the function of umbrella species?
+
+ID: Q1474, Domain: Astronomy
+Query: What is the escape velocity?
+
+ID: Q1476, Domain: Physics
+Query: What is the Schrödinger equation?
+
+ID: Q1477, Domain: Chemistry
+Query: What is the definition of crystallography?
+
+ID: Q1478, Domain: Biology
+Query: What is the function of native species?
+
+ID: Q1479, Domain: Astronomy
+Query: What is the Schwarzschild radius?
+
+ID: Q1481, Domain: Physics
+Query: What is the Heisenberg uncertainty principle?
+
+ID: Q1482, Domain: Chemistry
+Query: What is the definition of molecular gastronomy?
+
+ID: Q1483, Domain: Biology
+Query: What is the function of non-native species?
+
+ID: Q1484, Domain: Astronomy
+Query: What is the event horizon?
+
+ID: Q1486, Domain: Physics
+Query: What is the wave function collapse?
+
+ID: Q1487, Domain: Chemistry
+Query: What is the definition of geochemistry?
+
+ID: Q1488, Domain: Biology
+Query: What is the function of alien species?
+
+ID: Q1489, Domain: Astronomy
+Query: What is the singularity?
+
+ID: Q1491, Domain: Physics
+Query: What is the Copenhagen interpretation?
+
+ID: Q1492, Domain: Chemistry
+Query: What is the definition of astrochemistry?
+
+ID: Q1493, Domain: Biology
+Query: What is the function of invasive species?
+
+ID: Q1494, Domain: Astronomy
+Query: What is the accretion disc?
+
+ID: Q1496, Domain: Physics
+Query: What is the quantum field theory?
+
+ID: Q1497, Domain: Chemistry
+Query: What is the definition of photochemistry?
+
+ID: Q1498, Domain: Biology
+Query: What is the function of keystone species?
+
+ID: Q1499, Domain: Astronomy
+Query: What is the jet (astronomy)?
+
+ID: Q1001, Domain: Physics
+Query: Define the term escape velocity.
+
+ID: Q1002, Domain: Chemistry
+Query: What is the standard $\text{pH}$ range for human blood?
+
+ID: Q1003, Domain: Biology
+Query: What is the primary function of the lymphatic system?
+
+ID: Q1004, Domain: Astronomy
+Query: What is the name of the theory that describes the formation of the Moon?
+
+ID: Q1005, Domain: Earth Science
+Query: What is the term for the total amount of water vapor in the air?
+
+ID: Q1006, Domain: Physics
+Query: Explain the concept of latent heat.
+
+ID: Q1007, Domain: Chemistry
+Query: What is the process of breaking down large molecules into smaller ones using water?
+
+ID: Q1008, Domain: Biology
+Query: What is the difference between $\text{RNA}$ and $\text{DNA}$?
+
+ID: Q1009, Domain: Astronomy
+Query: What is the Goldilocks Zone?
+
+ID: Q1010, Domain: Earth Science
+Query: What are dendrites in the context of crystal formation?
+
+ID: Q1011, Domain: Physics
+Query: What is the definition of Young's Modulus?
+
+ID: Q1012, Domain: Chemistry
+Query: What is the chemical term for rust?
+
+ID: Q1013, Domain: Biology
+Query: Name the type of bond that links amino acids together to form proteins.
+
+ID: Q1014, Domain: Astronomy
+Query: What is a globular cluster?
+
+ID: Q1015, Domain: Earth Science
+Query: What is the geological definition of a strata?
+
+ID: Q1016, Domain: Physics
+Query: Why is the speed of sound faster in solids than in gases?
+
+ID: Q1017, Domain: Chemistry
+Query: What is the role of the $\text{OH}^-$ ion in defining a base?
+
+ID: Q1018, Domain: Biology
+Query: What is the purpose of the cell wall in plant cells?
+
+ID: Q1019, Domain: Astronomy
+Query: What is the main evidence for the existence of dark energy?
+
+ID: Q1020, Domain: Earth Science
+Query: What is a karst landscape?
+
+ID: Q1021, Domain: Physics
+Query: Explain the concept of entropy.
+
+ID: Q1022, Domain: Chemistry
+Query: What is the difference between a homogeneous and a heterogeneous mixture?
+
+ID: Q1023, Domain: Biology
+Query: What is the name of the vessel that carries blood away from the heart?
+
+ID: Q1024, Domain: Astronomy
+Query: Define a brown dwarf.
+
+ID: Q1025, Domain: Earth Science
+Query: What are the three main types of faulting in geology?
+
+ID: Q1026, Domain: Physics
+Query: What is Snell's Law?
+
+ID: Q1027, Domain: Chemistry
+Query: What is the process of converting atmospheric nitrogen into compounds usable by plants called?
+
+ID: Q1028, Domain: Biology
+Query: What is commensalism in ecology?
+
+ID: Q1029, Domain: Astronomy
+Query: What is the term for the apparent backward motion of a planet?
+
+ID: Q1030, Domain: Earth Science
+Query: How do ocean currents influence global climate?
+
+ID: Q1031, Domain: Physics
+Query: What is the formula for the period of a simple pendulum?
+
+ID: Q1032, Domain: Chemistry
+Query: What is the primary difference between a strong acid and a weak acid?
+
+ID: Q1033, Domain: Biology
+Query: What is the role of the Golgi apparatus?
+
+ID: Q1034, Domain: Astronomy
+Query: What is a planetary nebula?
+
+ID: Q1035, Domain: Earth Science
+Query: What is the difference between a shield volcano and a composite cone?
+
+ID: Q1036, Domain: Physics
+Query: What is the uncertainty principle in quantum mechanics?
+
+ID: Q1037, Domain: Chemistry
+Query: What are polymers?
+
+ID: Q1038, Domain: Biology
+Query: What is the biological mechanism that allows bats to navigate in the dark?
+
+ID: Q1039, Domain: Astronomy
+Query: What is the term for the brightness of a star as seen from Earth?
+
+ID: Q1040, Domain: Earth Science
+Query: What is the primary process of mechanical weathering?
+
+ID: Q1041, Domain: Physics
+Query: What is Lenz's Law?
+
+ID: Q1042, Domain: Chemistry
+Query: What is the chemical composition of limestone?
+
+ID: Q1043, Domain: Biology
+Query: What is the difference between $\text{P}$ waves and $\text{S}$ waves in an earthquake?
+
+ID: Q1044, Domain: Astronomy
+Query: What is the process by which a star begins its life?
+
+ID: Q1045, Domain: Earth Science
+Query: What is the primary characteristic that defines the tundra biome?
+
+ID: Q1046, Domain: Physics
+Query: What is the SI unit of electric potential?
+
+ID: Q1047, Domain: Chemistry
+Query: Explain the concept of hybridization of orbitals.
+
+ID: Q1048, Domain: Biology
+Query: What are chemoreceptors?
+
+ID: Q1049, Domain: Astronomy
+Query: What is the event horizon of a black hole?
+
+ID: Q1050, Domain: Earth Science
+Query: What is the process that creates sand dunes?
+
+ID: Q1051, Domain: Physics
+Query: How is pressure defined mathematically?
+
+ID: Q1052, Domain: Chemistry
+Query: What is the term for the minimum energy required to start a chemical reaction?
+
+ID: Q1053, Domain: Biology
+Query: What is the role of the iris in the human eye?
+
+ID: Q1054, Domain: Astronomy
+Query: What is the ecliptic plane?
+
+ID: Q1055, Domain: Earth Science
+Query: How does a seismograph work?
+
+ID: Q1056, Domain: Physics
+Query: What is the difference between mass and weight?
+
+ID: Q1057, Domain: Chemistry
+Query: What is the general formula for an alkane?
+
+ID: Q1058, Domain: Biology
+Query: What is the process of a plant losing water vapor through its leaves?
+
+ID: Q1059, Domain: Astronomy
+Query: What is the term for a star that suddenly increases greatly in brightness
+
+ID: Q1060, Domain: Earth Science
+Query: What is the name of the supercontinent that existed approximately 300 million years ago?
+
+ID: Q1061, Domain: Physics
+Query: What is Bohr's model of the atom?
+
+ID: Q1062, Domain: Chemistry
+Query: What is the difference between $\text{cis}$ and $\text{trans}$ isomers?
+
+ID: Q1063, Domain: Biology
+Query: What are plankton?
+
+ID: Q1064, Domain: Astronomy
+Query: How do scientists estimate the age of the Sun?
+
+ID: Q1065, Domain: Earth Science
+Query: What is the definition of aquifer?
+
+ID: Q1066, Domain: Physics
+Query: What is the primary purpose of a capacitor in an electric circuit?
+
+ID: Q1067, Domain: Chemistry
+Query: What is the Aufbau Principle?
+
+ID: Q1068, Domain: Biology
+Query: What is the cause of Type 1 diabetes?
+
+ID: Q1069, Domain: Astronomy
+Query: Why is the surface of Io
+
+ID: Q1070, Domain: Earth Science
+Query: What is loess?
+
+ID: Q1071, Domain: Physics
+Query: Explain the phenomenon of total internal reflection.
+
+ID: Q1072, Domain: Chemistry
+Query: What is the chemical name for $\text{Fe}_2\text{O}_3$?
+
+ID: Q1073, Domain: Biology
+Query: How do vaccines provide immunity?
+
+ID: Q1074, Domain: Astronomy
+Query: What is a magnetar?
+
+ID: Q1075, Domain: Earth Science
+Query: What is the difference between absolute and relative dating of rocks?
+
+ID: Q1076, Domain: Physics
+Query: Define superposition principle for waves.
+
+ID: Q1077, Domain: Chemistry
+Query: What is the $\text{pH}$ of a strong base solution (e.g.
+
+ID: Q1078, Domain: Biology
+Query: What are the primary components of a cell membrane?
+
+ID: Q1079, Domain: Astronomy
+Query: What is the Drake Equation used to estimate?
+
+ID: Q1080, Domain: Earth Science
+Query: What is the term for a long
+
+ID: Q1081, Domain: Physics
+Query: What is the formula relating frequency and period of a wave?
+
+ID: Q1082, Domain: Chemistry
+Query: What is the process of coating one metal with another using electrolysis called?
+
+ID: Q1083, Domain: Biology
+Query: What are monocots and dicots?
+
+ID: Q1084, Domain: Astronomy
+Query: What is the cosmological principle?
+
+ID: Q1085, Domain: Earth Science
+Query: What is the definition of watershed?
+
+ID: Q1086, Domain: Physics
+Query: Explain Newton's Law of Universal Gravitation.
+
+ID: Q1087, Domain: Chemistry
+Query: What is a colligative property? Give one example.
+
+ID: Q1088, Domain: Biology
+Query: What is the primary cause of malaria?
+
+ID: Q1089, Domain: Astronomy
+Query: What is the term for the orbital point farthest from the Sun?
+
+ID: Q1090, Domain: Earth Science
+Query: What is the name of the boundary that separates the crust from the mantle?
+
+ID: Q1091, Domain: Physics
+Query: What is the significance of the speed of light ($c$)?
+
+ID: Q1092, Domain: Chemistry
+Query: Define covalent network solids.
+
+ID: Q1093, Domain: Biology
+Query: What is apoptosis?
+
+ID: Q1094, Domain: Astronomy
+Query: How do scientists study the interior structure of the Sun?
+
+ID: Q1095, Domain: Earth Science
+Query: What is the definition of metamorphism?
+
+ID: Q1096, Domain: Physics
+Query: What is the phenomenon of electromagnetic induction?
+
+ID: Q1097, Domain: Chemistry
+Query: What are the characteristics of an ideal gas?
+
+ID: Q1098, Domain: Biology
+Query: What is the purpose of the gallbladder?
+
+ID: Q1099, Domain: Astronomy
+Query: What is the most distant galaxy observed to date?
+
+ID: Q1100, Domain: Earth Science
+Query: What is the term for a period of cooling and glacier expansion?
+
+ID: Q1101, Domain: Physics
+Query: What is the relationship between potential difference
+
+ID: Q1102, Domain: Chemistry
+Query: What is the definition of enthalpy?
+
+ID: Q1103, Domain: Biology
+Query: What are the three main types of consumers in a food chain?
+
+ID: Q1104, Domain: Astronomy
+Query: What is a white dwarf?
+
+ID: Q1105, Domain: Earth Science
+Query: What are the main components of soil?
+
+ID: Q1106, Domain: Physics
+Query: What is the phenomenon of a projectile continuing in motion after being released?
+
+ID: Q1107, Domain: Chemistry
+Query: What is the term for a substance that dissolves another substance?
+
+ID: Q1108, Domain: Biology
+Query: What is bioluminescence?
+
+ID: Q1109, Domain: Astronomy
+Query: What is the term for the alignment of three celestial bodies?
+
+ID: Q1110, Domain: Earth Science
+Query: What is the main process that drives the rock cycle?
+
+ID: Q1111, Domain: Physics
+Query: Explain the concept of virtual image.
+
+ID: Q1112, Domain: Chemistry
+Query: What is the primary role of the nucleus in an atom?
+
+ID: Q1113, Domain: Biology
+Query: What is the specialized cell found in the nervous system?
+
+ID: Q1114, Domain: Astronomy
+Query: What is the Hertzsprung-Russell (H-R) Diagram used for?
+
+ID: Q1115, Domain: Earth Science
+Query: What is the difference between a glacier and an iceberg?
+
+ID: Q1116, Domain: Physics
+Query: What is the definition of elasticity?
+
+ID: Q1117, Domain: Chemistry
+Query: What is a polymerization reaction?
+
+ID: Q1118, Domain: Biology
+Query: What are exoskeletons?
+
+ID: Q1119, Domain: Astronomy
+Query: What is the name of the brightest star in the night sky?
+
+ID: Q1120, Domain: Earth Science
+Query: What is the term for the process of converting loose sediment into solid rock?
+
+ID: Q1121, Domain: Physics
+Query: What is the unit of capacitance?
+
+ID: Q1122, Domain: Chemistry
+Query: What is the Arrhenius equation used for?
+
+ID: Q1123, Domain: Biology
+Query: What is the primary function of the cerebellum?
+
+ID: Q1124, Domain: Astronomy
+Query: What is the Local Group?
+
+ID: Q1125, Domain: Earth Science
+Query: What is the definition of permafrost?
+
+ID: Q1126, Domain: Physics
+Query: What is the main principle behind fiber optics?
+
+ID: Q1127, Domain: Chemistry
+Query: What is the term for the energy released when an electron is added to a neutral atom?
+
+ID: Q1128, Domain: Biology
+Query: What are chelicerae?
+
+ID: Q1129, Domain: Astronomy
+Query: What is the Great Attractor?
+
+ID: Q1130, Domain: Earth Science
+Query: What is the largest type of intrusive igneous rock body?
+
+ID: Q1131, Domain: Physics
+Query: What is the definition of kinetic energy?
+
+ID: Q1132, Domain: Chemistry
+Query: What is the difference between atomic mass and mass number?
+
+ID: Q1133, Domain: Biology
+Query: What is the primary function of the large intestine?
+
+ID: Q1134, Domain: Astronomy
+Query: What is the main reason for the seasons on Earth?
+
+ID: Q1135, Domain: Earth Science
+Query: What is the process of desertification?
+
+ID: Q1136, Domain: Physics
+Query: What is the phenomenon of light changing its polarization upon reflection?
+
+ID: Q1137, Domain: Chemistry
+Query: What is the formula for calculating percent yield?
+
+ID: Q1138, Domain: Biology
+Query: What is the process of a plant growing toward a light source?
+
+ID: Q1139, Domain: Astronomy
+Query: What is the Carina Nebula?
+
+ID: Q1140, Domain: Earth Science
+Query: What are the primary characteristics of a drought?
+
+ID: Q1141, Domain: Physics
+Query: What is the Brewster angle?
+
+ID: Q1142, Domain: Chemistry
+Query: What is the definition of radioactivity?
+
+ID: Q1143, Domain: Biology
+Query: What is the role of the pituitary gland?
+
+ID: Q1144, Domain: Astronomy
+Query: What is a Kuiper Belt Object?
+
+ID: Q1145, Domain: Earth Science
+Query: What is the difference between an ice sheet and a glacier?
+
+ID: Q1146, Domain: Physics
+Query: Explain the concept of simple harmonic motion.
+
+ID: Q1147, Domain: Chemistry
+Query: What is the definition of oxidation in terms of electrons?
+
+ID: Q1148, Domain: Biology
+Query: What is the primary function of the cerebrum?
+
+ID: Q1149, Domain: Astronomy
+Query: What is the cosmic distance ladder?
+
+ID: Q1150, Domain: Earth Science
+Query: What is the main factor determining the classification of a cloud?
+
+ID: Q1151, Domain: Physics
+Query: What is the Hall effect?
+
+ID: Q1152, Domain: Chemistry
+Query: What is the process of a compound releasing ions when dissolved in water?
+
+ID: Q1153, Domain: Biology
+Query: What is the name of the blood vessels that connect arteries and veins?
+
+ID: Q1154, Domain: Astronomy
+Query: What is the difference between a dwarf galaxy and a full-sized galaxy?
+
+ID: Q1155, Domain: Earth Science
+Query: What is the term for the amount of dissolved salts in water?
+
+ID: Q1156, Domain: Physics
+Query: What is the definition of de Broglie wavelength?
+
+ID: Q1157, Domain: Chemistry
+Query: What is the primary component of natural gas?
+
+ID: Q1158, Domain: Biology
+Query: What is the biological term for the development of an organism from a fertilized egg?
+
+ID: Q1159, Domain: Astronomy
+Query: What is the Voyager 1 spacecraft known for?
+
+ID: Q1160, Domain: Earth Science
+Query: What is the difference between porosity and permeability?
+
+ID: Q1161, Domain: Physics
+Query: What is the formula for the energy of a photon?
+
+ID: Q1162, Domain: Chemistry
+Query: What is the transition state theory?
+
+ID: Q1163, Domain: Biology
+Query: What is the role of chloroplasts?
+
+ID: Q1164, Domain: Astronomy
+Query: What is a T Tauri star?
+
+ID: Q1165, Domain: Earth Science
+Query: What is the definition of seafloor spreading?
+
+ID: Q1166, Domain: Physics
+Query: What is the principle of superposition?
+
+ID: Q1167, Domain: Chemistry
+Query: What is the purpose of a spectrometer in chemistry?
+
+ID: Q1168, Domain: Biology
+Query: What are arthropods?
+
+ID: Q1169, Domain: Astronomy
+Query: What is the Pillars of Creation?
+
+ID: Q1170, Domain: Earth Science
+Query: What is the geological definition of unconformity?
+
+ID: Q1171, Domain: Physics
+Query: What is the difference between coherence and incoherence in waves?
+
+ID: Q1172, Domain: Chemistry
+Query: What is the definition of Gibbs free energy?
+
+ID: Q1173, Domain: Biology
+Query: What is the function of the spinal cord?
+
+ID: Q1174, Domain: Astronomy
+Query: What is the Andromeda Galaxy?
+
+ID: Q1175, Domain: Earth Science
+Query: What is the primary characteristic of the tundra biome?
+
+ID: Q1176, Domain: Physics
+Query: What is the Bernoulli's principle?
+
+ID: Q1177, Domain: Chemistry
+Query: What is the definition of solubility product constant ($K_{\text{sp}}$)?
+
+ID: Q1178, Domain: Biology
+Query: What is the role of myelin sheath?
+
+ID: Q1179, Domain: Astronomy
+Query: What is a neutron star?
+
+ID: Q1180, Domain: Earth Science
+Query: What is the term for a boundary between two air masses?
+
+ID: Q1181, Domain: Physics
+Query: What is the definition of refractive index?
+
+ID: Q1182, Domain: Chemistry
+Query: What is the law of multiple proportions?
+
+ID: Q1183, Domain: Biology
+Query: What is the name of the process by which a cell engulfs large particles?
+
+ID: Q1184, Domain: Astronomy
+Query: What is the Hubble Sequence?
+
+ID: Q1185, Domain: Earth Science
+Query: What is the primary difference between a bay and a gulf?
+
+ID: Q1186, Domain: Physics
+Query: What is the Stefan-Boltzmann Law?
+
+ID: Q1187, Domain: Chemistry
+Query: What is the definition of electronegativity?
+
+ID: Q1188, Domain: Biology
+Query: What is the purpose of the cell cycle?
+
+ID: Q1189, Domain: Astronomy
+Query: What is the Great Barrier?
+
+ID: Q1190, Domain: Earth Science
+Query: What is the definition of mass balance for glaciers?
+
+ID: Q1191, Domain: Physics
+Query: What is the quantum entanglement?
+
+ID: Q1192, Domain: Chemistry
+Query: What is the chemical name for $\text{H}_2\text{O}_2$?
+
+ID: Q1193, Domain: Biology
+Query: What is genetic recombination?
+
+ID: Q1194, Domain: Astronomy
+Query: What is the galactic halo?
+
+ID: Q1195, Domain: Earth Science
+Query: What is the term for the process of ice turning directly into water vapor?
+
+ID: Q1196, Domain: Physics
+Query: What is the unit of magnetic field strength?
+
+ID: Q1197, Domain: Chemistry
+Query: What is the general formula for a carboxylic acid?
+
+ID: Q1198, Domain: Biology
+Query: What is the difference between excretion and secretion?
+
+ID: Q1199, Domain: Astronomy
+Query: What is the Local Void?
+
+ID: Q1200, Domain: Earth Science
+Query: What is the definition of a tsunami?
+
+ID: Q1201, Domain: Physics
+Query: What is the definition of capacitance?
+
+ID: Q1202, Domain: Chemistry
+Query: What is the primary role of catalysts in industrial chemistry?
+
+ID: Q1203, Domain: Biology
+Query: What is the main function of the liver?
+
+ID: Q1204, Domain: Astronomy
+Query: What is the Chandrasekhar Limit?
+
+ID: Q1205, Domain: Earth Science
+Query: What is the process of thermal expansion?
+
+ID: Q1206, Domain: Physics
+Query: What is the photoelectric effect?
+
+ID: Q1207, Domain: Chemistry
+Query: What is the term for the energy required to remove an electron from an atom?
+
+ID: Q1208, Domain: Biology
+Query: What is the difference between an artery and a vein?
+
+ID: Q1209, Domain: Astronomy
+Query: What is the solar apex?
+
+ID: Q1210, Domain: Earth Science
+Query: What is the definition of a meander?
+
+ID: Q1211, Domain: Physics
+Query: What is the Poynting vector?
+
+ID: Q1212, Domain: Chemistry
+Query: What is the difference between a strong base and a weak base?
+
+ID: Q1213, Domain: Biology
+Query: What is the primary function of the thymus gland?
+
+ID: Q1214, Domain: Astronomy
+Query: What is the Great Dark Spot?
+
+ID: Q1215, Domain: Earth Science
+Query: What is the definition of humus?
+
+ID: Q1216, Domain: Physics
+Query: What is the Zeeman effect?
+
+ID: Q1217, Domain: Chemistry
+Query: What is the chemical name for vinegar?
+
+ID: Q1218, Domain: Biology
+Query: What is the process of a cell dividing into two identical daughter cells?
+
+ID: Q1219, Domain: Astronomy
+Query: What is the Orion Arm?
+
+ID: Q1220, Domain: Earth Science
+Query: What is the definition of sea-level change?
+
+ID: Q1221, Domain: Physics
+Query: What is the unit of electrical conductivity?
+
+ID: Q1222, Domain: Chemistry
+Query: What is the van't Hoff factor?
+
+ID: Q1223, Domain: Biology
+Query: What is the role of cytoplasm?
+
+ID: Q1224, Domain: Astronomy
+Query: What is the heliopause?
+
+ID: Q1225, Domain: Earth Science
+Query: What is the difference between a crater and a caldera?
+
+ID: Q1226, Domain: Physics
+Query: What is Fourier analysis?
+
+ID: Q1227, Domain: Chemistry
+Query: What is the Haber-Bosch process used for?
+
+ID: Q1228, Domain: Biology
+Query: What is the function of the ribonucleic acid (RNA)?
+
+ID: Q1229, Domain: Astronomy
+Query: What is the tidal locking?
+
+ID: Q1230, Domain: Earth Science
+Query: What is the geological definition of a syncline?
+
+ID: Q1231, Domain: Physics
+Query: What is the dispersion of light?
+
+ID: Q1232, Domain: Chemistry
+Query: What is the name for the amount of energy released when a gas-phase ion dissolves in water?
+
+ID: Q1233, Domain: Biology
+Query: What is the difference between a haploid and a diploid cell?
+
+ID: Q1234, Domain: Astronomy
+Query: What is a gamma-ray burst (GRB)?
+
+ID: Q1235, Domain: Earth Science
+Query: What is the primary gas found in the Earth's ionosphere?
+
+ID: Q1236, Domain: Physics
+Query: What is the Maxwell's equations?
+
+ID: Q1237, Domain: Chemistry
+Query: What is the difference between empirical formula and molecular formula?
+
+ID: Q1238, Domain: Biology
+Query: What is the process of an organism developing tolerance to a poison?
+
+ID: Q1239, Domain: Astronomy
+Query: What is the asteroid belt?
+
+ID: Q1240, Domain: Earth Science
+Query: What is the term for the boundary between the mantle and the outer core?
+
+ID: Q1241, Domain: Physics
+Query: What is quantum tunneling?
+
+ID: Q1242, Domain: Chemistry
+Query: What is the chemical name for the compound commonly known as bleach?
+
+ID: Q1243, Domain: Biology
+Query: What is the function of the hypothalamus?
+
+ID: Q1244, Domain: Astronomy
+Query: What is the stellar population II?
+
+ID: Q1245, Domain: Earth Science
+Query: What is the definition of a soil horizon?
+
+ID: Q1246, Domain: Physics
+Query: What is the Rutherford model of the atom?
+
+ID: Q1247, Domain: Chemistry
+Query: What is the Beer-Lambert Law?
+
+ID: Q1248, Domain: Biology
+Query: What is the role of collagen in the human body?
+
+ID: Q1249, Domain: Astronomy
+Query: What is a hypergiant star?
+
+ID: Q1250, Domain: Earth Science
+Query: What is the main process that drives the carbon cycle?
+
+ID: Q1251, Domain: Physics
+Query: What is the definition of capacitive reactance?
+
+ID: Q1252, Domain: Chemistry
+Query: What are alkenes?
+
+ID: Q1253, Domain: Biology
+Query: What is the primary function of dendrites in a neuron?
+
+ID: Q1254, Domain: Astronomy
+Query: What is the Local Supercluster?
+
+ID: Q1255, Domain: Earth Science
+Query: What is the definition of relative humidity?
+
+ID: Q1256, Domain: Physics
+Query: What is the Planck constant?
+
+ID: Q1257, Domain: Chemistry
+Query: What is the concept of resonance structures?
+
+ID: Q1258, Domain: Biology
+Query: What is the term for the maximum population size an environment can sustain?
+
+ID: Q1259, Domain: Astronomy
+Query: What is the process of a planet clearing its orbital path?
+
+ID: Q1260, Domain: Earth Science
+Query: What is the difference between a tide and a current?
+
+ID: Q1261, Domain: Physics
+Query: Explain the concept of impedance.
+
+ID: Q1262, Domain: Chemistry
+Query: What is the term for the pressure exerted by the vapor of a substance in equilibrium with its liquid or solid phase?
+
+ID: Q1263, Domain: Biology
+Query: What is the function of the cochlea?
+
+ID: Q1264, Domain: Astronomy
+Query: What is a Type Ia supernova?
+
+ID: Q1265, Domain: Earth Science
+Query: What is the definition of soil erosion?
+
+ID: Q1266, Domain: Physics
+Query: What is the Lorentz force?
+
+ID: Q1267, Domain: Chemistry
+Query: What is the definition of a coordination compound?
+
+ID: Q1268, Domain: Biology
+Query: What is the difference between a food chain and a food web?
+
+ID: Q1269, Domain: Astronomy
+Query: What is the galactic bulge?
+
+ID: Q1270, Domain: Earth Science
+Query: What is the primary factor that causes the movement of tectonic plates?
+
+ID: Q1271, Domain: Physics
+Query: What is the transformer equation?
+
+ID: Q1272, Domain: Chemistry
+Query: What is the general formula for an alkyne?
+
+ID: Q1273, Domain: Biology
+Query: What is the function of vacuoles in plant cells?
+
+ID: Q1274, Domain: Astronomy
+Query: What is a red giant star?
+
+ID: Q1275, Domain: Earth Science
+Query: What is the term for the process of ice turning directly into water vapor?
+
+ID: Q1276, Domain: Physics
+Query: What is the diffraction limit?
+
+ID: Q1277, Domain: Chemistry
+Query: What is the definition of radioactive decay?
+
+ID: Q1278, Domain: Biology
+Query: What is the purpose of cilia and flagella?
+
+ID: Q1279, Domain: Astronomy
+Query: What is the solar cycle?
+
+ID: Q1280, Domain: Earth Science
+Query: What is the definition of biomass?
+
+ID: Q1281, Domain: Physics
+Query: What is the Casimir effect?
+
+ID: Q1282, Domain: Chemistry
+Query: What is the difference between combustion and oxidation?
+
+ID: Q1283, Domain: Biology
+Query: What is the role of platelets in the blood?
+
+ID: Q1284, Domain: Astronomy
+Query: What is the main sequence?
+
+ID: Q1285, Domain: Earth Science
+Query: What is the definition of a continental shelf?
+
+ID: Q1286, Domain: Physics
+Query: What is the quantum field theory?
+
+ID: Q1287, Domain: Chemistry
+Query: What is the definition of hydrolysis?
+
+ID: Q1288, Domain: Biology
+Query: What is the process of transcription?
+
+ID: Q1289, Domain: Astronomy
+Query: What is the Hubble Deep Field?
+
+ID: Q1290, Domain: Earth Science
+Query: What is the definition of ocean current?
+
+ID: Q1291, Domain: Physics
+Query: What is the Stokes' Law?
+
+ID: Q1292, Domain: Chemistry
+Query: What is the chemical name for baking soda?
+
+ID: Q1293, Domain: Biology
+Query: What is the function of the retina?
+
+ID: Q1294, Domain: Astronomy
+Query: What is the Great Filter?
+
+ID: Q1295, Domain: Earth Science
+Query: What is the definition of groundwater?
+
+ID: Q1296, Domain: Physics
+Query: What is the unit of electrical conductance?
+
+ID: Q1297, Domain: Chemistry
+Query: What is the definition of a polymer?
+
+ID: Q1298, Domain: Biology
+Query: What is the difference between anaerobic and aerobic respiration?
+
+ID: Q1299, Domain: Astronomy
+Query: What is the event horizon?
+
+ID: Q1300, Domain: Earth Science
+Query: What is the definition of a continental drift?
+
+ID: Q1301, Domain: Physics
+Query: What is the principle of relativity?
+
+ID: Q1302, Domain: Chemistry
+Query: What is the term for a substance that can accept a proton?
+
+ID: Q1303, Domain: Biology
+Query: What is the primary function of the stomach?
+
+ID: Q1304, Domain: Astronomy
+Query: What is the Oort Cloud?
+
+ID: Q1305, Domain: Earth Science
+Query: What is the process of coalescence?
+
+ID: Q1306, Domain: Physics
+Query: What is the unit of angular momentum?
+
+ID: Q1307, Domain: Chemistry
+Query: What is the Dalton's Law of Partial Pressures?
+
+ID: Q1308, Domain: Biology
+Query: What is the difference between sexual and asexual reproduction?
+
+ID: Q1309, Domain: Astronomy
+Query: What is the Andromeda Galaxy?
+
+ID: Q1310, Domain: Earth Science
+Query: What is the definition of tributary?
+
+ID: Q1311, Domain: Physics
+Query: What is the law of reflection?
+
+ID: Q1312, Domain: Chemistry
+Query: What is the chemical name for $\text{CO}_2$?
+
+ID: Q1313, Domain: Biology
+Query: What is the role of the thyroid gland?
+
+ID: Q1314, Domain: Astronomy
+Query: What is the planetary boundary layer?
+
+ID: Q1315, Domain: Earth Science
+Query: What is the difference between a sea and a lake?
+
+ID: Q1316, Domain: Physics
+Query: What is the definition of strain?
+
+ID: Q1317, Domain: Chemistry
+Query: What is the concept of standard electrode potential?
+
+ID: Q1318, Domain: Biology
+Query: What is the primary function of the large intestine?
+
+ID: Q1319, Domain: Astronomy
+Query: What is the Lagrange point?
+
+ID: Q1320, Domain: Earth Science
+Query: What is the definition of glaciation?
+
+ID: Q1321, Domain: Physics
+Query: What is the quantum number?
+
+ID: Q1322, Domain: Chemistry
+Query: What is the difference between heat and temperature?
+
+ID: Q1323, Domain: Biology
+Query: What is the function of the nucleus in a eukaryotic cell?
+
+ID: Q1324, Domain: Astronomy
+Query: What is the Local Bubble?
+
+ID: Q1325, Domain: Earth Science
+Query: What is the definition of a mid-ocean ridge?
+
+ID: Q1326, Domain: Physics
+Query: What is the principle of equivalence?
+
+ID: Q1327, Domain: Chemistry
+Query: What is the primary characteristic of hydrophobic substances?
+
+ID: Q1328, Domain: Biology
+Query: What is the role of auxins in plants?
+
+ID: Q1329, Domain: Astronomy
+Query: What is the celestial sphere?
+
+ID: Q1330, Domain: Earth Science
+Query: What is the definition of dew point?
+
+ID: Q1331, Domain: Physics
+Query: What is the unit of magnetic field?
+
+ID: Q1332, Domain: Chemistry
+Query: What is the difference between an anion and a cation?
+
+ID: Q1333, Domain: Biology
+Query: What is the primary function of the kidneys?
+
+ID: Q1334, Domain: Astronomy
+Query: What is the Great Red Spot?
+
+ID: Q1335, Domain: Earth Science
+Query: What is the definition of isostasy?
+
+ID: Q1336, Domain: Physics
+Query: What is the wave equation?
+
+ID: Q1337, Domain: Chemistry
+Query: What is the definition of catalysis?
+
+ID: Q1338, Domain: Biology
+Query: What is the role of ribosomes?
+
+ID: Q1339, Domain: Astronomy
+Query: What is the light year?
+
+ID: Q1340, Domain: Earth Science
+Query: What is the definition of upwelling?
+
+ID: Q1341, Domain: Physics
+Query: What is the critical angle?
+
+ID: Q1342, Domain: Chemistry
+Query: What is the chemical name for laughing gas?
+
+ID: Q1343, Domain: Biology
+Query: What is the function of the pancreas?
+
+ID: Q1344, Domain: Astronomy
+Query: What is the main sequence?
+
+ID: Q1345, Domain: Earth Science
+Query: What is the definition of estuary?
+
+ID: Q1346, Domain: Physics
+Query: What is the Doppler effect?
+
+ID: Q1347, Domain: Chemistry
+Query: What is the difference between covalent and metallic bonds?
+
+ID: Q1348, Domain: Biology
+Query: What is the primary function of the gallbladder?
+
+ID: Q1349, Domain: Astronomy
+Query: What is the ecliptic?
+
+ID: Q1350, Domain: Earth Science
+Query: What is the definition of air mass?
+
+ID: Q1351, Domain: Physics
+Query: What is the first law of thermodynamics?
+
+ID: Q1352, Domain: Chemistry
+Query: What is the definition of exothermic reaction?
+
+ID: Q1353, Domain: Biology
+Query: What is the role of the pituitary gland?
+
+ID: Q1354, Domain: Astronomy
+Query: What is the cosmic web?
+
+ID: Q1355, Domain: Earth Science
+Query: What is the definition of lithification?
+
+ID: Q1356, Domain: Physics
+Query: What is the unit of momentum?
+
+ID: Q1357, Domain: Chemistry
+Query: What is the difference between solute and solvent?
+
+ID: Q1358, Domain: Biology
+Query: What is the process of fermentation?
+
+ID: Q1359, Domain: Astronomy
+Query: What is the solar flare?
+
+ID: Q1360, Domain: Earth Science
+Query: What is the definition of delta?
+
+ID: Q1361, Domain: Physics
+Query: What is the second law of thermodynamics?
+
+ID: Q1362, Domain: Chemistry
+Query: What is the primary characteristic of volatile substances?
+
+ID: Q1363, Domain: Biology
+Query: What is the role of hormones?
+
+ID: Q1364, Domain: Astronomy
+Query: What is the Local Group?
+
+ID: Q1365, Domain: Earth Science
+Query: What is the definition of fossil fuel?
+
+ID: Q1366, Domain: Physics
+Query: What is the mass-energy equivalence?
+
+ID: Q1367, Domain: Chemistry
+Query: What is the definition of entropy?
+
+ID: Q1368, Domain: Biology
+Query: What is the difference between a tissue and an organ?
+
+ID: Q1369, Domain: Astronomy
+Query: What is the redshift?
+
+ID: Q1370, Domain: Earth Science
+Query: What is the definition of front in meteorology?
+
+ID: Q1371, Domain: Physics
+Query: What is the third law of thermodynamics?
+
+ID: Q1372, Domain: Chemistry
+Query: What is the chemical name for dry ice?
+
+ID: Q1373, Domain: Biology
+Query: What is the function of the spleen?
+
+ID: Q1374, Domain: Astronomy
+Query: What is the Kuiper Belt?
+
+ID: Q1375, Domain: Earth Science
+Query: What is the definition of tsunami?
+
+ID: Q1376, Domain: Physics
+Query: What is the law of conservation of charge?
+
+ID: Q1377, Domain: Chemistry
+Query: What is the definition of activation energy?
+
+ID: Q1378, Domain: Biology
+Query: What is the role of enzymes?
+
+ID: Q1379, Domain: Astronomy
+Query: What is the Milky Way?
+
+ID: Q1380, Domain: Earth Science
+Query: What is the definition of volcano?
+
+ID: Q1381, Domain: Physics
+Query: What is the principle of least action?
+
+ID: Q1382, Domain: Chemistry
+Query: What is the chemical name for table salt?
+
+ID: Q1383, Domain: Biology
+Query: What is the primary function of the skin?
+
+ID: Q1384, Domain: Astronomy
+Query: What is the celestial equator?
+
+ID: Q1385, Domain: Earth Science
+Query: What is the definition of earthquake?
+
+ID: Q1386, Domain: Physics
+Query: What is the wave-particle duality?
+
+ID: Q1387, Domain: Chemistry
+Query: What is the difference between acids and bases?
+
+ID: Q1388, Domain: Biology
+Query: What is the process of osmosis?
+
+ID: Q1389, Domain: Astronomy
+Query: What is the Big Bang theory?
+
+ID: Q1390, Domain: Earth Science
+Query: What is the definition of atmosphere?
+
+ID: Q1391, Domain: Physics
+Query: What is the Lorentz transformation?
+
+ID: Q1392, Domain: Chemistry
+Query: What is the chemical name for water?
+
+ID: Q1393, Domain: Biology
+Query: What is the function of the nervous system?
+
+ID: Q1394, Domain: Astronomy
+Query: What is the solar system?
+
+ID: Q1395, Domain: Earth Science
+Query: What is the definition of weather?
+
+ID: Q1396, Domain: Physics
+Query: What is the speed of light?
+
+ID: Q1397, Domain: Chemistry
+Query: What is the periodic law?
+
+ID: Q1398, Domain: Biology
+Query: What is the role of DNA?
+
+ID: Q1399, Domain: Astronomy
+Query: What is the universe?
+
+ID: Q1400, Domain: Earth Science
+Query: What is the definition of climate?
+
+ID: Q1401, Domain: Physics
+Query: What is the quantum of energy?
+
+ID: Q1402, Domain: Chemistry
+Query: What is the definition of molarity?
+
+ID: Q1403, Domain: Biology
+Query: What is the process of respiration?
+
+ID: Q1404, Domain: Astronomy
+Query: What is the galaxy?
+
+ID: Q1405, Domain: Earth Science
+Query: What is the definition of ocean?
+
+ID: Q1406, Domain: Physics
+Query: What is the uncertainty principle?
+
+ID: Q1407, Domain: Chemistry
+Query: What is the chemical name for ammonia?
+
+ID: Q1408, Domain: Biology
+Query: What is the function of the skeleton?
+
+ID: Q1409, Domain: Astronomy
+Query: What is the star?
+
+ID: Q1410, Domain: Earth Science
+Query: What is the definition of continent?
+
+ID: Q1411, Domain: Physics
+Query: What is the photoelectric effect?
+
+ID: Q1412, Domain: Chemistry
+Query: What is the difference between oxidation and reduction?
+
+ID: Q1413, Domain: Biology
+Query: What is the role of chlorophyll?
+
+ID: Q1414, Domain: Astronomy
+Query: What is the planet?
+
+ID: Q1415, Domain: Earth Science
+Query: What is the definition of island?
+
+ID: Q1416, Domain: Physics
+Query: What is the law of gravity?
+
+ID: Q1417, Domain: Chemistry
+Query: What is the definition of acid?
+
+ID: Q1418, Domain: Biology
+Query: What is the function of roots?
+
+ID: Q1419, Domain: Astronomy
+Query: What is the moon?
+
+ID: Q1420, Domain: Earth Science
+Query: What is the definition of river?
+
+ID: Q1421, Domain: Physics
+Query: What is the electric current?
+
+ID: Q1422, Domain: Chemistry
+Query: What is the definition of base?
+
+ID: Q1423, Domain: Biology
+Query: What is the role of stems?
+
+ID: Q1424, Domain: Astronomy
+Query: What is the asteroid?
+
+ID: Q1425, Domain: Earth Science
+Query: What is the definition of mountain?
+
+ID: Q1426, Domain: Physics
+Query: What is the magnetic field?
+
+ID: Q1427, Domain: Chemistry
+Query: What is the definition of salt?
+
+ID: Q1428, Domain: Biology
+Query: What is the function of leaves?
+
+ID: Q1429, Domain: Astronomy
+Query: What is the comet?
+
+ID: Q1430, Domain: Earth Science
+Query: What is the definition of lake?
+
+ID: Q1431, Domain: Physics
+Query: What is the electric potential?
+
+ID: Q1432, Domain: Chemistry
+Query: What is the definition of metal?
+
+ID: Q1433, Domain: Biology
+Query: What is the role of flowers?
+
+ID: Q1434, Domain: Astronomy
+Query: What is the meteoroid?
+
+ID: Q1435, Domain: Earth Science
+Query: What is the definition of desert?
+
+ID: Q1436, Domain: Physics
+Query: What is the resistance?
+
+ID: Q1437, Domain: Chemistry
+Query: What is the definition of nonmetal?
+
+ID: Q1438, Domain: Biology
+Query: What is the function of seeds?
+
+ID: Q1439, Domain: Astronomy
+Query: What is the meteor?
+
+ID: Q1440, Domain: Earth Science
+Query: What is the definition of forest?
+
+ID: Q1441, Domain: Physics
+Query: What is the capacitance?
+
+ID: Q1442, Domain: Chemistry
+Query: What is the definition of metalloid?
+
+ID: Q1443, Domain: Biology
+Query: What is the function of fruit?
+
+ID: Q1444, Domain: Astronomy
+Query: What is the meteorite?
+
+ID: Q1445, Domain: Earth Science
+Query: What is the definition of plain?
+
+ID: Q1446, Domain: Physics
+Query: What is the inductance?
+
+ID: Q1447, Domain: Chemistry
+Query: What is the definition of molecule?
+
+ID: Q1449, Domain: Astronomy
+Query: What is the orbit?
+
+ID: Q1450, Domain: Earth Science
+Query: What is the definition of valley?
+
+ID: Q1451, Domain: Physics
+Query: What is the frequency?
+
+ID: Q1452, Domain: Chemistry
+Query: What is the definition of compound?
+
+ID: Q1453, Domain: Biology
+Query: What is the function of nerves?
+
+ID: Q1454, Domain: Astronomy
+Query: What is the rotation?
+
+ID: Q1455, Domain: Earth Science
+Query: What is the definition of hill?
+
+ID: Q1456, Domain: Physics
+Query: What is the wavelength?
+
+ID: Q1457, Domain: Chemistry
+Query: What is the definition of mixture?
+
+ID: Q1458, Domain: Biology
+Query: What is the function of brain?
+
+ID: Q1459, Domain: Astronomy
+Query: What is the revolution?
+
+ID: Q1460, Domain: Earth Science
+Query: What is the definition of canyon?
+
+ID: Q1461, Domain: Physics
+Query: What is the speed?
+
+ID: Q1462, Domain: Chemistry
+Query: What is the definition of solution?
+
+ID: Q1463, Domain: Biology
+Query: What is the function of heart?
+
+ID: Q1464, Domain: Astronomy
+Query: What is the axis?
+
+ID: Q1465, Domain: Earth Science
+Query: What is the definition of plateau?
+
+ID: Q1466, Domain: Physics
+Query: What is the velocity?
+
+ID: Q1467, Domain: Chemistry
+Query: What is the definition of suspension?
+
+ID: Q1468, Domain: Biology
+Query: What is the function of lungs?
+
+ID: Q1469, Domain: Astronomy
+Query: What is the equinox?
+
+ID: Q1470, Domain: Earth Science
+Query: What is the definition of gulf?
+
+ID: Q1471, Domain: Physics
+Query: What is the acceleration?
+
+ID: Q1472, Domain: Chemistry
+Query: What is the definition of colloid?
+
+ID: Q1473, Domain: Biology
+Query: What is the function of stomach?
+
+ID: Q1474, Domain: Astronomy
+Query: What is the solstice?
+
+ID: Q1475, Domain: Earth Science
+Query: What is the definition of bay?
+
+ID: Q1476, Domain: Physics
+Query: What is the momentum?
+
+ID: Q1477, Domain: Chemistry
+Query: What is the definition of atom?
+
+ID: Q1478, Domain: Biology
+Query: What is the function of intestines?
+
+ID: Q1479, Domain: Astronomy
+Query: What is the penumbra?
+
+ID: Q1480, Domain: Earth Science
+Query: What is the definition of peninsula?
+
+ID: Q1481, Domain: Physics
+Query: What is the force?
+
+ID: Q1482, Domain: Chemistry
+Query: What is the definition of proton?
+
+ID: Q1483, Domain: Biology
+Query: What is the function of kidneys?
+
+ID: Q1484, Domain: Astronomy
+Query: What is the umbra?
+
+ID: Q1485, Domain: Earth Science
+Query: What is the definition of isthmus?
+
+ID: Q1486, Domain: Physics
+Query: What is the energy?
+
+ID: Q1487, Domain: Chemistry
+Query: What is the definition of neutron?
+
+ID: Q1488, Domain: Biology
+Query: What is the function of liver?
+
+ID: Q1489, Domain: Astronomy
+Query: What is the corona?
+
+ID: Q1490, Domain: Earth Science
+Query: What is the definition of strait?
+
+ID: Q1491, Domain: Physics
+Query: What is the work?
+
+ID: Q1492, Domain: Chemistry
+Query: What is the definition of electron?
+
+ID: Q1493, Domain: Biology
+Query: What is the function of pancreas?
+
+ID: Q1494, Domain: Astronomy
+Query: What is the photosphere?
+
+ID: Q1495, Domain: Earth Science
+Query: What is the definition of channel?
+
+ID: Q1496, Domain: Physics
+Query: What is the power?
+
+ID: Q1497, Domain: Chemistry
+Query: What is the definition of nucleus?
+
+ID: Q1498, Domain: Biology
+Query: What is the function of spleen?
+
+ID: Q1499, Domain: Astronomy
+Query: What is the chromosphere?
+
+ID: Q1500, Domain: Earth Science
+Query: What is the definition of lagoon?
+
+ID: Q1586, Domain: Geography
+Query: What is the definition of tributary?
+
+ID: Q3100, Domain: Mathematics
+Query: What is the definition of irrational number?
+
+ID: Q3312, Domain: Ethics
+Query: What is consequentialism?
+
+ID: Q3327, Domain: Philosophy
+Query: What is the problem of personal identity?
+
+ID: Q3359, Domain: Philosophy
+Query: What is the Gettier problem?
+
+ID: Q3366, Domain: Arts
+Query: What is the primary characteristic of Rococo art?
+
+ID: Q3371, Domain: Philosophy
+Query: What is the problem of personal identity?
+
+ID: Q3381, Domain: Literature
+Query: What is the term for a short
+
+ID: Q3384, Domain: Ethics
+Query: What is feminist ethics?
+
+ID: Q3395, Domain: Philosophy
+Query: What is the Categorical Imperative?
+
+ID: Q3397, Domain: Literature
+Query: Who wrote *The Catcher in the Rye*?
+
+ID: Q3399, Domain: Philosophy
+Query: What is the Problem of Induction?
+
+ID: Q3416, Domain: Ethics
+Query: What is the ethical argument for intellectual property rights?
+
+ID: Q3424, Domain: Ethics
+Query: What is the concept of negative and positive rights?
+
+ID: Q3455, Domain: Philosophy
+Query: What is the problem of other minds?
+
+ID: Q3460, Domain: Ethics
+Query: What is the ethical argument against capital punishment?
+
+ID: Q3467, Domain: Philosophy
+Query: What is the Euthyphro dilemma?
+
+ID: Q3475, Domain: Philosophy
+Query: What is the problem of personal identity?
+
+ID: Q3490, Domain: Arts
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q3494, Domain: Arts
+Query: What is the term for the art of designing and constructing buildings?
+
+ID: Q3495, Domain: Philosophy
+Query: What is the difference between analytic and continental philosophy?
+
+ID: Q3499, Domain: Philosophy
+Query: What is the hard problem of consciousness?
+
+ID: Q3501, Domain: Literature
+Query: What is the term for the perspective from which a story is told?
+
+ID: Q3515, Domain: Philosophy
+Query: What is the difference between a priori and a posteriori knowledge?
+
+ID: Q3518, Domain: Arts
+Query: What is the term for the art of beautiful handwriting?
+
+ID: Q3523, Domain: Philosophy
+Query: What is the difference between innate and acquired ideas?
+
+ID: Q3531, Domain: Philosophy
+Query: What is the cosmological argument?
+
+ID: Q3539, Domain: Philosophy
+Query: What is the Lying Paradox?
+
+ID: Q3544, Domain: Ethics
+Query: What is the concept of retributive justice?
+
+ID: Q3547, Domain: Philosophy
+Query: What is the Categorical Imperative?
+
+ID: Q3562, Domain: Arts
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q3563, Domain: Philosophy
+Query: What is the Hard Problem of Consciousness?
+
+ID: Q3571, Domain: Philosophy
+Query: What is the Identity of Indiscernibles?
+
+ID: Q3585, Domain: Literature
+Query: Who wrote *The Grapes of Wrath*?
+
+ID: Q3587, Domain: Philosophy
+Query: What is the Prisoner's Dilemma?
+
+ID: Q3589, Domain: Literature
+Query: What novel features the character Santiago
+
+ID: Q3590, Domain: Arts
+Query: What is the primary characteristic of Futurism?
+
+ID: Q3599, Domain: Philosophy
+Query: What is the Problem of Induction?
+
+ID: Q3604, Domain: Ethics
+Query: What is the ethical principle of veracity?
+
+ID: Q3608, Domain: Ethics
+Query: What is the ethical concept of moral hazard?
+
+ID: Q3609, Domain: Literature
+Query: What novel features the character Jay Gatsby?
+
+ID: Q3615, Domain: Philosophy
+Query: What is the difference between belief and knowledge?
+
+ID: Q3619, Domain: Philosophy
+Query: What is the Euthyphro Dilemma?
+
+ID: Q3620, Domain: Ethics
+Query: What is the ethical theory of Divine Command Theory?
+
+ID: Q3622, Domain: Arts
+Query: What is the primary characteristic of Expressionism?
+
+ID: Q3623, Domain: Philosophy
+Query: What is the philosophical view of determinism?
+
+ID: Q3627, Domain: Philosophy
+Query: What is the Ship of Theseus paradox?
+
+ID: Q3638, Domain: Arts
+Query: What is the primary characteristic of Cubism?
+
+ID: Q3644, Domain: Ethics
+Query: What is the concept of justice as equality?
+
+ID: Q3645, Domain: Literature
+Query: Who wrote *To Kill a Mockingbird*?
+
+ID: Q3646, Domain: Arts
+Query: What is the term for a printmaking technique where an image is incised into a copper plate?
+
+ID: Q3649, Domain: Literature
+Query: What novel features the character Jay Gatsby?
+
+ID: Q3658, Domain: Arts
+Query: What is the primary characteristic of Pop Art?
+
+ID: Q3659, Domain: Philosophy
+Query: What is the philosophical stance known as Skepticism?
+
+ID: Q3662, Domain: Arts
+Query: Which composer wrote *The Four Seasons*?
+
+ID: Q3663, Domain: Philosophy
+Query: What is the problem of evil?
+
+ID: Q3666, Domain: Arts
+Query: What is the term for a sculpture that is carved from one piece of material?
+
+ID: Q3667, Domain: Philosophy
+Query: What is the Identity of Indiscernibles?
+
+ID: Q3670, Domain: Arts
+Query: What is the term for a circular window in Gothic architecture?
+
+ID: Q3671, Domain: Philosophy
+Query: What is the core belief of Stoicism?
+
+ID: Q3672, Domain: Ethics
+Query: What is the ethical principle of autonomy?
+
+ID: Q3674, Domain: Arts
+Query: What is the term for the art of designing and constructing buildings?
+
+ID: Q3675, Domain: Philosophy
+Query: What is the philosophical problem known as the Paradox of the Heap?
+
+ID: Q3678, Domain: Arts
+Query: What is the primary characteristic of Rococo art?
+
+ID: Q3681, Domain: Literature
+Query: What is the term for a warning or indication of a future event in a story?
+
+ID: Q3682, Domain: Arts
+Query: Which artist is known for his large-scale
+
+ID: Q3683, Domain: Philosophy
+Query: What is the difference between belief and knowledge?
+
+ID: Q3686, Domain: Arts
+Query: What is the term for the arrangement of elements in a work of art?
+
+ID: Q3687, Domain: Philosophy
+Query: What is the Categorical Imperative?
+
+ID: Q3689, Domain: Literature
+Query: What novel features the character Holden Caulfield?
+
+ID: Q3691, Domain: Philosophy
+Query: What is the problem of other minds?
+
+ID: Q3693, Domain: Literature
+Query: What is the term for a long speech by one character alone on stage?
+
+ID: Q3694, Domain: Arts
+Query: What is the term for a painting of inanimate objects?
+
+ID: Q3698, Domain: Arts
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q3699, Domain: Philosophy
+Query: What is the difference between monism and dualism?
+
+ID: Q3701, Domain: Literature
+Query: What is the term for the perspective from which a story is told?
+
+ID: Q3703, Domain: Philosophy
+Query: What is the difference between epistemology and ontology?
+
+ID: Q3704, Domain: Ethics
+Query: Explain the concept of negative and positive duties.
+
+ID: Q3705, Domain: Literature
+Query: Who wrote the epic poem *The Aeneid*?
+
+ID: Q3706, Domain: Arts
+Query: What is the term for the combination of all the visible elements in a picture?
+
+ID: Q3707, Domain: Philosophy
+Query: What is the core argument of Stoicism?
+
+ID: Q3708, Domain: Ethics
+Query: What is the role of consequences in utilitarian ethics?
+
+ID: Q3709, Domain: Literature
+Query: What novel features the character Captain Nemo?
+
+ID: Q3710, Domain: Arts
+Query: What is the term for a musical piece performed by two singers or instruments?
+
+ID: Q3711, Domain: Philosophy
+Query: What is the philosophical problem known as the Paradox of the Heap?
+
+ID: Q3712, Domain: Ethics
+Query: What is the ethical dilemma presented by the Trolley Problem?
+
+ID: Q3713, Domain: Literature
+Query: What is the term for the main character in a literary work?
+
+ID: Q3714, Domain: Arts
+Query: What is the primary characteristic of Gothic architecture?
+
+ID: Q3715, Domain: Philosophy
+Query: What is the difference between a priori and a posteriori knowledge?
+
+ID: Q3716, Domain: Ethics
+Query: What is the ethical argument for freedom of speech?
+
+ID: Q3717, Domain: Literature
+Query: Who wrote *The Stranger*?
+
+ID: Q3718, Domain: Arts
+Query: What is the term for the art of beautiful handwriting?
+
+ID: Q3719, Domain: Philosophy
+Query: What is the core belief of Nihilism?
+
+ID: Q3720, Domain: Ethics
+Query: What is corporate social responsibility?
+
+ID: Q3721, Domain: Literature
+Query: What is the term for a brief
+
+ID: Q3722, Domain: Arts
+Query: Which artist is known for his signature style of brightly colored cartoon characters?
+
+ID: Q3723, Domain: Philosophy
+Query: What is the difference between innate and acquired ideas?
+
+ID: Q3724, Domain: Ethics
+Query: What is the ethical principle of double effect?
+
+ID: Q3725, Domain: Literature
+Query: Who wrote *Crime and Punishment*?
+
+ID: Q3726, Domain: Arts
+Query: What is the primary characteristic of Fauvism?
+
+ID: Q3727, Domain: Philosophy
+Query: What is the philosophical stance known as Skepticism?
+
+ID: Q3728, Domain: Ethics
+Query: What is the ethical argument against whistleblowing?
+
+ID: Q3729, Domain: Literature
+Query: What novel features the character Raskolnikov?
+
+ID: Q3730, Domain: Arts
+Query: What is the term for a technique where the artist paints directly onto a dry plaster surface?
+
+ID: Q3731, Domain: Philosophy
+Query: What is the cosmological argument?
+
+ID: Q3732, Domain: Ethics
+Query: What is the difference between moral duty and moral sentiment?
+
+ID: Q3733, Domain: Literature
+Query: What is the term for a figure of speech that compares two unlike things without using "like" or "as"?
+
+ID: Q3734, Domain: Arts
+Query: What is the term for the quality of sound in music?
+
+ID: Q3735, Domain: Philosophy
+Query: What is the philosophical problem known as Zeno's Paradoxes?
+
+ID: Q3736, Domain: Ethics
+Query: What is the ethical concept of distributive justice?
+
+ID: Q3737, Domain: Literature
+Query: Who wrote *The Picture of Dorian Gray*?
+
+ID: Q3738, Domain: Arts
+Query: What is the primary characteristic of Dadaism?
+
+ID: Q3739, Domain: Philosophy
+Query: What is the Lying Paradox?
+
+ID: Q3740, Domain: Ethics
+Query: What is the ethical argument for universal healthcare?
+
+ID: Q3741, Domain: Literature
+Query: What is the term for the use of humor
+
+ID: Q3742, Domain: Arts
+Query: Which artist is famous for the painting *Guernica*?
+
+ID: Q3743, Domain: Philosophy
+Query: What is the difference between realism and anti-realism?
+
+ID: Q3744, Domain: Ethics
+Query: What is the concept of retributive justice?
+
+ID: Q3745, Domain: Literature
+Query: Who wrote the play *Macbeth*?
+
+ID: Q3746, Domain: Arts
+Query: What is the term for a single piece of stone or marble used to create a tall
+
+ID: Q3747, Domain: Philosophy
+Query: What is the Categorical Imperative?
+
+ID: Q3748, Domain: Ethics
+Query: What is the difference between charity and duty?
+
+ID: Q3749, Domain: Literature
+Query: What novel is set in the American Civil War and features the character Henry Fleming?
+
+ID: Q3750, Domain: Arts
+Query: What is the term for the architectural style characterized by clean lines and minimal ornamentation?
+
+ID: Q3751, Domain: Philosophy
+Query: What is the core belief of Transcendentalism?
+
+ID: Q3752, Domain: Ethics
+Query: What is the ethical principle of utility?
+
+ID: Q3753, Domain: Literature
+Query: What is the term for a narrative that can be interpreted to reveal a hidden meaning?
+
+ID: Q3754, Domain: Arts
+Query: Who composed *The Rite of Spring*?
+
+ID: Q3755, Domain: Philosophy
+Query: What is the philosophical problem known as the Problem of Evil?
+
+ID: Q3756, Domain: Ethics
+Query: What is animal rights ethics?
+
+ID: Q3757, Domain: Literature
+Query: Who wrote *Don Quixote*?
+
+ID: Q3758, Domain: Arts
+Query: What is the term for a type of printmaking where the image is drawn onto a stone surface?
+
+ID: Q3759, Domain: Philosophy
+Query: What is the difference between form and content?
+
+ID: Q3760, Domain: Ethics
+Query: What is the ethical concept of moral luck?
+
+ID: Q3761, Domain: Literature
+Query: What is the term for the pattern of sound created by stressed and unstressed syllables in poetry?
+
+ID: Q3762, Domain: Arts
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q3763, Domain: Philosophy
+Query: What is the Hard Problem of Consciousness?
+
+ID: Q3764, Domain: Ethics
+Query: What is the difference between moral rights and legal rights?
+
+ID: Q3765, Domain: Literature
+Query: Who wrote *Heart of Darkness*?
+
+ID: Q3766, Domain: Arts
+Query: What is the term for the arrangement of musical sounds in time?
+
+ID: Q3767, Domain: Philosophy
+Query: What is the difference between nominalism and realism?
+
+ID: Q3768, Domain: Ethics
+Query: What is the ethical implication of data privacy?
+
+ID: Q3769, Domain: Literature
+Query: What novel features the character Leopold Bloom?
+
+ID: Q3770, Domain: Arts
+Query: What is the term for a technique that creates the illusion of depth by making distant objects paler and less detailed?
+
+ID: Q3771, Domain: Philosophy
+Query: What is the Identity of Indiscernibles?
+
+ID: Q3772, Domain: Ethics
+Query: What is the ethical theory of feminist ethics?
+
+ID: Q3773, Domain: Literature
+Query: What is the term for a recurring motif or idea in a literary work?
+
+ID: Q3774, Domain: Arts
+Query: What is the term for a dome built on a square base?
+
+ID: Q3775, Domain: Philosophy
+Query: What is the philosophical problem known as the Paradox of the Ravens?
+
+ID: Q3776, Domain: Ethics
+Query: What is the ethical argument for freedom of religion?
+
+ID: Q3777, Domain: Literature
+Query: Who wrote *The Lottery*?
+
+ID: Q3778, Domain: Arts
+Query: What is the primary characteristic of Post-Impressionism?
+
+ID: Q3779, Domain: Philosophy
+Query: What is the core belief of Epiphenomenalism?
+
+ID: Q3780, Domain: Ethics
+Query: What is the concept of moral injury?
+
+ID: Q3781, Domain: Literature
+Query: What is the term for a work that treats a serious subject in a light or satirical manner?
+
+ID: Q3782, Domain: Arts
+Query: Which artist is known for his large-scale
+
+ID: Q3783, Domain: Philosophy
+Query: What is the difference between necessary and sufficient conditions?
+
+ID: Q3784, Domain: Ethics
+Query: What is the ethical principle of fidelity?
+
+ID: Q3785, Domain: Literature
+Query: Who wrote *The Grapes of Wrath*?
+
+ID: Q3786, Domain: Arts
+Query: What is the term for a technique where lines are scratched into a surface to create an image?
+
+ID: Q3787, Domain: Philosophy
+Query: What is the Prisoner's Dilemma?
+
+ID: Q3788, Domain: Ethics
+Query: What is the concept of moral luck?
+
+ID: Q3789, Domain: Literature
+Query: What novel features the character Santiago
+
+ID: Q3790, Domain: Arts
+Query: What is the primary characteristic of Futurism?
+
+ID: Q3791, Domain: Philosophy
+Query: What is the core belief of Quietism?
+
+ID: Q3792, Domain: Ethics
+Query: What is the ethical argument against death penalty?
+
+ID: Q3793, Domain: Literature
+Query: What is the term for a character who contrasts with another character?
+
+ID: Q3794, Domain: Arts
+Query: What is the term for the process of creating a sculpture by pouring liquid material into a mold?
+
+ID: Q3795, Domain: Philosophy
+Query: What is the difference between primary and secondary qualities?
+
+ID: Q3796, Domain: Ethics
+Query: What is the ethical implication of genetic screening?
+
+ID: Q3797, Domain: Literature
+Query: Who wrote *The Road*?
+
+ID: Q3798, Domain: Arts
+Query: What is the primary characteristic of Deconstructivism in architecture?
+
+ID: Q3799, Domain: Philosophy
+Query: What is the Problem of Induction?
+
+ID: Q3800, Domain: Ethics
+Query: What is the definition of ethical pluralism?
+
+ID: Q3801, Domain: Literature
+Query: What is the term for a break in the narrative to depict earlier events?
+
+ID: Q3802, Domain: Arts
+Query: Which Renaissance painter is known for *The School of Athens*?
+
+ID: Q3803, Domain: Philosophy
+Query: What is the difference between realism and idealism?
+
+ID: Q3804, Domain: Ethics
+Query: What is the ethical principle of veracity?
+
+ID: Q3805, Domain: Literature
+Query: Who wrote *Dracula*?
+
+ID: Q3806, Domain: Arts
+Query: What is the term for a decorative pattern created by cutting and fitting small pieces of colored material?
+
+ID: Q3807, Domain: Philosophy
+Query: What is the core argument of phenomenology?
+
+ID: Q3808, Domain: Ethics
+Query: What is the ethical concept of moral hazard?
+
+ID: Q3809, Domain: Literature
+Query: What novel features the character Jay Gatsby?
+
+ID: Q3810, Domain: Arts
+Query: What is the term for the repetition of a musical idea at a different pitch level?
+
+ID: Q3811, Domain: Philosophy
+Query: What is the philosophical problem known as the Problem of Universals?
+
+ID: Q3812, Domain: Ethics
+Query: What is the ethical argument for animal welfare?
+
+ID: Q3813, Domain: Literature
+Query: What is the term for a character who undergoes little or no change throughout the story?
+
+ID: Q3814, Domain: Arts
+Query: What is the primary characteristic of Art Deco?
+
+ID: Q3815, Domain: Philosophy
+Query: What is the difference between belief and knowledge?
+
+ID: Q3816, Domain: Ethics
+Query: What is the ethical implication of AI bias?
+
+ID: Q3817, Domain: Literature
+Query: Who wrote *The Color Purple*?
+
+ID: Q3818, Domain: Arts
+Query: What is the term for the art of arranging sounds in a sequence to create a unified and continuous composition?
+
+ID: Q3819, Domain: Philosophy
+Query: What is the Euthyphro Dilemma?
+
+ID: Q3820, Domain: Ethics
+Query: What is the ethical theory of Divine Command Theory?
+
+ID: Q3821, Domain: Literature
+Query: What is the term for a poem that celebrates a particular subject?
+
+ID: Q3822, Domain: Arts
+Query: What is the primary characteristic of Expressionism?
+
+ID: Q3823, Domain: Philosophy
+Query: What is the philosophical view of determinism?
+
+ID: Q3824, Domain: Ethics
+Query: What is the ethical concept of proportionality?
+
+ID: Q3825, Domain: Literature
+Query: Who wrote *The Sun Also Rises*?
+
+ID: Q3826, Domain: Arts
+Query: What is the term for the contrast between light and dark in a painting?
+
+ID: Q3827, Domain: Philosophy
+Query: What is the Ship of Theseus paradox?
+
+ID: Q3828, Domain: Ethics
+Query: What is the difference between absolute and relative morality?
+
+ID: Q3829, Domain: Literature
+Query: What novel features the character Bigger Thomas?
+
+ID: Q3830, Domain: Arts
+Query: What is the term for a small tower-like projection on a fortress or castle?
+
+ID: Q3831, Domain: Philosophy
+Query: What is the core belief of Utilitarianism?
+
+ID: Q3832, Domain: Ethics
+Query: What is the ethical principle of non-exploitation?
+
+ID: Q3833, Domain: Literature
+Query: What is the term for a story that serves as an extended metaphor?
+
+ID: Q3834, Domain: Arts
+Query: What is the term for a musical composition with three main sections?
+
+ID: Q3835, Domain: Philosophy
+Query: What is the philosophical problem known as the Problem of Free Will?
+
+ID: Q3836, Domain: Ethics
+Query: What is the ethical argument against poverty?
+
+ID: Q3837, Domain: Literature
+Query: Who wrote *Their Eyes Were Watching God*?
+
+ID: Q3838, Domain: Arts
+Query: What is the primary characteristic of Cubism?
+
+ID: Q3839, Domain: Philosophy
+Query: What is the Ontological Argument?
+
+ID: Q3840, Domain: Ethics
+Query: What is the ethical theory of contractarianism?
+
+ID: Q3841, Domain: Literature
+Query: What is the term for a dramatic work that ends in disaster for the protagonist?
+
+ID: Q3842, Domain: Arts
+Query: What is the term for the use of small
+
+ID: Q3843, Domain: Philosophy
+Query: What is the difference between subjective and objective truth?
+
+ID: Q3844, Domain: Ethics
+Query: What is the concept of justice as equality?
+
+ID: Q3845, Domain: Literature
+Query: Who wrote *To Kill a Mockingbird*?
+
+ID: Q3846, Domain: Arts
+Query: What is the term for a printmaking technique where an image is incised into a copper plate?
+
+ID: Q3847, Domain: Philosophy
+Query: What is the core belief of Logical Positivism?
+
+ID: Q3848, Domain: Ethics
+Query: What is the ethical implication of biotechnology?
+
+ID: Q3849, Domain: Literature
+Query: What novel features the character Jay Gatsby?
+
+ID: Q3850, Domain: Arts
+Query: What is the primary characteristic of Post-Structuralism in architecture?
+
+ID: Q3851, Domain: Philosophy
+Query: What is the philosophical problem known as the Apeiron?
+
+ID: Q3852, Domain: Ethics
+Query: What is the ethical principle of do no harm?
+
+ID: Q3853, Domain: Literature
+Query: What is the term for a central idea or message of a literary work?
+
+ID: Q3854, Domain: Arts
+Query: What is the term for the color scheme composed of colors adjacent to each other on the color wheel?
+
+ID: Q3855, Domain: Philosophy
+Query: What is the difference between deductive and inductive arguments?
+
+ID: Q3856, Domain: Ethics
+Query: What is the ethical argument for universal basic income?
+
+ID: Q3857, Domain: Literature
+Query: Who wrote *The Crucible*?
+
+ID: Q3858, Domain: Arts
+Query: What is the primary characteristic of Pop Art?
+
+ID: Q3859, Domain: Philosophy
+Query: What is the philosophical stance known as Skepticism?
+
+ID: Q3860, Domain: Ethics
+Query: What is the definition of ethical hedonism?
+
+ID: Q3861, Domain: Literature
+Query: What is the term for a literary work that exposes human folly?
+
+ID: Q3862, Domain: Arts
+Query: Which composer wrote *The Four Seasons*?
+
+ID: Q3863, Domain: Philosophy
+Query: What is the problem of evil?
+
+ID: Q3864, Domain: Ethics
+Query: What is the ethical concept of supererogation?
+
+ID: Q3865, Domain: Literature
+Query: Who wrote *The Odyssey*?
+
+ID: Q3866, Domain: Arts
+Query: What is the term for a sculpture that is carved from one piece of material?
+
+ID: Q3867, Domain: Philosophy
+Query: What is the Identity of Indiscernibles?
+
+ID: Q3868, Domain: Ethics
+Query: What is the difference between moral duty and moral worth?
+
+ID: Q3869, Domain: Literature
+Query: What novel features the character Gregor Samsa?
+
+ID: Q3870, Domain: Arts
+Query: What is the term for a circular window in Gothic architecture?
+
+ID: Q3871, Domain: Philosophy
+Query: What is the core belief of Stoicism?
+
+ID: Q3872, Domain: Ethics
+Query: What is the ethical principle of autonomy?
+
+ID: Q3873, Domain: Literature
+Query: What is the term for the use of symbols to represent ideas?
+
+ID: Q3874, Domain: Arts
+Query: What is the term for the art of designing and constructing buildings?
+
+ID: Q3875, Domain: Philosophy
+Query: What is the philosophical problem known as the Paradox of the Heap?
+
+ID: Q3876, Domain: Ethics
+Query: What is the ethical argument against animal experimentation?
+
+ID: Q3877, Domain: Literature
+Query: Who wrote *The Little Prince*?
+
+ID: Q3878, Domain: Arts
+Query: What is the primary characteristic of Rococo art?
+
+ID: Q3879, Domain: Philosophy
+Query: What is the difference between rationalism and empiricism?
+
+ID: Q3880, Domain: Ethics
+Query: What is the definition of ethical objectivism?
+
+ID: Q3881, Domain: Literature
+Query: What is the term for a warning or indication of a future event in a story?
+
+ID: Q3882, Domain: Arts
+Query: Which artist is known for his large-scale
+
+ID: Q3883, Domain: Philosophy
+Query: What is the difference between belief and knowledge?
+
+ID: Q3884, Domain: Ethics
+Query: What is the ethical concept of moral responsibility?
+
+ID: Q3885, Domain: Literature
+Query: Who wrote *Things Fall Apart*?
+
+ID: Q3886, Domain: Arts
+Query: What is the term for the arrangement of elements in a work of art?
+
+ID: Q3887, Domain: Philosophy
+Query: What is the Categorical Imperative?
+
+ID: Q3888, Domain: Ethics
+Query: What is the difference between intrinsic and extrinsic goods?
+
+ID: Q3889, Domain: Literature
+Query: What novel features the character Holden Caulfield?
+
+ID: Q3890, Domain: Arts
+Query: What is the primary characteristic of Baroque architecture?
+
+ID: Q3891, Domain: Philosophy
+Query: What is the problem of other minds?
+
+ID: Q3892, Domain: Ethics
+Query: What is the ethical principle of confidentiality?
+
+ID: Q3893, Domain: Literature
+Query: What is the term for a long speech by one character alone on stage?
+
+ID: Q3894, Domain: Arts
+Query: What is the term for a painting of inanimate objects?
+
+ID: Q3895, Domain: Philosophy
+Query: What is the philosophical stance known as Nihilism?
+
+ID: Q3896, Domain: Ethics
+Query: What is the ethical argument for human rights?
+
+ID: Q3897, Domain: Literature
+Query: Who wrote *One Hundred Years of Solitude*?
+
+ID: Q3898, Domain: Arts
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q3899, Domain: Philosophy
+Query: What is the difference between monism and dualism?
+
+ID: Q3900, Domain: Ethics
+Query: What is the definition of ethical dilemma?
+
+ID: Q3901, Domain: Literature
+Query: What is the term for the perspective from which a story is told?
+
+ID: Q3902, Domain: Arts
+Query: Which Renaissance artist is known for *The Last Supper*?
+
+ID: Q3903, Domain: Philosophy
+Query: What is the difference between epistemology and ontology?
+
+ID: Q3904, Domain: Ethics
+Query: Explain the concept of negative and positive duties.
+
+ID: Q3905, Domain: Literature
+Query: Who wrote the epic poem *The Aeneid*?
+
+ID: Q3906, Domain: Arts
+Query: What is the term for the combination of all the visible elements in a picture?
+
+ID: Q3907, Domain: Philosophy
+Query: What is the core argument of Stoicism?
+
+ID: Q3908, Domain: Ethics
+Query: What is the role of consequences in utilitarian ethics?
+
+ID: Q3909, Domain: Literature
+Query: What novel features the character Captain Nemo?
+
+ID: Q3910, Domain: Arts
+Query: What is the term for a musical piece performed by two singers or instruments?
+
+ID: Q3911, Domain: Philosophy
+Query: What is the philosophical problem known as the Paradox of the Heap?
+
+ID: Q3912, Domain: Ethics
+Query: What is the ethical dilemma presented by the Trolley Problem?
+
+ID: Q3913, Domain: Literature
+Query: What is the term for the main character in a literary work?
+
+ID: Q3914, Domain: Arts
+Query: What is the primary characteristic of Gothic architecture?
+
+ID: Q3915, Domain: Philosophy
+Query: What is the difference between a priori and a posteriori knowledge?
+
+ID: Q3916, Domain: Ethics
+Query: What is the ethical argument for freedom of speech?
+
+ID: Q3917, Domain: Literature
+Query: Who wrote *The Stranger*?
+
+ID: Q3918, Domain: Arts
+Query: What is the term for the art of beautiful handwriting?
+
+ID: Q3919, Domain: Philosophy
+Query: What is the core belief of Nihilism?
+
+ID: Q3920, Domain: Ethics
+Query: What is corporate social responsibility?
+
+ID: Q3921, Domain: Literature
+Query: What is the term for a brief
+
+ID: Q3922, Domain: Arts
+Query: Which artist is known for his signature style of brightly colored cartoon characters?
+
+ID: Q3923, Domain: Philosophy
+Query: What is the difference between innate and acquired ideas?
+
+ID: Q3924, Domain: Ethics
+Query: What is the ethical principle of double effect?
+
+ID: Q3925, Domain: Literature
+Query: Who wrote *Crime and Punishment*?
+
+ID: Q3926, Domain: Arts
+Query: What is the primary characteristic of Fauvism?
+
+ID: Q3927, Domain: Philosophy
+Query: What is the philosophical stance known as Skepticism?
+
+ID: Q3928, Domain: Ethics
+Query: What is the ethical argument against whistleblowing?
+
+ID: Q3929, Domain: Literature
+Query: What novel features the character Raskolnikov?
+
+ID: Q3930, Domain: Arts
+Query: What is the term for a technique where the artist paints directly onto a dry plaster surface?
+
+ID: Q3931, Domain: Philosophy
+Query: What is the cosmological argument?
+
+ID: Q3932, Domain: Ethics
+Query: What is the difference between moral duty and moral sentiment?
+
+ID: Q3933, Domain: Literature
+Query: What is the term for a figure of speech that compares two unlike things without using "like" or "as"?
+
+ID: Q3934, Domain: Arts
+Query: What is the term for the quality of sound in music?
+
+ID: Q3935, Domain: Philosophy
+Query: What is the philosophical problem known as Zeno's Paradoxes?
+
+ID: Q3936, Domain: Ethics
+Query: What is the ethical concept of distributive justice?
+
+ID: Q3937, Domain: Literature
+Query: Who wrote *The Picture of Dorian Gray*?
+
+ID: Q3938, Domain: Arts
+Query: What is the primary characteristic of Dadaism?
+
+ID: Q3939, Domain: Philosophy
+Query: What is the Lying Paradox?
+
+ID: Q3940, Domain: Ethics
+Query: What is the ethical argument for universal healthcare?
+
+ID: Q3941, Domain: Literature
+Query: What is the term for the use of humor
+
+ID: Q3942, Domain: Arts
+Query: Which artist is famous for the painting *Guernica*?
+
+ID: Q3943, Domain: Philosophy
+Query: What is the difference between realism and anti-realism?
+
+ID: Q3944, Domain: Ethics
+Query: What is the concept of retributive justice?
+
+ID: Q3945, Domain: Literature
+Query: Who wrote the play *Macbeth*?
+
+ID: Q3946, Domain: Arts
+Query: What is the term for a single piece of stone or marble used to create a tall
+
+ID: Q3947, Domain: Philosophy
+Query: What is the Categorical Imperative?
+
+ID: Q3948, Domain: Ethics
+Query: What is the difference between charity and duty?
+
+ID: Q3949, Domain: Literature
+Query: What novel is set in the American Civil War and features the character Henry Fleming?
+
+ID: Q3950, Domain: Arts
+Query: What is the term for the architectural style characterized by clean lines and minimal ornamentation?
+
+ID: Q3951, Domain: Philosophy
+Query: What is the core belief of Transcendentalism?
+
+ID: Q3952, Domain: Ethics
+Query: What is the ethical principle of utility?
+
+ID: Q3953, Domain: Literature
+Query: What is the term for a narrative that can be interpreted to reveal a hidden meaning?
+
+ID: Q3954, Domain: Arts
+Query: Who composed *The Rite of Spring*?
+
+ID: Q3955, Domain: Philosophy
+Query: What is the philosophical problem known as the Problem of Evil?
+
+ID: Q3956, Domain: Ethics
+Query: What is animal rights ethics?
+
+ID: Q3957, Domain: Literature
+Query: Who wrote *Don Quixote*?
+
+ID: Q3958, Domain: Arts
+Query: What is the term for a type of printmaking where the image is drawn onto a stone surface?
+
+ID: Q3959, Domain: Philosophy
+Query: What is the difference between form and content?
+
+ID: Q3960, Domain: Ethics
+Query: What is the ethical concept of moral luck?
+
+ID: Q3961, Domain: Literature
+Query: What is the term for the pattern of sound created by stressed and unstressed syllables in poetry?
+
+ID: Q3962, Domain: Arts
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q3963, Domain: Philosophy
+Query: What is the Hard Problem of Consciousness?
+
+ID: Q3964, Domain: Ethics
+Query: What is the difference between moral rights and legal rights?
+
+ID: Q3965, Domain: Literature
+Query: Who wrote *Heart of Darkness*?
+
+ID: Q3966, Domain: Arts
+Query: What is the term for the arrangement of musical sounds in time?
+
+ID: Q3967, Domain: Philosophy
+Query: What is the difference between nominalism and realism?
+
+ID: Q3968, Domain: Ethics
+Query: What is the ethical implication of data privacy?
+
+ID: Q3969, Domain: Literature
+Query: What novel features the character Leopold Bloom?
+
+ID: Q3970, Domain: Arts
+Query: What is the term for a technique that creates the illusion of depth by making distant objects paler and less detailed?
+
+ID: Q3971, Domain: Philosophy
+Query: What is the Identity of Indiscernibles?
+
+ID: Q3972, Domain: Ethics
+Query: What is the ethical theory of feminist ethics?
+
+ID: Q3973, Domain: Literature
+Query: What is the term for a recurring motif or idea in a literary work?
+
+ID: Q3974, Domain: Arts
+Query: What is the term for a dome built on a square base?
+
+ID: Q3975, Domain: Philosophy
+Query: What is the philosophical problem known as the Paradox of the Ravens?
+
+ID: Q3976, Domain: Ethics
+Query: What is the ethical argument for freedom of religion?
+
+ID: Q3977, Domain: Literature
+Query: Who wrote *The Lottery*?
+
+ID: Q3978, Domain: Arts
+Query: What is the primary characteristic of Post-Impressionism?
+
+ID: Q3979, Domain: Philosophy
+Query: What is the core belief of Epiphenomenalism?
+
+ID: Q3980, Domain: Ethics
+Query: What is the concept of moral injury?
+
+ID: Q3981, Domain: Literature
+Query: What is the term for a work that treats a serious subject in a light or satirical manner?
+
+ID: Q3982, Domain: Arts
+Query: Which artist is known for his large-scale
+
+ID: Q3983, Domain: Philosophy
+Query: What is the difference between necessary and sufficient conditions?
+
+ID: Q3984, Domain: Ethics
+Query: What is the ethical principle of fidelity?
+
+ID: Q3985, Domain: Literature
+Query: Who wrote *The Grapes of Wrath*?
+
+ID: Q3986, Domain: Arts
+Query: What is the term for a technique where lines are scratched into a surface to create an image?
+
+ID: Q3987, Domain: Philosophy
+Query: What is the Prisoner's Dilemma?
+
+ID: Q3988, Domain: Ethics
+Query: What is the concept of moral luck?
+
+ID: Q3989, Domain: Literature
+Query: What novel features the character Santiago
+
+ID: Q3990, Domain: Arts
+Query: What is the primary characteristic of Futurism?
+
+ID: Q3991, Domain: Philosophy
+Query: What is the core belief of Quietism?
+
+ID: Q3992, Domain: Ethics
+Query: What is the ethical argument against death penalty?
+
+ID: Q3993, Domain: Literature
+Query: What is the term for a character who contrasts with another character?
+
+ID: Q3994, Domain: Arts
+Query: What is the term for the process of creating a sculpture by pouring liquid material into a mold?
+
+ID: Q3995, Domain: Philosophy
+Query: What is the difference between primary and secondary qualities?
+
+ID: Q3996, Domain: Ethics
+Query: What is the ethical implication of genetic screening?
+
+ID: Q3997, Domain: Literature
+Query: Who wrote *The Road*?
+
+ID: Q3998, Domain: Arts
+Query: What is the primary characteristic of Deconstructivism in architecture?
+
+ID: Q3999, Domain: Philosophy
+Query: What is the Problem of Induction?
+
+ID: Q4000, Domain: Ethics
+Query: What is the definition of ethical pluralism?
+
+ID: Q4062, Domain: GK
+Query: Who wrote the play *Romeo and Juliet*?
+
+ID: Q4539, Domain: Finance
+Query: What is the efficient market hypothesis?
+
+ID: Q4551, Domain: GK
+Query: What is the name of the current that warms Western Europe?
+
+ID: Q4552, Domain: GK
+Query: Who was the first female Prime Minister of the United Kingdom?
+
+ID: Q4583, Domain: Finance
+Query: What is a mutual fund?
+
+ID: Q4012, Domain: Finance
+Query: What is a Certificate of Deposit ($\text{CD}$)?
+
+ID: Q4040, Domain: Technology
+Query: What is the purpose of a load balancer?
+
+ID: Q4053, Domain: GK
+Query: Which country is the largest by population in Africa?
+
+ID: Q4056, Domain: Economics
+Query: What is the supply chain?
+
+ID: Q4065, Domain: Technology
+Query: What is the difference between $\text{HTTP}$ and $\text{FTP}$?
+
+ID: Q4067, Domain: Finance
+Query: What is the definition of working capital?
+
+ID: Q4069, Domain: Mathematics
+Query: What is the definition of eigenvalue?
+
+ID: Q4083, Domain: GK
+Query: What is the deepest point in the Earth's oceans?
+
+ID: Q4086, Domain: Economics
+Query: What is the term for the sum of all past budget deficits?
+
+ID: Q5000, Domain: Technology
+Query: What is Adware?
+
+ID: Q4103, Domain: GK
+Query: What is the highest mountain peak in Africa?
+
+ID: Q4107, Domain: Finance
+Query: What is the definition of liquidity risk?
+
+ID: Q4114, Domain: Mathematics
+Query: What is the definition of a limit cycle?
+
+ID: Q4116, Domain: Economics
+Query: What is crowding out?
+
+ID: Q4118, Domain: GK
+Query: Who wrote the play *Death of a Salesman*?
+
+ID: Q4124, Domain: Mathematics
+Query: What is the difference between Euclidean and non-Euclidean geometry?
+
+ID: Q4127, Domain: Finance
+Query: What is the Black-Scholes model used for?
+
+ID: Q4130, Domain: Technology
+Query: What is $\text{REST}$ (Representational State Transfer)?
+
+ID: Q4131, Domain: Economics
+Query: What is the formula for calculating the unemployment rate?
+
+ID: Q4134, Domain: Mathematics
+Query: What is the Intermediate Value Theorem?
+
+ID: Q4138, Domain: GK
+Query: What year did the Ottoman Empire officially dissolve?
+
+ID: Q4139, Domain: Mathematics
+Query: What is the definition of a rational number?
+
+ID: Q4140, Domain: Technology
+Query: What is containerization (e.g.
+
+ID: Q4141, Domain: Economics
+Query: What is Keynesian economics?
+
+ID: Q4145, Domain: Technology
+Query: What is the difference between a virus and a worm?
+
+ID: Q4148, Domain: GK
+Query: What is the definition of tributary?
+
+ID: Q4153, Domain: GK
+Query: What famous landmark was built as a memorial for Queen Victoria?
+
+ID: Q4157, Domain: Finance
+Query: What is a mutual fund?
+
+ID: Q4158, Domain: GK
+Query: Which international organization is responsible for global trade rules?
+
+ID: Q4161, Domain: Economics
+Query: What is the definition of monetary aggregate?
+
+ID: Q4162, Domain: Finance
+Query: What is a bond rating?
+
+ID: Q4164, Domain: Mathematics
+Query: What is the Law of Cosines?
+
+ID: Q4167, Domain: Finance
+Query: What is the definition of liquidity?
+
+ID: Q4168, Domain: GK
+Query: What is the study of knowledge
+
+ID: Q4174, Domain: Mathematics
+Query: What is the difference between a sequence and a series?
+
+ID: Q4177, Domain: Finance
+Query: What is the formula for present value?
+
+ID: Q4179, Domain: Mathematics
+Query: What is the definition of logarithm?
+
+ID: Q4186, Domain: Economics
+Query: What is the difference between cyclical and structural unemployment?
+
+ID: Q4194, Domain: Mathematics
+Query: What is the Law of Sines?
+
+ID: Q4195, Domain: Technology
+Query: What is the difference between desktop and web applications?
+
+ID: Q4197, Domain: Finance
+Query: What is the term for the percentage of loans a bank must keep on reserve?
+
+ID: Q4198, Domain: GK
+Query: What is the largest rainforest in the world?
+
+ID: Q4207, Domain: Finance
+Query: What is the difference between gross profit and net profit?
+
+ID: Q4208, Domain: GK
+Query: Which country is known as the "Land of the Rising Sun"?
+
+ID: Q4212, Domain: Finance
+Query: What is the purpose of capital gains tax?
+
+ID: Q4220, Domain: Technology
+Query: What is $\text{SQL}$ injection?
+
+ID: Q4223, Domain: GK
+Query: Which ocean is the smallest and shallowest?
+
+ID: Q4228, Domain: GK
+Query: Who wrote *The Divine Comedy*?
+
+ID: Q4231, Domain: Economics
+Query: What is the difference between nominal and real $\text{GDP}$?
+
+ID: Q4233, Domain: GK
+Query: What is the name of the strait that connects the Black Sea to the Aegean Sea?
+
+ID: Q4235, Domain: Technology
+Query: What is a content delivery network ($\text{CDN}$)?
+
+ID: Q4239, Domain: Mathematics
+Query: What is the product rule for differentiation?
+
+ID: Q4242, Domain: Finance
+Query: What is the definition of asset-backed security ($\text{ABS}$)?
+
+ID: Q4243, Domain: GK
+Query: What is the name of the supercontinent that existed approximately 300 million years ago?
+
+ID: Q4247, Domain: Finance
+Query: What is a mortgage-backed security ($\text{MBS}$)?
+
+ID: Q4248, Domain: GK
+Query: What is the primary characteristic of Gothic architecture?
+
+ID: Q4250, Domain: Technology
+Query: What is $\text{DevOps}$?
+
+ID: Q4262, Domain: Finance
+Query: What is the Sharpe Ratio used to measure?
+
+ID: Q4263, Domain: GK
+Query: What is the longest river in South America?
+
+ID: Q4265, Domain: Technology
+Query: What is cryptocurrency?
+
+ID: Q4268, Domain: GK
+Query: What is the term for a dramatic shift from realism to abstraction in art history?
+
+ID: Q4272, Domain: Finance
+Query: What is the difference between cost of goods sold ($\text{COGS}$) and operating expenses ($\text{OpEx}$)?
+
+ID: Q4273, Domain: GK
+Query: Which country is the world's largest producer of coffee?
+
+ID: Q4274, Domain: Mathematics
+Query: What is the Mean Value Theorem?
+
+ID: Q4278, Domain: GK
+Query: What is the difference between weather and climate?
+
+ID: Q4279, Domain: Mathematics
+Query: What is the definition of a group in abstract algebra?
+
+ID: Q4280, Domain: Technology
+Query: What is phishing?
+
+ID: Q4283, Domain: GK
+Query: What is the name of the large crack in the Earth's surface running through eastern Africa?
+
+ID: Q4284, Domain: Mathematics
+Query: What is the definition of eigenvector?
+
+ID: Q4286, Domain: Economics
+Query: What is the definition of hyperinflation?
+
+ID: Q4290, Domain: Technology
+Query: What is a rootkit?
+
+ID: Q4299, Domain: Mathematics
+Query: What is the Central Limit Theorem?
+
+ID: Q4303, Domain: GK
+Query: What famous speech by Abraham Lincoln redefined the purpose of the American Civil War?
+
+ID: Q4308, Domain: GK
+Query: What is the term for the movement of people from rural to urban areas?
+
+ID: Q4312, Domain: Finance
+Query: What is the difference between equity financing and debt financing?
+
+ID: Q4313, Domain: GK
+Query: What was the primary goal of the Meiji Restoration in Japan?
+
+ID: Q4314, Domain: Mathematics
+Query: What is the Laplace transform used for?
+
+ID: Q4318, Domain: GK
+Query: What is the political term for a state composed of many different ethnic groups?
+
+ID: Q4320, Domain: Technology
+Query: What is Cyber-Physical Systems ($\text{CPS}$)?
+
+ID: Q4321, Domain: Economics
+Query: What is the definition of deflationary spiral?
+
+ID: Q4322, Domain: Finance
+Query: What is a hedge fund?
+
+ID: Q4323, Domain: GK
+Query: Who was the primary author of the U.S. Declaration of Independence?
+
+ID: Q4324, Domain: Mathematics
+Query: What is the definition of a field in abstract algebra?
+
+ID: Q4328, Domain: GK
+Query: What is the most common form of energy used to generate electricity globally?
+
+ID: Q4330, Domain: Technology
+Query: What is Adversarial $\text{AI}$?
+
+ID: Q4331, Domain: Economics
+Query: What is the concept of zero-sum game?
+
+ID: Q4333, Domain: GK
+Query: What are the primary colors in the subtractive color model?
+
+ID: Q4339, Domain: Mathematics
+Query: What is the definition of infinity?
+
+ID: Q4343, Domain: GK
+Query: Who composed the opera *The Marriage of Figaro*?
+
+ID: Q4345, Domain: Technology
+Query: What is Quantum Cryptography?
+
+ID: Q4347, Domain: Finance
+Query: What is a junk bond?
+
+ID: Q4350, Domain: Technology
+Query: What is Supervised Learning?
+
+ID: Q4353, Domain: GK
+Query: What is the term for a poem mourning the death of an individual?
+
+ID: Q4355, Domain: Technology
+Query: What is Edge Computing?
+
+ID: Q4356, Domain: Economics
+Query: What is the term for the maximum price a seller is legally permitted to charge?
+
+ID: Q4358, Domain: GK
+Query: Who wrote *The Catcher in the Rye*?
+
+ID: Q4361, Domain: Economics
+Query: What is the concept of asymmetric information?
+
+ID: Q4364, Domain: Mathematics
+Query: What is the Cauchy-Schwarz inequality?
+
+ID: Q4368, Domain: GK
+Query: What famous battle in 1066 led to the Norman conquest of England?
+
+ID: Q4371, Domain: Economics
+Query: What is the Laffer Curve?
+
+ID: Q4372, Domain: Finance
+Query: What is the efficient frontier?
+
+ID: Q4373, Domain: GK
+Query: What is the name of the Japanese currency?
+
+ID: Q4380, Domain: Technology
+Query: What is a social engineering attack?
+
+ID: Q4384, Domain: Mathematics
+Query: What is the term for the side opposite the right angle in a right triangle?
+
+ID: Q4386, Domain: Economics
+Query: What is the concept of public choice theory?
+
+ID: Q4395, Domain: Technology
+Query: What is Unsupervised Learning?
+
+ID: Q4397, Domain: Finance
+Query: What is the definition of dividend yield?
+
+ID: Q4398, Domain: GK
+Query: What year did the United States land a man on the Moon?
+
+ID: Q4403, Domain: GK
+Query: Who was the first German Chancellor?
+
+ID: Q4405, Domain: Technology
+Query: What is Quantum Entanglement in computing?
+
+ID: Q4408, Domain: GK
+Query: What is the primary function of the cerebrum?
+
+ID: Q4409, Domain: Mathematics
+Query: What is the definition of normal distribution?
+
+ID: Q4410, Domain: Technology
+Query: What is the role of $\text{XML}$?
+
+ID: Q4413, Domain: GK
+Query: What is the term for a long narrative poem that tells the story of a heroic figure?
+
+ID: Q4414, Domain: Mathematics
+Query: What is the Chain Rule for differentiation?
+
+ID: Q4415, Domain: Technology
+Query: What is a buffer overflow attack?
+
+ID: Q4419, Domain: Mathematics
+Query: What is the definition of Tautology in logic?
+
+ID: Q4421, Domain: Economics
+Query: What is the concept of adverse selection?
+
+ID: Q4422, Domain: Finance
+Query: What is the purpose of a credit score?
+
+ID: Q4423, Domain: GK
+Query: What is the process of a plant growing toward a light source?
+
+ID: Q4424, Domain: Mathematics
+Query: What is the formula for the $\text{n}^\text{th}$ term of an arithmetic sequence?
+
+ID: Q4428, Domain: GK
+Query: What is the largest organ in the human body?
+
+ID: Q4429, Domain: Mathematics
+Query: What is the definition of irrational number?
+
+ID: Q4430, Domain: Technology
+Query: What is Serverless Computing?
+
+ID: Q4433, Domain: GK
+Query: Which sculptor created the bronze statue *The Thinker*?
+
+ID: Q4439, Domain: Mathematics
+Query: What is the definition of hyperbola?
+
+ID: Q4441, Domain: Economics
+Query: What is absolute advantage?
+
+ID: Q4446, Domain: Economics
+Query: What is the velocity of money?
+
+ID: Q4447, Domain: Finance
+Query: What is the formula for calculating debt-to-equity ratio?
+
+ID: Q4448, Domain: GK
+Query: What event led to the United States entering World War II?
+
+ID: Q4449, Domain: Mathematics
+Query: What is the definition of ring in abstract algebra?
+
+ID: Q4453, Domain: GK
+Query: What is the term for a contrast between what is said and what is actually meant?
+
+ID: Q4455, Domain: Technology
+Query: What is Edge Computing?
+
+ID: Q4457, Domain: Finance
+Query: What is financial risk management?
+
+ID: Q4458, Domain: GK
+Query: Who wrote *The Wealth of Nations*?
+
+ID: Q4460, Domain: Technology
+Query: What is Reinforcement Learning?
+
+ID: Q4465, Domain: Technology
+Query: What is the role of a server?
+
+ID: Q4471, Domain: Economics
+Query: What is the theory of consumer behavior?
+
+ID: Q4474, Domain: Mathematics
+Query: What is the Squeeze Theorem?
+
+ID: Q4475, Domain: Technology
+Query: What is the difference between cloud and on-premise computing?
+
+ID: Q4476, Domain: Economics
+Query: What is the definition of capital flight?
+
+ID: Q4479, Domain: Mathematics
+Query: What is the definition of field in abstract algebra?
+
+ID: Q4481, Domain: Economics
+Query: What is the difference between gross investment and net investment?
+
+ID: Q4485, Domain: Technology
+Query: What is Unsupervised Learning?
+
+ID: Q4486, Domain: Economics
+Query: What is the concept of transaction costs?
+
+ID: Q4487, Domain: Finance
+Query: What is the Modigliani-Miller theorem?
+
+ID: Q4488, Domain: GK
+Query: Who was the first Roman Emperor?
+
+ID: Q4493, Domain: GK
+Query: What famous speech by Martin Luther King Jr. was delivered in 1963?
+
+ID: Q4495, Domain: Technology
+Query: What is a brute-force attack?
+
+ID: Q5000, Domain: Technology
+Query: What is the difference between a hub and a switch?
+
+ID: Q4503, Domain: GK
+Query: What year did the Berlin Wall fall?
+
+ID: Q4506, Domain: Economics
+Query: What is the concept of bounded rationality?
+
+ID: Q4508, Domain: GK
+Query: What is the term for the height of land above sea level?
+
+ID: Q4510, Domain: Technology
+Query: What is the difference between $\text{LAN}$ and $\text{WAN}$?
+
+ID: Q4513, Domain: GK
+Query: What is the official language of Brazil?
+
+ID: Q4525, Domain: Technology
+Query: What is Haptics?
+
+ID: Q4528, Domain: GK
+Query: Who founded the Mongol Empire?
+
+ID: Q4530, Domain: Technology
+Query: What is the role of $\text{DHCP}$?
+
+ID: Q4533, Domain: GK
+Query: What is the term for an organism that produces its own food?
+
+ID: Q4534, Domain: Mathematics
+Query: What is the Central Limit Theorem?
+
+ID: Q4535, Domain: Technology
+Query: What is the difference between symmetric and asymmetric cryptography?
+
+ID: Q4538, Domain: GK
+Query: What is the term for a circular coral reef that encloses a lagoon?
+
+ID: Q4541, Domain: Economics
+Query: What is the Phillips Curve?
+
+ID: Q4542, Domain: Finance
+Query: What is financial leverage?
+
+ID: Q4545, Domain: Technology
+Query: What is a Single Page Application ($\text{SPA}$)?
+
+ID: Q4547, Domain: Finance
+Query: What is the formula for calculating $\text{P}/\text{E}$ ratio?
+
+ID: Q4549, Domain: Mathematics
+Query: What is the difference between mean
+
+ID: Q4553, Domain: GK
+Query: Who composed the "Moonlight Sonata"?
+
+ID: Q4556, Domain: Economics
+Query: What is the term for a market with a single seller?
+
+ID: Q4559, Domain: Mathematics
+Query: What is the Heaviside step function?
+
+ID: Q4460, Domain: Technology
+Query: What is a web server?
+
+ID: Q4561, Domain: Economics
+Query: What is the difference between exports and imports?
+
+ID: Q4564, Domain: Mathematics
+Query: What is the formula for the sum of an infinite geometric series?
+
+ID: Q4565, Domain: Technology
+Query: What is Deep Learning?
+
+ID: Q4567, Domain: Finance
+Query: What is the purpose of capital gains tax?
+
+ID: Q4570, Domain: Technology
+Query: What is phishing?
+
+ID: Q4571, Domain: Economics
+Query: What is the concept of comparative advantage?
+
+ID: Q4573, Domain: GK
+Query: What is the definition of entropy?
+
+ID: Q4576, Domain: Economics
+Query: What is the difference between long run and short run in economics?
+
+ID: Q4581, Domain: Economics
+Query: What is supply-side economics?
+
+ID: Q4584, Domain: Mathematics
+Query: What is the term for a triangle with all three sides of different lengths?
+
+ID: Q4588, Domain: GK
+Query: What is the study of being
+
+ID: Q4589, Domain: Mathematics
+Query: What is the definition of limit at infinity?
+
+ID: Q4590, Domain: Technology
+Query: What is the difference between $\text{HTML}$ and $\text{CSS}$?
+
+ID: Q4592, Domain: Finance
+Query: What is the arbitrage?
+
+ID: Q4593, Domain: GK
+Query: What is the name of the pigment that captures light energy in plants?
+
+ID: Q4594, Domain: Mathematics
+Query: What is the Pythagorean theorem?
+
+ID: Q5010, Domain: Geography
+Query: What is a rain shadow?
+
+ID: Q5015, Domain: Geography
+Query: Which major river flows through the Grand Canyon?
+
+ID: Q5016, Domain: Science & Nature
+Query: What is the primary characteristic that defines the tundra biome?
+
+ID: Q5020, Domain: Geography
+Query: What is the term for a wind system that reverses its direction seasonally?
+
+ID: Q5023, Domain: History
+Query: What was the main purpose of the G.I. Bill after World War II?
+
+ID: Q5032, Domain: Technology & Computing
+Query: What is $\text{CI}$/$\text{CD}$?
+
+ID: Q5033, Domain: History
+Query: What was the significance of the Magna Carta in 1215?
+
+ID: Q5035, Domain: Geography
+Query: What is the name of the cold
+
+ID: Q5037, Domain: Technology & Computing
+Query: What is a buffer overflow attack?
+
+ID: Q5038, Domain: History
+Query: Who was the first woman to win a Nobel Prize?
+
+ID: Q5042, Domain: Technology & Computing
+Query: What is Machine Learning?
+
+ID: Q5043, Domain: History
+Query: What was the main outcome of the Peloponnesian War?
+
+ID: Q5044, Domain: Mathematics
+Query: What is the primary difference between permutations and combinations?
+
+ID: Q5045, Domain: Geography
+Query: What is the capital city of Australia?
+
+ID: Q5047, Domain: Technology & Computing
+Query: What is $\text{REST}$ (Representational State Transfer)?
+
+ID: Q5051, Domain: Science & Nature
+Query: What is the primary function of the lymphatic system?
+
+ID: Q5055, Domain: Geography
+Query: Which line of latitude is $0$ degrees?
+
+ID: Q5057, Domain: Technology & Computing
+Query: What is blockchain?
+
+ID: Q5058, Domain: History
+Query: Who invented the printing press with movable type?
+
+ID: Q5059, Domain: Mathematics
+Query: What is the difference between a sequence and a series?
+
+ID: Q5062, Domain: Technology & Computing
+Query: What is phishing?
+
+ID: Q5065, Domain: Geography
+Query: What is the name of the underwater mountain range that runs through the Atlantic Ocean?
+
+ID: Q5067, Domain: Technology & Computing
+Query: What is the purpose of a firewall?
+
+ID: Q5069, Domain: Mathematics
+Query: What is the formula for the area of a circle?
+
+ID: Q5070, Domain: Geography
+Query: What is a fjord?
+
+ID: Q5071, Domain: Science & Nature
+Query: What is the name of the pigment that captures light energy in plants?
+
+ID: Q5073, Domain: History
+Query: What was the system of racial segregation and discrimination in South Africa called?
+
+ID: Q5075, Domain: Geography
+Query: Which ocean is the smallest and shallowest?
+
+ID: Q5078, Domain: History
+Query: Who was the last Aztec Emperor?
+
+ID: Q5080, Domain: Geography
+Query: What is the term for the height of land above sea level?
+
+ID: Q5083, Domain: History
+Query: What was the main purpose of the Berlin Wall?
+
+ID: Q5084, Domain: Mathematics
+Query: What is the formula for the volume of a sphere?
+
+ID: Q5085, Domain: Geography
+Query: What are the names of the five Great Lakes of North America?
+
+ID: Q5087, Domain: Technology & Computing
+Query: What is a content delivery network ($\text{CDN}$)?
+
+ID: Q5088, Domain: History
+Query: Who commissioned the building of the Taj Mahal?
+
+ID: Q5090, Domain: Geography
+Query: What is the term for the study of population statistics and trends?
+
+ID: Q5092, Domain: Technology & Computing
+Query: What is the difference between $\text{RAM}$ and $\text{ROM}$?
+
+ID: Q5095, Domain: Geography
+Query: What is the main physical feature that separates Europe from Asia?
+
+ID: Q5096, Domain: Science & Nature
+Query: What is the term for a region around a star where liquid water could potentially exist on a planet's surface?
+
+ID: Q5098, Domain: History
+Query: What event in 1929 is considered the start of the Great Depression?
+
+ID: Q5099, Domain: Mathematics
+Query: What is the difference between mean
+
+ID: Q5100, Domain: Geography
+Query: What is the primary factor that causes the movement of tectonic plates?
+
+ID: Q5103, Domain: History
+Query: What was the primary goal of the Civil Rights Movement in the United States?
+
+ID: Q5105, Domain: Geography
+Query: Which country is completely surrounded by South Africa?
+
+ID: Q5108, Domain: History
+Query: Who delivered the "I Have a Dream" speech?
+
+ID: Q5109, Domain: Mathematics
+Query: What is the product rule for differentiation?
+
+ID: Q5113, Domain: History
+Query: What was the significance of the Treaty of Versailles?
+
+ID: Q5115, Domain: Geography
+Query: What is the name of the vast
+
+ID: Q5116, Domain: Science & Nature
+Query: What is the role of the Golgi apparatus?
+
+ID: Q5119, Domain: Mathematics
+Query: What is the value of $\pi$ to four decimal places?
+
+ID: Q5120, Domain: Geography
+Query: What is the name of the largest lake in Africa?
+
+ID: Q5122, Domain: Technology & Computing
+Query: What is a Trojan horse?
+
+ID: Q5123, Domain: History
+Query: What was the name of the ships used by Christopher Columbus on his first voyage?
+
+ID: Q5124, Domain: Mathematics
+Query: What is the Law of Sines?
+
+ID: Q5125, Domain: Geography
+Query: What are the primary gases that make up the Earth's atmosphere?
+
+ID: Q5128, Domain: History
+Query: Who was the first German Chancellor?
+
+ID: Q5130, Domain: Geography
+Query: What is the term for a state that lacks a direct outlet to the sea?
+
+ID: Q5135, Domain: Geography
+Query: What is the term for the total number of live births per $1
+
+ID: Q5139, Domain: Mathematics
+Query: What is the Central Limit Theorem in statistics?
+
+ID: Q5140, Domain: Geography
+Query: What is the formula for the volume of a cone?
+
+ID: Q5141, Domain: Science & Nature
+Query: What is the chemical name for table salt?
+
+ID: Q5143, Domain: History
+Query: What was the result of the Punic Wars?
+
+ID: Q5144, Domain: Mathematics
+Query: What is the definition of logarithm?
+
+ID: Q5147, Domain: Technology & Computing
+Query: What is deep learning?
+
+ID: Q5148, Domain: History
+Query: What was the primary impact of the Treaty of Tordesillas in 1494?
+
+ID: Q5149, Domain: Mathematics
+Query: What is the quadratic formula?
+
+ID: Q5150, Domain: Geography
+Query: What is the most common form of energy used to generate electricity globally?
+
+ID: Q5152, Domain: Technology & Computing
+Query: What is the role of $\text{DHCP}$?
+
+ID: Q5153, Domain: History
+Query: What was the name of the trials held to prosecute Nazi war criminals after World War II?
+
+ID: Q5155, Domain: Geography
+Query: What is the term for a large public space in a Roman city?
+
+ID: Q5156, Domain: Science & Nature
+Query: What is the formula for the period of a simple pendulum?
+
+ID: Q5157, Domain: Technology & Computing
+Query: What is the difference between $\text{HTML}$ and $\text{CSS}$?
+
+ID: Q5158, Domain: History
+Query: What was the main outcome of the Six-Day War in 1967?
+
+ID: Q5159, Domain: Mathematics
+Query: What is the definition of standard deviation?
+
+ID: Q5160, Domain: Geography
+Query: Which country has the largest number of volcanoes?
+
+ID: Q5162, Domain: Technology & Computing
+Query: What is a brute-force attack?
+
+ID: Q5163, Domain: History
+Query: What was the primary goal of the Meiji Restoration in Japan?
+
+ID: Q5164, Domain: Mathematics
+Query: What is the formula for the volume of a pyramid?
+
+ID: Q5165, Domain: Geography
+Query: What is the geological definition of unconformity?
+
+ID: Q5166, Domain: Science & Nature
+Query: What is the difference between an artery and a vein?
+
+ID: Q5167, Domain: Technology & Computing
+Query: What is $\text{RESTful}$ $\text{API}$?
+
+ID: Q5168, Domain: History
+Query: What was the name of the alliance between Germany
+
+ID: Q5170, Domain: Geography
+Query: What is the term for a state with a detached or separated territory?
+
+ID: Q5171, Domain: Science & Nature
+Query: What is the definition of electronegativity?
+
+ID: Q5173, Domain: History
+Query: Who was the first person to circumnavigate the globe (though he died halfway)?
+
+ID: Q5174, Domain: Mathematics
+Query: What is the product rule for differentiation?
+
+ID: Q5175, Domain: Geography
+Query: What is the term for the process of a species moving from one location to another seasonally?
+
+ID: Q5176, Domain: Science & Nature
+Query: What is the role of platelets in the blood?
+
+ID: Q5178, Domain: History
+Query: What was the period of transition from hand production to machine production called?
+
+ID: Q5180, Domain: Geography
+Query: What is the largest rainforest in the world?
+
+ID: Q5182, Domain: Technology & Computing
+Query: What is $\text{SQL}$?
+
+ID: Q5183, Domain: History
+Query: What was the name of the treaty that formally ended the American Revolutionary War?
+
+ID: Q5185, Domain: Geography
+Query: What is the difference between weather and climate?
+
+ID: Q5186, Domain: Science & Nature
+Query: What is the difference between oxidation and reduction?
+
+ID: Q5187, Domain: Technology & Computing
+Query: What is the concept of Data Encapsulation in $\text{OOP}$?
+
+ID: Q5188, Domain: History
+Query: What was the name of the alliance between Great Britain
+
+ID: Q5189, Domain: Mathematics
+Query: What is the term for a line segment connecting two non-adjacent vertices of a polygon?
+
+ID: Q5190, Domain: Geography
+Query: What is the name of the current that warms Western Europe?
+
+ID: Q5193, Domain: History
+Query: What was the primary cause of the Hundred Years' War?
+
+ID: Q5195, Domain: Geography
+Query: What is the term for a country's assertion of authority over an area by occupying it?
+
+ID: Q5196, Domain: Science & Nature
+Query: What is the primary function of the cerebellum?
+
+ID: Q5198, Domain: History
+Query: What famous battle in 1781 effectively ended the American Revolutionary War?
+
+ID: Q5199, Domain: Mathematics
+Query: What is the term for a polygon with eight sides?
+
+ID: Q5200, Domain: Geography
+Query: What is the term for the height of land above sea level?
+
+ID: Q5201, Domain: Science & Nature
+Query: What is the definition of a polymer?
+
+ID: Q5202, Domain: Technology & Computing
+Query: What is Machine Vision?
+
+ID: Q5205, Domain: Geography
+Query: Which sea is the saltiest large body of water on Earth?
+
+ID: Q5206, Domain: Science & Nature
+Query: What is the definition of entropy?
+
+ID: Q5207, Domain: Technology & Computing
+Query: What is the role of JavaScript in web development?
+
+ID: Q5209, Domain: Mathematics
+Query: What is the term for a transformation that preserves distances and angles?
+
+ID: Q5210, Domain: Geography
+Query: What is the term for the process of moving from a high birth rate and death rate to a low birth rate and death rate?
+
+ID: Q5211, Domain: Science & Nature
+Query: What is the difference between mass and weight?
+
+ID: Q5214, Domain: Mathematics
+Query: What is the definition of set intersection?
+
+ID: Q5217, Domain: Technology & Computing
+Query: What is a Zero-Day vulnerability?
+
+ID: Q5218, Domain: History
+Query: What was the primary motivation for European exploration during the Age of Discovery?
+
+ID: Q5220, Domain: Geography
+Query: What is the definition of tributary?
+
+ID: Q5222, Domain: Technology & Computing
+Query: What is the difference between $\text{LAN}$ and $\text{WAN}$?
+
+ID: Q5223, Domain: History
+Query: Who was the Roman general who was assassinated on the Ides of March?
+
+ID: Q5225, Domain: Geography
+Query: Which river forms a long section of the border between the United States and Mexico?
+
+ID: Q5226, Domain: Science & Nature
+Query: What is the role of chloroplasts?
+
+ID: Q5227, Domain: Technology & Computing
+Query: What is the difference between $\text{HTTP}$ and $\text{HTTPS}$?
+
+ID: Q5230, Domain: Geography
+Query: What is the term for a state's right to exercise political power over its own territory?
+
+ID: Q5232, Domain: Technology & Computing
+Query: What is $\text{DevOps}$?
+
+ID: Q5233, Domain: History
+Query: What was the name of the alliance between Great Britain
+
+ID: Q5234, Domain: Mathematics
+Query: What is the definition of a limit?
+
+ID: Q5235, Domain: Geography
+Query: What is the term for the total area from which a river system collects water?
+
+ID: Q5237, Domain: Technology & Computing
+Query: What is the purpose of version control?
+
+ID: Q5238, Domain: History
+Query: What was the primary cause of the French and Indian War?
+
+ID: Q5239, Domain: Mathematics
+Query: What is the Pythagorean theorem?
+
+ID: Q5241, Domain: Science & Nature
+Query: What is the chemical name for $\text{CO}_2$?
+
+ID: Q5243, Domain: History
+Query: Who wrote the play *Death of a Salesman*?
+
+ID: Q5245, Domain: Geography
+Query: What is the name of the large peninsula in Southeast Asia that includes Thailand and Vietnam?
+
+ID: Q5247, Domain: Technology & Computing
+Query: What is a Trojan horse?
+
+ID: Q5248, Domain: History
+Query: What was the historical period following the Bronze Age characterized by iron production?
+
+ID: Q5250, Domain: Geography
+Query: What is the difference between an ice sheet and a glacier?
+
+ID: Q5251, Domain: Science & Nature
+Query: What is the term for a long
+
+ID: Q5253, Domain: History
+Query: What was the name of the trials held to prosecute Nazi war criminals after World War II?
+
+ID: Q5255, Domain: Geography
+Query: Which country is known as the "Land of the Rising Sun"?
+
+ID: Q5256, Domain: Science & Nature
+Query: What is the function of the spleen?
+
+ID: Q5257, Domain: Technology & Computing
+Query: What is the role of a database administrator?
+
+ID: Q5258, Domain: History
+Query: What was the name of the political and economic union of European countries?
+
+ID: Q5259, Domain: Mathematics
+Query: What is the formula for the area of a trapezoid?
+
+ID: Q5260, Domain: Geography
+Query: What is the term for the gradual movement of continents across the Earth's surface?
+
+ID: Q5261, Domain: Science & Nature
+Query: What is the term for the total amount of water vapor in the air?
+
+ID: Q5263, Domain: History
+Query: What was the significance of the Suez Canal?
+
+ID: Q5265, Domain: Geography
+Query: What is the largest country in Africa by land area?
+
+ID: Q5266, Domain: Science & Nature
+Query: What is the process of a compound releasing ions when dissolved in water?
+
+ID: Q5268, Domain: History
+Query: What was the primary belief system of ancient China
+
+ID: Q5269, Domain: Mathematics
+Query: What is the Fundamental Theorem of Algebra?
+
+ID: Q5270, Domain: Geography
+Query: What is the process of breaking down rocks
+
+ID: Q5272, Domain: Technology & Computing
+Query: What is a Zero-Day Exploit?
+
+ID: Q5275, Domain: Geography
+Query: What is the name of the strait that separates Europe from Africa?
+
+ID: Q5276, Domain: Science & Nature
+Query: What is the primary function of the large intestine?
+
+ID: Q5277, Domain: Technology & Computing
+Query: What is the role of HTML?
+
+ID: Q5278, Domain: History
+Query: What was the primary outcome of the Yalta Conference in 1945?
+
+ID: Q5280, Domain: Geography
+Query: What is the deepest point in the Earth's oceans?
+
+ID: Q5283, Domain: History
+Query: Who was the British Prime Minister during the majority of World War II?
+
+ID: Q5284, Domain: Mathematics
+Query: What is the formula for the surface area of a sphere?
+
+ID: Q5286, Domain: Science & Nature
+Query: What is the primary gas found in the Earth's atmosphere?
+
+ID: Q5288, Domain: History
+Query: What was the name of the political system in which power is concentrated in a single ruling family?
+
+ID: Q5290, Domain: Geography
+Query: What is the term for a country where a significant percentage of the population engages in shifting cultivation?
+
+ID: Q5291, Domain: Science & Nature
+Query: What is the function of the retina?
+
+ID: Q5292, Domain: Technology & Computing
+Query: What is Supervised Learning?
+
+ID: Q5293, Domain: History
+Query: What was the primary cause of the Potato Famine in Ireland?
+
+ID: Q5294, Domain: Mathematics
+Query: What is the definition of standard form of a number?
+
+ID: Q5295, Domain: Geography
+Query: What is the term for a boundary line that is drawn without regard for physical or cultural features?
+
+ID: Q5298, Domain: History
+Query: What was the historical significance of the Rosetta Stone?
+
+ID: Q5299, Domain: Mathematics
+Query: What is the term for the set of all possible outcomes of an experiment?
+
+ID: Q5300, Domain: Geography
+Query: What is the name of the vast
+
+ID: Q5301, Domain: Science & Nature
+Query: What is the difference between a covalent and an ionic compound?
+
+ID: Q5304, Domain: Mathematics
+Query: What is the formula for the volume of a cylinder?
+
+ID: Q5305, Domain: Geography
+Query: What is the name of the current that warms Western Europe?
+
+ID: Q5307, Domain: Technology & Computing
+Query: What is the role of JavaScript?
+
+ID: Q5308, Domain: History
+Query: What was the name of the political system in which power is concentrated in a single ruling family?
+
+ID: Q5309, Domain: Mathematics
+Query: What is the definition of null space?
+
+ID: Q5310, Domain: Geography
+Query: What is the term for the total area from which a river system collects water?
+
+ID: Q5311, Domain: Science & Nature
+Query: What is the definition of radioactivity?
+
+ID: Q5313, Domain: History
+Query: What was the primary goal of the Universal Declaration of Human Rights?
+
+ID: Q5314, Domain: Mathematics
+Query: What is the Law of Cosines?
+
+ID: Q5316, Domain: Science & Nature
+Query: What is the primary function of the cerebrum?
+
+ID: Q5318, Domain: History
+Query: What was the primary cause of the Vietnam War?
+
+ID: Q5319, Domain: Mathematics
+Query: What is the term for a polynomial with three terms?
+
+ID: Q5320, Domain: Geography
+Query: Which country is the largest in South America by land area?
+
+ID: Q5321, Domain: Science & Nature
+Query: What is the term for a long
+
+ID: Q5323, Domain: History
+Query: Who was the first Roman Emperor?
+
+ID: Q5324, Domain: Mathematics
+Query: What is the formula for the area of a circle?
+
+ID: Q5325, Domain: Geography
+Query: What is the difference between magma and lava?
+
+ID: Q5326, Domain: Science & Nature
+Query: What is the definition of entropy in the second law of thermodynamics?
+
+ID: Q5327, Domain: Technology & Computing
+Query: What is phishing?
+
+ID: Q5328, Domain: History
+Query: What was the system of racial segregation and discrimination in South Africa called?
+
+ID: Q5329, Domain: Mathematics
+Query: What is the definition of factorial?
+
+ID: Q5330, Domain: Geography
+Query: What is the name of the strait that separates Europe from Africa?
+
+ID: Q5332, Domain: Technology & Computing
+Query: What is $\text{NLP}$ (Natural Language Processing)?
+
+ID: Q5333, Domain: History
+Query: What was the result of the Battle of Actium in 31 BCE?
+
+ID: Q5334, Domain: Mathematics
+Query: What is the Pythagorean theorem?
+
+ID: Q5335, Domain: Geography
+Query: What is the term for the movement of people from rural to urban areas?
+
+ID: Q5336, Domain: Science & Nature
+Query: What is the term for a region around a star where liquid water could potentially exist on a planet's surface?
+
+ID: Q5338, Domain: History
+Query: What was the main purpose of the Berlin Wall?
+
+ID: Q5339, Domain: Mathematics
+Query: What is the formula for the volume of a sphere?
+
+ID: Q5341, Domain: Science & Nature
+Query: What is the formula for the volume of a sphere?
+
+ID: Q5342, Domain: Technology & Computing
+Query: What is a Trojan horse?
+
+ID: Q5343, Domain: History
+Query: What was the significance of the Battle of Gettysburg?
+
+ID: Q5344, Domain: Mathematics
+Query: What is the definition of set union?
+
+ID: Q5345, Domain: Geography
+Query: Which continent is the least populated (excluding Antarctica)?
+
+ID: Q5346, Domain: Science & Nature
+Query: What is the definition of a polymer?
+
+ID: Q5347, Domain: Technology & Computing
+Query: What is the difference between cloud and on-premise computing?
+
+ID: Q5348, Domain: History
+Query: Who was the only U.S. President to serve more than two terms?
+
+ID: Q5349, Domain: Mathematics
+Query: What is the term for a relationship between two variables that is not linear?
+
+ID: Q5350, Domain: Geography
+Query: What is the term for a state's right to exercise political power over its own territory?
+
+ID: Q5351, Domain: Science & Nature
+Query: What is the difference between a normal good and an inferior good?
+
+ID: Q5352, Domain: Technology & Computing
+Query: What is Machine Learning?
+
+ID: Q5353, Domain: History
+Query: What was the primary characteristic of the Feudal System in Medieval Europe?
+
+ID: Q5355, Domain: Geography
+Query: What is the term for the total monetary value of all goods and services produced within a country's borders?
+
+ID: Q5357, Domain: Technology & Computing
+Query: What is the primary function of a CPU?
+
+ID: Q5358, Domain: History
+Query: What was the result of the Punic Wars?
+
+ID: Q5363, Domain: History
+Query: What was the main outcome of the Peloponnesian War?
+
+ID: Q5365, Domain: Geography
+Query: What is the capital city of Australia?
+
+ID: Q5367, Domain: Technology & Computing
+Query: What is Augmented Reality ($\text{AR}$)?
+
+ID: Q5368, Domain: History
+Query: Who was the last Aztec Emperor?
+
+ID: Q5369, Domain: Mathematics
+Query: What is the definition of rational number?
+
+ID: Q5370, Domain: Geography
+Query: What is the smallest independent country in the world?
+
+ID: Q5371, Domain: Science & Nature
+Query: What is the primary function of the thymus gland?
+
+ID: Q5372, Domain: Technology & Computing
+Query: What is the difference between $\text{HTTP}$ and $\text{HTTPS}$?
+
+ID: Q5373, Domain: History
+Query: What was the significance of the Suez Canal?
+
+ID: Q5376, Domain: Science & Nature
+Query: What is the definition of scarcity in economics?
+
+ID: Q5377, Domain: Technology & Computing
+Query: What is $\text{DevOps}$?
+
+ID: Q5378, Domain: History
+Query: What was the primary cause of the Potato Famine in Ireland?
+
+ID: Q5379, Domain: Mathematics
+Query: What is the definition of eigenvalue?
+
+ID: Q5380, Domain: Geography
+Query: What is the term for a climate zone with no month averaging above $10^\circ\text{C}$?
+
+ID: Q5381, Domain: Science & Nature
+Query: What is the definition of absolute zero?
+
+ID: Q5382, Domain: Technology & Computing
+Query: What is the concept of Load Balancing?
+
+ID: Q5383, Domain: History
+Query: What was the primary goal of the Civil Rights Movement in the United States?
+
+ID: Q5384, Domain: Mathematics
+Query: What is the Fundamental Theorem of Calculus?
+
+ID: Q5385, Domain: Geography
+Query: Which city is the largest in the world by population?
+
+ID: Q5386, Domain: Science & Nature
+Query: What is the role of chloroplasts?
+
+ID: Q5387, Domain: Technology & Computing
+Query: What is a buffer overflow attack?
+
+ID: Q5388, Domain: History
+Query: What was the name of the structure built by the Sumerians for their gods?
+
+ID: Q5389, Domain: Mathematics
+Query: What is the definition of vector space?
+
+ID: Q5390, Domain: Geography
+Query: What is the formula for the volume of a cone?
+
+ID: Q5391, Domain: Science & Nature
+Query: What is the chemical name for vinegar?
+
+ID: Q5392, Domain: Technology & Computing
+Query: What is $\text{NoSQL}$?
+
+ID: Q5393, Domain: History
+Query: What was the name of the trials held to prosecute Nazi war criminals after World War II?
+
+ID: Q5394, Domain: Mathematics
+Query: What is the formula for the distance between two points in a Cartesian plane?
+
+ID: Q5395, Domain: Geography
+Query: What is the name of the vast
+
+ID: Q5396, Domain: Science & Nature
+Query: What is the difference between a dwarf galaxy and a full-sized galaxy?
+
+ID: Q5397, Domain: Technology & Computing
+Query: What is the difference between $\text{RAM}$ and $\text{ROM}$?
+
+ID: Q5398, Domain: History
+Query: What was the primary motivation for European exploration during the Age of Discovery?
+
+ID: Q5400, Domain: Geography
+Query: What is the definition of permafrost?
+
+ID: Q5402, Domain: Technology & Computing
+Query: What is Supervised Learning?
+
+ID: Q5403, Domain: History
+Query: What was the system of forced labor imposed by the Spanish on indigenous people in the Americas?
+
+ID: Q5405, Domain: Geography
+Query: What is the term for a state with a detached or separated territory?
+
+ID: Q5406, Domain: Science & Nature
+Query: What is the process of a compound releasing ions when dissolved in water?
+
+ID: Q5407, Domain: Technology & Computing
+Query: What is the primary function of a CPU?
+
+ID: Q5408, Domain: History
+Query: Who was the first woman to win a Nobel Prize?
+
+ID: Q5409, Domain: Mathematics
+Query: What is the definition of standard deviation?
+
+ID: Q5410, Domain: Geography
+Query: What is the definition of desertification?
+
+ID: Q5411, Domain: Science & Nature
+Query: What is the definition of elasticity?
+
+ID: Q5412, Domain: Technology & Computing
+Query: What is Virtual Reality ($\text{VR}$)?
+
+ID: Q5413, Domain: History
+Query: What was the main purpose of the League of Nations?
+
+ID: Q5414, Domain: Mathematics
+Query: What is the Law of Sines?
+
+ID: Q5415, Domain: Geography
+Query: What is the term for a gradual
+
+ID: Q5416, Domain: Science & Nature
+Query: What is the role of the pancreas?
+
+ID: Q5417, Domain: Technology & Computing
+Query: What is the difference between front-end and full-stack development?
+
+ID: Q5418, Domain: History
+Query: What was the historical significance of the Rosetta Stone?
+
+ID: Q5419, Domain: Mathematics
+Query: What is the definition of hypotenuse?
+
+ID: Q5420, Domain: Geography
+Query: What is the difference between a strait and an isthmus?
+
+ID: Q5422, Domain: Technology & Computing
+Query: What is a Zero-Trust architecture?
+
+ID: Q5423, Domain: History
+Query: Who wrote the play *Death of a Salesman*?
+
+ID: Q5425, Domain: Geography
+Query: What is the term for the total area from which a river system collects water?
+
+ID: Q5427, Domain: Technology & Computing
+Query: What is the role of $\text{DNS}$?
+
+ID: Q5428, Domain: History
+Query: What was the name of the alliance between Great Britain
+
+ID: Q5429, Domain: Mathematics
+Query: What is the formula for the area of a trapezoid?
+
+ID: Q5430, Domain: Geography
+Query: What is the main driver of thermohaline circulation in the oceans?
+
+ID: Q5431, Domain: Science & Nature
+Query: What is the unit of capacitance?
+
+ID: Q5432, Domain: Technology & Computing
+Query: What is a worm in malware?
+
+ID: Q5433, Domain: History
+Query: What was the primary cause of the Hundred Years' War?
+
+ID: Q5435, Domain: Geography
+Query: What is the name of the largest lake in Africa?
+
+ID: Q5436, Domain: Science & Nature
+Query: What is the role of the thyroid gland?
+
+ID: Q5437, Domain: Technology & Computing
+Query: What is the difference between $\text{LAN}$ and $\text{WAN}$?
+
+ID: Q5438, Domain: History
+Query: What famous battle in 1781 effectively ended the American Revolutionary War?
+
+ID: Q5439, Domain: Mathematics
+Query: What is the definition of slope-intercept form?
+
+ID: Q5440, Domain: Geography
+Query: What are the primary gases that make up the Earth's atmosphere?
+
+ID: Q5441, Domain: Science & Nature
+Query: What is the formula for the area of an ellipse?
+
+ID: Q5442, Domain: Technology & Computing
+Query: What is Edge Computing?
+
+ID: Q5443, Domain: History
+Query: What was the primary characteristic of the Renaissance?
+
+ID: Q5444, Domain: Mathematics
+Query: What is the term for a polynomial with three terms?
+
+ID: Q5445, Domain: Geography
+Query: Which mountain range runs along the western coast of South America?
+
+ID: Q5446, Domain: Science & Nature
+Query: What is the definition of absolute zero?
+
+ID: Q5447, Domain: Technology & Computing
+Query: What is the role of HTML?
+
+ID: Q5448, Domain: History
+Query: What was the main outcome of the Six-Day War in 1967?
+
+ID: Q5449, Domain: Mathematics
+Query: What is the definition of function?
+
+ID: Q5450, Domain: Geography
+Query: What is the definition of megalopolis?
+
+ID: Q5451, Domain: Science & Nature
+Query: What is the primary function of the kidneys?
+
+ID: Q5452, Domain: Technology & Computing
+Query: What is a content delivery network ($\text{CDN}$)?
+
+ID: Q5453, Domain: History
+Query: What was the primary goal of the Universal Declaration of Human Rights?
+
+ID: Q5454, Domain: Mathematics
+Query: What is the formula for the volume of a cube?
+
+ID: Q5455, Domain: Geography
+Query: What is the term for the process of a country's population growing older?
+
+ID: Q5458, Domain: History
+Query: What was the primary cause of the Vietnam War?
+
+ID: Q5459, Domain: Mathematics
+Query: What is the definition of integer?
+
+ID: Q5460, Domain: Geography
+Query: What is the definition of tundra?
+
+ID: Q5463, Domain: History
+Query: Who was the first German Chancellor?
+
+ID: Q5464, Domain: Mathematics
+Query: What is the formula for the area of a triangle?
+
+ID: Q5466, Domain: Science & Nature
+Query: What is the definition of refractive index?
+
+ID: Q5468, Domain: History
+Query: What was the primary belief system of ancient China
+
+ID: Q5469, Domain: Mathematics
+Query: What is the definition of prime number?
+
+ID: Q5470, Domain: Geography
+Query: What is the term for a city that is disproportionately large and economically dominant?
+
+ID: Q5471, Domain: Science & Nature
+Query: What is the process of a compound releasing heat called?
+
+ID: Q5472, Domain: Technology & Computing
+Query: What is blockchain?
+
+ID: Q5473, Domain: History
+Query: What was the significance of the Treaty of Versailles?
+
+ID: Q5474, Domain: Mathematics
+Query: What is the definition of logarithm?
+
+ID: Q5475, Domain: Geography
+Query: Which country is completely surrounded by South Africa?
+
+ID: Q5476, Domain: Science & Nature
+Query: What is the unit of magnetic flux?
+
+ID: Q5477, Domain: Technology & Computing
+Query: What is a Trojan horse?
+
+ID: Q5479, Domain: Mathematics
+Query: What is the formula for the volume of a sphere?
+
+ID: Q5483, Domain: History
+Query: What was the name of the structure built by the Romans for gladiatorial contests?
+
+ID: Q5484, Domain: Mathematics
+Query: What is the formula for the perimeter of a rectangle?
+
+ID: Q5485, Domain: Geography
+Query: What is the longest river in South America?
+
+ID: Q5487, Domain: Technology & Computing
+Query: What is the purpose of version control?
+
+ID: Q5488, Domain: History
+Query: What was the system of forced labor imposed by the Spanish on indigenous people in the Americas?
+
+ID: Q5489, Domain: Mathematics
+Query: What is the definition of slope?
+
+ID: Q5490, Domain: Geography
+Query: What is the primary factor that causes the Earth's tides?
+
+ID: Q5492, Domain: Technology & Computing
+Query: What is the difference between $\text{HTTP}$ and $\text{HTTPS}$?
+
+ID: Q5493, Domain: History
+Query: What was the name of the trials held to prosecute Nazi war criminals after World War II?
+
+ID: Q5494, Domain: Mathematics
+Query: What is the definition of limit?
+
+ID: Q5495, Domain: Geography
+Query: What is the difference between mass and weight?
+
+ID: Q5497, Domain: Technology & Computing
+Query: What is the difference between $\text{LAN}$ and $\text{WAN}$?
+
+ID: Q5498, Domain: History
+Query: Who delivered the "I Have a Dream" speech?
+
+ID: Q4999, Domain: Mathematics
+Query: What is the definition of rational number?
+
+ID: Q5500, Domain: Geography
+Query: What is the political term for a state composed of many different ethnic groups?
+
+ID: Q5502, Domain: Technology & Computing
+Query: What is the purpose of a load balancer?
+
+ID: Q5503, Domain: History
+Query: What was the significance of the Punic Wars between Rome and Carthage?
+
+ID: Q5504, Domain: Mathematics
+Query: What is the formula for the surface area of a sphere?
+
+ID: Q5505, Domain: Geography
+Query: What is the difference between weather and climate?
+
+ID: Q5508, Domain: History
+Query: What was the main purpose of the Berlin Wall?
+
+ID: Q5510, Domain: Geography
+Query: What is the formula for the volume of a cube?
+
+ID: Q5511, Domain: Science & Nature
+Query: What is the role of ribosomes?
+
+ID: Q5512, Domain: Technology & Computing
+Query: What is the role of $\text{DNS}$?
+
+ID: Q5513, Domain: History
+Query: What was the primary cause of the Opium Wars in the mid-19th century?
+
+ID: Q5514, Domain: Mathematics
+Query: What is the definition of probability?
+
+ID: Q5515, Domain: Geography
+Query: What is the name of the supercontinent that existed approximately 300 million years ago?
+
+ID: Q5517, Domain: Technology & Computing
+Query: What is $\text{NoSQL}$?
+
+ID: Q5519, Domain: Mathematics
+Query: What is the definition of eigenvector?
+
+ID: Q5520, Domain: Geography
+Query: What is the term for a small river or stream that flows into a larger river?
+
+ID: Q5522, Domain: Technology & Computing
+Query: What is Supervised Learning?
+
+ID: Q5523, Domain: History
+Query: What was the result of the Battle of Actium in 31 BCE?
+
+ID: Q5524, Domain: Mathematics
+Query: What is the quadratic formula?
+
+ID: Q5525, Domain: Geography
+Query: What is the term for the total number of live births per $1
+
+ID: Q5527, Domain: Technology & Computing
+Query: What is a firewall?
+
+ID: Q5528, Domain: History
+Query: What was the system of racial segregation and discrimination in South Africa called?
+
+ID: Q5529, Domain: Mathematics
+Query: What is the formula for the $\text{n}^{\text{th}}$ term of an arithmetic sequence?
+
+ID: Q5530, Domain: Geography
+Query: What is the term for the process of a country's population growing older?
+
+ID: Q5531, Domain: Science & Nature
+Query: What is the role of the pituitary gland?
+
+ID: Q5532, Domain: Technology & Computing
+Query: What is $\text{SQL}$?
+
+ID: Q5533, Domain: History
+Query: What was the significance of the Magna Carta in 1215?
+
+ID: Q5534, Domain: Mathematics
+Query: What is the definition of limit?
+
+ID: Q5535, Domain: Geography
+Query: What is the main physical feature that separates Europe from Asia?
+
+ID: Q5536, Domain: Science & Nature
+Query: What is the definition of oxidation in terms of electrons?
+
+ID: Q5538, Domain: History
+Query: What was the primary goal of the Crusades?
+
+ID: Q5539, Domain: Mathematics
+Query: What is the formula for the volume of a cone?
+
+ID: Q5540, Domain: Geography
+Query: What is the formula for the volume of a cylinder?
+
+ID: Q5541, Domain: Science & Nature
+Query: What is the primary function of the cerebellum?
+
+ID: Q5542, Domain: Technology & Computing
+Query: What is a Zero-Day Exploit?
+
+ID: Q5543, Domain: History
+Query: Who led the Soviet Union after the death of Lenin?
+
+ID: Q5544, Domain: Mathematics
+Query: What is the Law of Cosines?
+
+ID: Q5545, Domain: Geography
+Query: Which country is completely surrounded by South Africa?
+
+ID: Q5547, Domain: Technology & Computing
+Query: What is $\text{CI}$/$\text{CD}$?
+
+ID: Q5548, Domain: History
+Query: What was the name of the structure built by the Sumerians for their gods?
+
+ID: Q5549, Domain: Mathematics
+Query: What is the definition of set intersection?
+
+ID: Q5550, Domain: Geography
+Query: What is the term for the total area from which a river system collects water?
+
+ID: Q5552, Domain: Technology & Computing
+Query: What is the difference between $\text{RAM}$ and $\text{ROM}$?
+
+ID: Q5553, Domain: History
+Query: What was the main outcome of the Peloponnesian War?
+
+ID: Q5554, Domain: Mathematics
+Query: What is the definition of rational number?
+
+ID: Q5557, Domain: Technology & Computing
+Query: What is the role of HTML?
+
+ID: Q5558, Domain: History
+Query: What was the result of the Punic Wars?
+
+ID: Q5559, Domain: Mathematics
+Query: What is the definition of prime factorization?
+
+ID: Q5560, Domain: Geography
+Query: What is the term for a state with a detached or separated territory?
+
+ID: Q5562, Domain: Technology & Computing
+Query: What is the difference between $\text{UDP}$ and $\text{TCP}$ protocols?
+
+ID: Q5563, Domain: History
+Query: What was the period of transition from hand production to machine production called?
+
+ID: Q5564, Domain: Mathematics
+Query: What is the definition of median?
+
+ID: Q5565, Domain: Geography
+Query: What is the smallest independent country in the world?
+
+ID: Q5566, Domain: Science & Nature
+Query: What is the role of the gallbladder?
+
+ID: Q5567, Domain: Technology & Computing
+Query: What is a worm in malware?
+
+ID: Q5568, Domain: History
+Query: What event marked the beginning of the French Revolution?
+
+ID: Q5569, Domain: Mathematics
+Query: What is the definition of slope?
+
+ID: Q5570, Domain: Geography
+Query: What are the names of the five Great Lakes of North America?
+
+ID: Q5571, Domain: Science & Nature
+Query: What is the primary characteristic that defines the tundra biome?
+
+ID: Q5572, Domain: Technology & Computing
+Query: What is the role of a database administrator?
+
+ID: Q5573, Domain: History
+Query: Who commissioned the building of the Taj Mahal?
+
+ID: Q5574, Domain: Mathematics
+Query: What is the formula for the area of a trapezoid?
+
+ID: Q5575, Domain: Geography
+Query: What is the difference between magma and lava?
+
+ID: Q5576, Domain: Science & Nature
+Query: What is the unit of magnetic field strength?
+
+ID: Q5577, Domain: Technology & Computing
+Query: What is the purpose of $\text{API}$?
+
+ID: Q5578, Domain: History
+Query: What was the primary goal of the Meiji Restoration in Japan?
+
+ID: Q5579, Domain: Mathematics
+Query: What is the definition of vector?
+
+ID: Q5580, Domain: Geography
+Query: What is the term for the study of population statistics and trends?
+
+ID: Q5582, Domain: Technology & Computing
+Query: What is the difference between a browser and a search engine?
+
+ID: Q5583, Domain: History
+Query: What was the name of the alliance between Germany
+
+ID: Q5584, Domain: Mathematics
+Query: What is the definition of coefficient?
+
+ID: Q5585, Domain: Geography
+Query: What is the term for a large area of flat or gently rolling land?
+
+ID: Q5586, Domain: Science & Nature
+Query: What is the term for the minimum energy required to start a chemical reaction?
+
+ID: Q5587, Domain: Technology & Computing
+Query: What is $\text{DevOps}$?
+
+ID: Q5588, Domain: History
+Query: What was the historical period of European history characterized by a "rebirth" of classical art and learning?
+
+ID: Q5589, Domain: Mathematics
+Query: What is the Fundamental Theorem of Algebra?
+
+ID: Q5590, Domain: Geography
+Query: What is the name of the vast
+
+ID: Q5591, Domain: Science & Nature
+Query: What is the role of auxins in plants?
+
+ID: Q5592, Domain: Technology & Computing
+Query: What is a buffer overflow attack?
+
+ID: Q5593, Domain: History
+Query: What was the significance of the Treaty of Versailles?
+
+ID: Q5594, Domain: Mathematics
+Query: What is the formula for the volume of a cube?
+
+ID: Q5595, Domain: Geography
+Query: What is the name of the current that warms Western Europe?
+
+ID: Q5596, Domain: Science & Nature
+Query: What is the definition of osmosis?
+
+ID: Q5597, Domain: Technology & Computing
+Query: What is the role of JavaScript in web development?
+
+ID: Q5598, Domain: History
+Query: Who wrote the play *Death of a Salesman*?
+
+ID: Q5599, Domain: Mathematics
+Query: What is the definition of tangent in trigonometry?
+
+ID: Q6000, Domain: Geography
+Query: What is the definition of isthmus?
+
+ID: Q6003, Domain: General Knowledge
+Query: What is the name of the legislative branch of the Japanese government?
+
+ID: Q6008, Domain: Finance
+Query: What is the definition of liquidity risk?
+
+ID: Q6015, Domain: General Knowledge
+Query: What is the largest country in Africa by land area?
+
+ID: Q6016, Domain: Economics
+Query: What is the difference between a normal good and an inferior good?
+
+ID: Q6017, Domain: Finance
+Query: What is the formula for calculating $\text{ROI}$ (Return on Investment)?
+
+ID: Q6019, Domain: Economics
+Query: What is the Gini coefficient used to measure?
+
+ID: Q6021, Domain: General Knowledge
+Query: What is the term for a word that is spelled the same backward as forward?
+
+ID: Q6022, Domain: Economics
+Query: What is the Phillips Curve illustrating?
+
+ID: Q6023, Domain: Finance
+Query: What is a junk bond?
+
+ID: Q6024, Domain: General Knowledge
+Query: What is the difference between morality and ethics?
+
+ID: Q6025, Domain: Economics
+Query: What is the term for government spending exceeding tax revenue?
+
+ID: Q6026, Domain: Finance
+Query: What is the definition of market capitalization?
+
+ID: Q6027, Domain: General Knowledge
+Query: What is the study of knowledge
+
+ID: Q6029, Domain: Finance
+Query: What is a mutual fund?
+
+ID: Q6030, Domain: General Knowledge
+Query: What are the primary colors in the additive color model (light)?
+
+ID: Q6033, Domain: General Knowledge
+Query: What event marked the end of the Cold War?
+
+ID: Q6035, Domain: Finance
+Query: What is financial leverage?
+
+ID: Q6036, Domain: General Knowledge
+Query: Who was the only U.S. President to resign from office?
+
+ID: Q6037, Domain: Economics
+Query: What is the concept of sunk cost?
+
+ID: Q6039, Domain: General Knowledge
+Query: What is the official language of Brazil?
+
+ID: Q6040, Domain: Economics
+Query: What is the definition of oligopoly?
+
+ID: Q6041, Domain: Finance
+Query: What is the difference between common stock and preferred stock?
+
+ID: Q6043, Domain: Economics
+Query: What is rational choice theory?
+
+ID: Q6044, Domain: Finance
+Query: What is the efficient market hypothesis ($\text{EMH}$)?
+
+ID: Q6045, Domain: General Knowledge
+Query: What is the definition of entropy in the second law of thermodynamics?
+
+ID: Q6046, Domain: Economics
+Query: What is the definition of stagflation?
+
+ID: Q6047, Domain: Finance
+Query: What is the concept of risk tolerance?
+
+ID: Q6048, Domain: General Knowledge
+Query: What is the largest rainforest in the world?
+
+ID: Q6049, Domain: Economics
+Query: What is the difference between nominal and real $\text{GDP}$?
+
+ID: Q6050, Domain: Finance
+Query: What is the definition of beta?
+
+ID: Q6053, Domain: Finance
+Query: What is a credit default swap ($\text{CDS}$)?
+
+ID: Q6054, Domain: General Knowledge
+Query: What is the process of a compound releasing heat called?
+
+ID: Q6055, Domain: Economics
+Query: What is the role of the World Bank?
+
+ID: Q6056, Domain: Finance
+Query: What is a bond rating?
+
+ID: Q6057, Domain: General Knowledge
+Query: What is the name of the strait that separates Europe from Africa?
+
+ID: Q6059, Domain: Finance
+Query: What is the primary risk associated with a bond?
+
+ID: Q6060, Domain: General Knowledge
+Query: What is the term for a long
+
+ID: Q6061, Domain: Economics
+Query: What is the formula for calculating the marginal propensity to consume ($\text{MPC}$)?
+
+ID: Q6063, Domain: General Knowledge
+Query: What is the name of the Russian parliament?
+
+ID: Q6064, Domain: Economics
+Query: What is the concept of asymmetric information?
+
+ID: Q6066, Domain: General Knowledge
+Query: Who wrote the influential pamphlet *Common Sense* in 1776?
+
+ID: Q6067, Domain: Economics
+Query: What is the difference between disposable income and discretionary income?
+
+ID: Q6070, Domain: Economics
+Query: What is the multiplier effect?
+
+ID: Q6071, Domain: Finance
+Query: What is the purpose of a credit score?
+
+ID: Q6072, Domain: General Knowledge
+Query: What famous novel opens with the line
+
+ID: Q6073, Domain: Economics
+Query: What is the concept of public goods?
+
+ID: Q6075, Domain: General Knowledge
+Query: What is the difference between a solar eclipse and a lunar eclipse?
+
+ID: Q6076, Domain: Economics
+Query: What is supply-side economics?
+
+ID: Q6077, Domain: Finance
+Query: What is the term for a bond with a speculative credit rating?
+
+ID: Q6079, Domain: Economics
+Query: What is the definition of deflationary spiral?
+
+ID: Q6080, Domain: Finance
+Query: What is the definition of $\text{APR}$ (Annual Percentage Rate)?
+
+ID: Q6081, Domain: General Knowledge
+Query: What is the largest organ in the human body?
+
+ID: Q6082, Domain: Economics
+Query: What is the theory of consumer behavior?
+
+ID: Q6083, Domain: Finance
+Query: What is the formula for present value?
+
+ID: Q6084, Domain: General Knowledge
+Query: What is the purpose of the Kyoto Protocol?
+
+ID: Q6085, Domain: Economics
+Query: What are externalities in economics?
+
+ID: Q6086, Domain: Finance
+Query: What is a Treasury bill ($\text{T-bill}$)?
+
+ID: Q6088, Domain: Economics
+Query: What is the difference between cyclical and structural unemployment?
+
+ID: Q6089, Domain: Finance
+Query: What is the risk-return tradeoff?
+
+ID: Q6090, Domain: General Knowledge
+Query: Which sculptor created the bronze statue *The Thinker*?
+
+ID: Q6092, Domain: Finance
+Query: What is the definition of asset allocation?
+
+ID: Q6093, Domain: General Knowledge
+Query: What famous landmark was built as a memorial for Queen Victoria?
+
+ID: Q6096, Domain: General Knowledge
+Query: What is the primary characteristic of Gothic architecture?
+
+ID: Q6097, Domain: Economics
+Query: What is the difference between stocks and flows in economics?
+
+ID: Q6098, Domain: Finance
+Query: What is financial risk management?
+
+ID: Q6099, Domain: General Knowledge
+Query: What is the formula for the area of a circle?
+
+ID: Q6104, Domain: Finance
+Query: What is the definition of working capital?
+
+ID: Q6105, Domain: General Knowledge
+Query: What is the difference between Euclidean and non-Euclidean geometry?
+
+ID: Q6106, Domain: Economics
+Query: What is the term for the reduction of government rules and regulations in an industry?
+
+ID: Q6108, Domain: General Knowledge
+Query: Who wrote *War and Peace*?
+
+ID: Q6111, Domain: General Knowledge
+Query: What are the primary colors in the subtractive color model?
+
+ID: Q6116, Domain: Finance
+Query: What is the difference between trading and investing?
+
+ID: Q6118, Domain: Economics
+Query: What is the term for a market dominated by a few large firms?
+
+ID: Q6119, Domain: Finance
+Query: What is a subprime mortgage?
+
+ID: Q6120, Domain: General Knowledge
+Query: What is the name of the process by which a caterpillar turns into a butterfly?
+
+ID: Q6123, Domain: General Knowledge
+Query: What is the SI unit of power?
+
+ID: Q6126, Domain: General Knowledge
+Query: What is the chemical name for the compound $\text{CH}_4$?
+
+ID: Q6128, Domain: Finance
+Query: What is the definition of capital structure?
+
+ID: Q6129, Domain: General Knowledge
+Query: What is the capital city of Australia?
+
+ID: Q6130, Domain: Economics
+Query: What is the concept of bounded rationality?
+
+ID: Q6131, Domain: Finance
+Query: What is a stock split?
+
+ID: Q6132, Domain: General Knowledge
+Query: What is the definition of a prime number?
+
+ID: Q6134, Domain: Finance
+Query: What is the formula for calculating $\text{EPS}$ (Earnings Per Share)?
+
+ID: Q6136, Domain: Economics
+Query: What is the difference between fiscal policy and monetary policy?
+
+ID: Q6137, Domain: Finance
+Query: What is the difference between cost of goods sold ($\text{COGS}$) and operating expenses ($\text{OpEx}$)?
+
+ID: Q6138, Domain: General Knowledge
+Query: What is the primary role of hemoglobin in the blood?
+
+ID: Q6140, Domain: Finance
+Query: What is the definition of dividend yield?
+
+ID: Q6141, Domain: General Knowledge
+Query: What is the smallest independent country in the world?
+
+ID: Q6144, Domain: General Knowledge
+Query: What is the term for a long narrative poem that tells the story of a heroic figure?
+
+ID: Q6145, Domain: Economics
+Query: What are the four main factors of production?
+
+ID: Q6146, Domain: Finance
+Query: What is the agency problem in finance?
+
+ID: Q6147, Domain: General Knowledge
+Query: What is the significance of the Treaty of Versailles?
+
+ID: Q6148, Domain: Economics
+Query: What is the Fisher effect?
+
+ID: Q6149, Domain: Finance
+Query: What is the difference between nominal and real interest rates?
+
+ID: Q6150, Domain: General Knowledge
+Query: Which ocean is the smallest and shallowest?
+
+ID: Q6151, Domain: Economics
+Query: What is the definition of consumer surplus?
+
+ID: Q6153, Domain: General Knowledge
+Query: What is the main driver of thermohaline circulation in the oceans?
+
+ID: Q6154, Domain: Economics
+Query: What is the theory of comparative advantage?
+
+ID: Q6155, Domain: Finance
+Query: What is a hedge fund?
+
+ID: Q6156, Domain: General Knowledge
+Query: What is the process of a solid turning directly into a gas called?
+
+ID: Q6157, Domain: Economics
+Query: What is the term for the total number of people who are working or actively looking for work?
+
+ID: Q6158, Domain: Finance
+Query: What is the definition of asset-backed security ($\text{ABS}$)?
+
+ID: Q6159, Domain: General Knowledge
+Query: What is the term for a geometric progression with a common ratio whose absolute value is less than one?
+
+ID: Q6160, Domain: Economics
+Query: What is the formula for calculating the unemployment rate?
+
+ID: Q6161, Domain: Finance
+Query: What is the difference between equity financing and debt financing?
+
+ID: Q6162, Domain: General Knowledge
+Query: Who wrote *The Catcher in the Rye*?
+
+ID: Q6163, Domain: Economics
+Query: What is the concept of adverse selection?
+
+ID: Q6164, Domain: Finance
+Query: What is the definition of $\text{EBITDA}$?
+
+ID: Q6165, Domain: General Knowledge
+Query: What is the formula for the volume of a sphere?
+
+ID: Q6166, Domain: Economics
+Query: What is the primary distinction between Microeconomics and Macroeconomics?
+
+ID: Q6167, Domain: Finance
+Query: What is the term for the total market value of a company's outstanding shares?
+
+ID: Q6168, Domain: General Knowledge
+Query: What famous battle in 1066 led to the Norman conquest of England?
+
+ID: Q6169, Domain: Economics
+Query: What is the difference between gross investment and net investment?
+
+ID: Q6172, Domain: Economics
+Query: What is the currency board?
+
+ID: Q6173, Domain: Finance
+Query: What is a leveraged buyout ($\text{LBO}$)?
+
+ID: Q6174, Domain: General Knowledge
+Query: What is the term for a poem that tells a story?
+
+ID: Q6177, Domain: General Knowledge
+Query: What is the definition of a tsunami?
+
+ID: Q6178, Domain: Economics
+Query: What is the Ricardian equivalence?
+
+ID: Q6180, Domain: General Knowledge
+Query: What is the name of the strait that separates North America and Asia?
+
+ID: Q6183, Domain: General Knowledge
+Query: What is the primary function of the nervous system?
+
+ID: Q6184, Domain: Economics
+Query: What is Laissez-faire?
+
+ID: Q6185, Domain: Finance
+Query: What is the definition of venture capital?
+
+ID: Q6188, Domain: Finance
+Query: What is the formula for calculating a bond's coupon rate?
+
+ID: Q6189, Domain: General Knowledge
+Query: What is the process of a plant losing water vapor through its leaves called?
+
+ID: Q6192, Domain: General Knowledge
+Query: What is the name of the political organization that governs the Palestinian territories?
+
+ID: Q6194, Domain: Finance
+Query: What is a bond's yield to maturity ($\text{YTM}$)?
+
+ID: Q6195, Domain: General Knowledge
+Query: What are the primary gases that make up the Earth's atmosphere?
+
+ID: Q6197, Domain: Finance
+Query: What is the purpose of stock options?
+
+ID: Q6198, Domain: General Knowledge
+Query: What is the definition of metamorphism?
+
+ID: Q6202, Domain: Economics
+Query: What is the difference between equity and efficiency in economics?
+
+ID: Q6204, Domain: General Knowledge
+Query: What is the core distinction between rationalism and empiricism?
+
+ID: Q6205, Domain: Economics
+Query: What is the concept of public choice theory?
+
+ID: Q6206, Domain: Finance
+Query: What is a securitization?
+
+ID: Q6207, Domain: General Knowledge
+Query: What is the role of collagen in the human body?
+
+ID: Q6209, Domain: Finance
+Query: What is the Sharpe Ratio used to measure?
+
+ID: Q6210, Domain: General Knowledge
+Query: What is the definition of latitude and longitude?
+
+ID: Q6211, Domain: Economics
+Query: What is the term for a legally established minimum wage?
+
+ID: Q6212, Domain: Finance
+Query: What is the difference between book value and market value?
+
+ID: Q6213, Domain: General Knowledge
+Query: What event led to the United States entering World War II?
+
+ID: Q6216, Domain: General Knowledge
+Query: Who invented the telephone?
+
+ID: Q6217, Domain: Economics
+Query: What is the concept of diminishing marginal utility?
+
+ID: Q6218, Domain: Finance
+Query: What is the purpose of futures contracts?
+
+ID: Q6222, Domain: General Knowledge
+Query: What is the largest country in South America by land area?
+
+ID: Q6224, Domain: Finance
+Query: What is the Modigliani-Miller theorem?
+
+ID: Q6225, Domain: General Knowledge
+Query: What is the function of the hypothalamus?
+
+ID: Q6226, Domain: Economics
+Query: What is the $\text{IS}-\text{LM}$ model?
+
+ID: Q6227, Domain: Finance
+Query: What is a private equity firm?
+
+ID: Q6228, Domain: General Knowledge
+Query: What is the name of the final battle that led to Napoleon's defeat?
+
+ID: Q6231, Domain: General Knowledge
+Query: What is the term for the use of humor
+
+ID: Q6232, Domain: Economics
+Query: What is the term for an investment that provides income tax benefits?
+
+ID: Q6233, Domain: Finance
+Query: What is the difference between $\text{APR}$ and $\text{APY}$?
+
+ID: Q6234, Domain: General Knowledge
+Query: Which sea is known as the "Dead Sea"?
+
+ID: Q6235, Domain: Economics
+Query: What is the difference between fixed and variable costs?
+
+ID: Q6237, Domain: General Knowledge
+Query: What is the primary characteristic of Surrealism?
+
+ID: Q6238, Domain: Economics
+Query: What is crowding out?
+
+ID: Q6239, Domain: Finance
+Query: What is the concept of arbitrage?
+
+ID: Q6240, Domain: General Knowledge
+Query: What is the definition of autonomy in medical ethics?
+
+ID: Q6242, Domain: Finance
+Query: What is a stock option?
+
+ID: Q6243, Domain: General Knowledge
+Query: What is the definition of isthmus?
+
+ID: Q6246, Domain: General Knowledge
+Query: What is the name of the ancient city built on a hill in Athens?
+
+ID: Q6248, Domain: Finance
+Query: What is margin trading?
+
+ID: Q6251, Domain: Finance
+Query: What is the definition of short selling?
+
+ID: Q6252, Domain: General Knowledge
+Query: What is the definition of entropy?
+
+ID: Q6254, Domain: Finance
+Query: What is the difference between equity financing and debt financing?
+
+ID: Q6255, Domain: General Knowledge
+Query: What is the primary function of the cerebellum?
+
+ID: Q6260, Domain: Finance
+Query: What is the formula for calculating debt-to-equity ratio?
+
+ID: Q6261, Domain: General Knowledge
+Query: What is the study of being
+
+ID: Q6263, Domain: Finance
+Query: What is the definition of capital structure?
+
+ID: Q6265, Domain: Economics
+Query: What is the formula for calculating current ratio?
+
+ID: Q6267, Domain: General Knowledge
+Query: What is the geological definition of unconformity?
+
+ID: Q6276, Domain: General Knowledge
+Query: What is the name of the process by which genetic information is copied from $\text{DNA}$ to $\text{mRNA}$?
+
+ID: Q6278, Domain: Finance
+Query: What is the Sharpe Ratio used to measure?
+
+ID: Q6279, Domain: General Knowledge
+Query: What is the significance of the Rosetta Stone?
+
+ID: Q6280, Domain: Economics
+Query: What is the definition of liquidity trap?
+
+ID: Q6281, Domain: Finance
+Query: What is a leveraged buyout ($\text{LBO}$)?
+
+ID: Q6282, Domain: General Knowledge
+Query: What is the formula for Newton's Law of Universal Gravitation?
+
+ID: Q6283, Domain: Economics
+Query: What is the difference between private and public goods?
+
+ID: Q6285, Domain: General Knowledge
+Query: What is the role of myelin sheath in a neuron?
+
+ID: Q6288, Domain: General Knowledge
+Query: What is the primary characteristic of Art Nouveau?
+
+ID: Q6290, Domain: Finance
+Query: What is the definition of liquidity?
+
+ID: Q6291, Domain: General Knowledge
+Query: What is the definition of mass balance for glaciers?
+
+ID: Q6292, Domain: Economics
+Query: What is the term for an investment that provides income tax benefits?
+
+ID: Q6293, Domain: Finance
+Query: What is a credit default swap ($\text{CDS}$)?
+
+ID: Q6296, Domain: Finance
+Query: What is the definition of dividend yield?
+
+ID: Q6297, Domain: General Knowledge
+Query: What is the difference between moral duty and moral worth (in Kantian ethics)?
+
+ID: Q6298, Domain: Economics
+Query: What is the concept of asymmetric information?
+
+ID: Q6299, Domain: Finance
+Query: What is the difference between market risk and specific risk?
+
+ID: Q6300, Domain: General Knowledge
+Query: What is the term for a humorous imitation of a serious work?
+
+ID: Q6301, Domain: Economics
+Query: What is the Laffer Curve?
+
+ID: Q6302, Domain: Finance
+Query: What is the purpose of a credit score?
+
+ID: Q6303, Domain: General Knowledge
+Query: What is the name of the deep-sea diving vessel that first reached the Challenger Deep?
+
+ID: Q6304, Domain: Economics
+Query: What is the difference between stocks and flows in economics?
+
+ID: Q6306, Domain: General Knowledge
+Query: What is the term for the total amount of water vapor in the air?
+
+ID: Q6307, Domain: Economics
+Query: What is crowding out?
+
+ID: Q6308, Domain: Finance
+Query: What is the formula for calculating $\text{EPS}$ (Earnings Per Share)?
+
+ID: Q6309, Domain: General Knowledge
+Query: Which country is known as the "Land of the Rising Sun"?
+
+ID: Q6311, Domain: Finance
+Query: What is the difference between common stock and treasury stock?
+
+ID: Q6313, Domain: Economics
+Query: What is the concept of deadweight loss?
+
+ID: Q6314, Domain: Finance
+Query: What is the Black-Scholes model used for?
+
+ID: Q6315, Domain: General Knowledge
+Query: What is the formula for the area of a circle?
+
+ID: Q6316, Domain: Economics
+Query: What is the definition of fiscal austerity?
+
+ID: Q6318, Domain: General Knowledge
+Query: What is the term for a region around a star where liquid water could potentially exist on a planet's surface?
+
+ID: Q6319, Domain: Economics
+Query: What is the difference between nominal and real $\text{GDP}$?
+
+ID: Q6320, Domain: Finance
+Query: What is the definition of working capital?
+
+ID: Q6321, Domain: General Knowledge
+Query: What is the difference between adhesion and cohesion?
+
+ID: Q6322, Domain: Economics
+Query: What is monopsony?
+
+ID: Q6323, Domain: Finance
+Query: What is a $529$ plan?
+
+ID: Q6324, Domain: General Knowledge
+Query: Who wrote *Frankenstein*?
+
+ID: Q6326, Domain: Finance
+Query: What is $\text{REIT}$ (Real Estate Investment Trust)?
+
+ID: Q6327, Domain: General Knowledge
+Query: What is the unit of electric current?
+
+ID: Q6328, Domain: Economics
+Query: What is the definition of economic rent?
+
+ID: Q6330, Domain: General Knowledge
+Query: What is the political term for a state composed of many different ethnic groups?
+
+ID: Q6333, Domain: General Knowledge
+Query: What is the name of the supercontinent that existed approximately 300 million years ago?
+
+ID: Q6334, Domain: Economics
+Query: What is the concept of sunk costs?
+
+ID: Q6339, Domain: General Knowledge
+Query: What is the role of the pancreas?
+
+ID: Q6341, Domain: Finance
+Query: What is the formula for the area of a circle?
+
+ID: Q6342, Domain: General Knowledge
+Query: What is the term for the maximum number of people an environment can sustainably support?
+
+ID: Q6343, Domain: Economics
+Query: What is the marginal rate of substitution ($\text{MRS}$)?
+
+ID: Q6345, Domain: General Knowledge
+Query: What is the difference between mean
+
+ID: Q6346, Domain: Economics
+Query: What is the difference between trade barriers and tariffs?
+
+ID: Q6347, Domain: Finance
+Query: What is the definition of risk premium?
+
+ID: Q6348, Domain: General Knowledge
+Query: What is the term for a break in the narrative to depict earlier events?
+
+ID: Q6349, Domain: Economics
+Query: What is the definition of monetary aggregate?
+
+ID: Q6350, Domain: Finance
+Query: What is a coupon rate on a bond?
+
+ID: Q6351, Domain: General Knowledge
+Query: What is the primary function of the cerebrum?
+
+ID: Q6353, Domain: Finance
+Query: What is the difference between debit and credit?
+
+ID: Q6354, Domain: General Knowledge
+Query: What is the definition of absolute zero?
+
+ID: Q6355, Domain: Economics
+Query: What is price discrimination?
+
+ID: Q6356, Domain: Finance
+Query: What is the concept of market timing?
+
+ID: Q6357, Domain: General Knowledge
+Query: Who painted *The Starry Night*?
+
+ID: Q6358, Domain: Economics
+Query: What is the definition of capital flight?
+
+ID: Q6362, Domain: Finance
+Query: What is the definition of liquidity?
+
+ID: Q6363, Domain: General Knowledge
+Query: What is the chemical name for vinegar?
+
+ID: Q6364, Domain: Economics
+Query: What is the difference between gross profit and net profit?
+
+ID: Q6366, Domain: General Knowledge
+Query: What is the term for the process of a species moving from one location to another seasonally?
+
+ID: Q6368, Domain: Finance
+Query: What is the difference between market price and book value?
+
+ID: Q6369, Domain: General Knowledge
+Query: What is the name of the strait that connects the Mediterranean Sea to the Atlantic Ocean?
+
+ID: Q6371, Domain: Finance
+Query: What is the purpose of futures contracts?
+
+ID: Q6372, Domain: General Knowledge
+Query: What is the definition of tributary?
+
+ID: Q6373, Domain: Economics
+Query: What is the theory of rational expectations?
+
+ID: Q6374, Domain: Finance
+Query: What is the formula for the volume of a sphere?
+
+ID: Q6375, Domain: General Knowledge
+Query: Who wrote *The Odyssey*?
+
+ID: Q6377, Domain: Finance
+Query: What is the formula for calculating $\text{ROE}$ (Return on Equity)?
+
+ID: Q6378, Domain: General Knowledge
+Query: What is the difference between Euclidean and non-Euclidean geometry?
+
+ID: Q6379, Domain: Economics
+Query: What is the difference between supply and quantity supplied?
+
+ID: Q6380, Domain: Finance
+Query: What is a bond rating?
+
+ID: Q6381, Domain: General Knowledge
+Query: What is the term for a figure of speech that compares two unlike things using "like" or "as"?
+
+ID: Q6383, Domain: Finance
+Query: What is the definition of financial derivative?
+
+ID: Q6384, Domain: General Knowledge
+Query: What is the primary purpose of the League of Nations?
+
+ID: Q6385, Domain: Economics
+Query: What is the concept of bounded rationality?
+
+ID: Q6386, Domain: Finance
+Query: What is the formula for calculating $\text{EPS}$?
+
+ID: Q6387, Domain: General Knowledge
+Query: Which country is the largest exporter of oil in the world?
+
+ID: Q6394, Domain: Economics
+Query: What is the definition of deflation?
+
+ID: Q6396, Domain: General Knowledge
+Query: What is the term for a narrative that can be interpreted to reveal a hidden meaning?
+
+ID: Q6398, Domain: Finance
+Query: What is the definition of treasury bills?
+
+ID: Q6399, Domain: General Knowledge
+Query: What is the role of platelets in the blood?
+
+ID: Q6401, Domain: Finance
+Query: What is the difference between nominal and real interest rates?
+
+ID: Q6402, Domain: General Knowledge
+Query: What is the primary characteristic of Rococo art?
+
+ID: Q6403, Domain: Economics
+Query: What is the term for a market structure with many buyers and sellers but differentiated products?
+
+ID: Q6404, Domain: Finance
+Query: What is the concept of systemic risk?
+
+ID: Q6406, Domain: Economics
+Query: What is the definition of economic indicator?
+
+ID: Q6407, Domain: Finance
+Query: What is the formula for the volume of a cylinder?
+
+ID: Q6408, Domain: General Knowledge
+Query: What is the unit of capacitance?
+
+ID: Q6409, Domain: Economics
+Query: What is the difference between disinflation and deflation?
+
+ID: Q6410, Domain: Finance
+Query: What is the difference between fixed and variable costs?
+
+ID: Q6411, Domain: General Knowledge
+Query: What is the name of the strait that connects the Black Sea to the Aegean Sea?
+
+ID: Q6412, Domain: Economics
+Query: What is the concept of adverse selection?
+
+ID: Q6413, Domain: Finance
+Query: What is the definition of asset valuation?
+
+ID: Q6414, Domain: General Knowledge
+Query: What is the term for the process of a country's population growing older?
+
+ID: Q6416, Domain: Finance
+Query: What is a stock split?
+
+ID: Q6417, Domain: General Knowledge
+Query: What is the primary characteristic of Expressionism?
+
+ID: Q6420, Domain: General Knowledge
+Query: What is the primary gas found in the Earth's atmosphere?
+
+ID: Q6422, Domain: Finance
+Query: What is the definition of asset turnover ratio?
+
+ID: Q6423, Domain: General Knowledge
+Query: What is the philosophical problem known as the Mind-Body Problem?
+
+ID: Q6424, Domain: Economics
+Query: What is the difference between long run and short run in economics?
+
+ID: Q6426, Domain: General Knowledge
+Query: What is the definition of permafrost?
+
+ID: Q6427, Domain: Economics
+Query: What is the term for a market where securities are traded after their initial offering?
+
+ID: Q6428, Domain: Finance
+Query: What is the Black-Scholes model used for?
+
+ID: Q6429, Domain: General Knowledge
+Query: What is the purpose of the gallbladder?
+
+ID: Q6430, Domain: Economics
+Query: What is the concept of zero-sum game?
+
+ID: Q6431, Domain: Finance
+Query: What is the difference between common stock and preferred stock?
+
+ID: Q6432, Domain: General Knowledge
+Query: What is the term for a quadrilateral with exactly one pair of parallel sides?
+
+ID: Q6433, Domain: Economics
+Query: What is the definition of economic indicator?
+
+ID: Q6434, Domain: Finance
+Query: What is the definition of beta?
+
+ID: Q6435, Domain: General Knowledge
+Query: What is the ethical principle of non-maleficence?
+
+ID: Q6437, Domain: Finance
+Query: What is the formula for the volume of a cone?
+
+ID: Q6438, Domain: General Knowledge
+Query: What is the term for a single piece of stone or marble used to create a tall
+
+ID: Q6441, Domain: General Knowledge
+Query: What is the process of a liquid turning directly into a gas called?
+
+ID: Q6444, Domain: General Knowledge
+Query: What is the formula for the area of a circle?
+
+ID: Q6447, Domain: General Knowledge
+Query: What is the name of the largest lake in Africa?
+
+ID: Q6448, Domain: Economics
+Query: What is the primary characteristic of a market economy?
+
+ID: Q6449, Domain: Finance
+Query: What is a subprime mortgage?
+
+ID: Q6450, Domain: General Knowledge
+Query: What is the primary function of the cerebrum?
+
+ID: Q6452, Domain: Finance
+Query: What is the definition of liquidity risk?
+
+ID: Q6453, Domain: General Knowledge
+Query: What is the definition of tundra?
+
+ID: Q6454, Domain: Economics
+Query: What is cost-push inflation?
+
+ID: Q6456, Domain: General Knowledge
+Query: What is the primary function of the nervous system?
+
+ID: Q6457, Domain: Economics
+Query: What is the concept of public choice theory?
+
+ID: Q6459, Domain: General Knowledge
+Query: What is the difference between mass and weight?
+
+ID: Q6460, Domain: Economics
+Query: What is the term for the sum of all past budget deficits?
+
+ID: Q6461, Domain: Finance
+Query: What is a junk bond?
+
+ID: Q6462, Domain: General Knowledge
+Query: What is the name of the system of racial segregation in South Africa?
+
+ID: Q6464, Domain: Finance
+Query: What is the definition of market capitalization?
+
+ID: Q6465, Domain: General Knowledge
+Query: What is the study of knowledge
+
+ID: Q6467, Domain: Finance
+Query: What is the primary role of a commercial bank?
+
+ID: Q6468, Domain: General Knowledge
+Query: What is the formula for Ohm's Law?
+
+ID: Q6469, Domain: Economics
+Query: What is supply-side economics?
+
+ID: Q6470, Domain: Finance
+Query: What is the concept of risk-return tradeoff?
+
+ID: Q6471, Domain: General Knowledge
+Query: What is the term for the total monetary value of all goods and services produced within a country's borders?
+
+ID: Q6472, Domain: Economics
+Query: What is the definition of moral hazard?
+
+ID: Q6473, Domain: Finance
+Query: What is the difference between gross profit and net profit?
+
+ID: Q6477, Domain: General Knowledge
+Query: What is the name of the strait that separates Europe from Africa?
+
+ID: Q6478, Domain: Economics
+Query: What is the theory of comparative advantage?
+
+ID: Q6479, Domain: Finance
+Query: What is the time value of money?
+
+ID: Q6480, Domain: General Knowledge
+Query: What is the primary characteristic of the Baroque architectural style?
+
+ID: Q6483, Domain: General Knowledge
+Query: What is the difference between oxidation and reduction?
+
+ID: Q6486, Domain: General Knowledge
+Query: What is the formula for the volume of a cube?
+
+ID: Q6487, Domain: Economics
+Query: What is the definition of transfer pricing?
+
+ID: Q6488, Domain: Finance
+Query: What is the formula for the volume of a sphere?
+
+ID: Q6489, Domain: General Knowledge
+Query: What is the largest rainforest in the world?
+
+ID: Q6491, Domain: Finance
+Query: What is the difference between value investing and growth investing?
+
+ID: Q6492, Domain: General Knowledge
+Query: What is the name of the structure built by the Sumerians for their gods?
+
+ID: Q6493, Domain: Economics
+Query: What is the term for the situation where a consumer buys less of a good when its price rises?
+
+ID: Q6495, Domain: General Knowledge
+Query: Who delivered the "I Have a Dream" speech?
+
+ID: Q6496, Domain: Economics
+Query: What is the definition of hyperinflation?
+
+ID: Q6497, Domain: Finance
+Query: What is the difference between liquidity and solvency?
+
+ID: Q6498, Domain: General Knowledge
+Query: What is the ethical principle of autonomy?
+
+
+Domain Distribution:
+--------------------------------------------------
+Mathematics: 278
+Economics: 272
+Earth Science: 262
+Finance: 242
+Technology: 230
+Chemistry: 203
+Astronomy: 201
+Biology: 191
+History: 171
+Geography: 167
+Physics: 163
+Ethics: 137
+Literature: 136
+Arts: 129
+GK: 122
+Philosophy: 116
+Science & Nature: 60
+Technology & Computing: 43
+General Knowledge: 30
